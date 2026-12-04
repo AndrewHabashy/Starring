@@ -5173,6 +5173,30 @@
                         "nameOrTitle": "Golden Boy"
                     }
                 ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Over the Rainbow",
+                        "filmTitle": "Wizard of Oz",
+                        "artistName": "Judy Garland",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1
+                    },
+                    {
+                        "slotIndex": 2
+                    },
+                    {
+                        "slotIndex": 3
+                    },
+                    {
+                        "slotIndex": 4
+                    }
+                ]
             }
         }
     },
@@ -6087,6 +6111,30 @@
                     {
                         "slotIndex": 4,
                         "nameOrTitle": "Renée Zellweger (Chicago)"
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Lose Yourself",
+                        "filmTitle": "8 Mile",
+                        "artistName": "Eminem",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1
+                    },
+                    {
+                        "slotIndex": 2
+                    },
+                    {
+                        "slotIndex": 3
+                    },
+                    {
+                        "slotIndex": 4
                     }
                 ]
             }
@@ -14059,6 +14107,30 @@
                     {
                         "slotIndex": 9,
                         "nameOrTitle": "The Greatest Show on Earth"
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Singin' in the Rain",
+                        "filmTitle": "Singin' in the Rain",
+                        "artistName": "Gene Kelly",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1
+                    },
+                    {
+                        "slotIndex": 2
+                    },
+                    {
+                        "slotIndex": 3
+                    },
+                    {
+                        "slotIndex": 4
                     }
                 ]
             }
