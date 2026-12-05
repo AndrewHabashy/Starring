@@ -10679,24 +10679,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Cillian Murphy (Oppenheimer)",
+                        "nameOrTitle": "Cillian Murphy",
+                        "filmTitle": "Oppenheimer",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Michael Fassbender (The Killer)"
+                        "nameOrTitle": "Michael Fassbender",
+                        "filmTitle": "The Killer"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Paul Giamatti (The Holdovers)"
+                        "nameOrTitle": "Paul Giamatti",
+                        "filmTitle": "The Holdovers"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Leonardo DiCaprio (Killers of the Flower Moon)"
+                        "nameOrTitle": "Leonardo DiCaprio",
+                        "filmTitle": "Killers of the Flower Moon"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Zac Efron (The Iron Claw)"
+                        "nameOrTitle": "Zac Efron",
+                        "filmTitle": "The Iron Claw"
                     }
                 ]
             },
