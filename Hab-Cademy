@@ -41,11 +41,11 @@
                     },
                     {
                         "slotIndex": 8,
-                        "nameOrTitle": "Nostaglia"
+                        "nameOrTitle": "Nostalgia"
                     },
                     {
                         "slotIndex": 9,
-                        "nameOrTitle": "Vacation"
+                        "nameOrTitle": "National Lampoon's Vacation"
                     }
                 ]
             },
@@ -54,24 +54,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Al Pacino (Scarface)",
+                        "nameOrTitle": "Al Pacino",
+                        "filmTitle": "Scarface",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Jackie Chan (Project A)"
+                        "nameOrTitle": "Jackie Chan",
+                        "filmTitle": "Project A"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Adel Emam (The Street Player)"
+                        "nameOrTitle": "Adel Emam",
+                        "filmTitle": "The Street Player"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Tom Cruise (Risky Business)"
+                        "nameOrTitle": "Tom Cruise",
+                        "filmTitle": "Risky Business"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Robert Duvall (Tender Mercies)"
+                        "nameOrTitle": "Tom Berenger",
+                        "filmTitle": "Eddie and the Cruisers"
                     }
                 ]
             },
@@ -80,24 +85,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Shirley MacLaine (Terms of Endearment)",
+                        "nameOrTitle": "Shirley MacLaine",
+                        "filmTitle": "Terms of Endearment",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Debra Winger (Terms of Endearment)"
+                        "nameOrTitle": "Debra Winger",
+                        "filmTitle": "Terms of Endearment"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Beverly D’Angelo (National Lampoon’s Vacation)"
+                        "nameOrTitle": "Beverly D’Angelo",
+                        "filmTitle": "National Lampoon's Vacation"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Renée Soutendijk (The 4th Man)"
+                        "nameOrTitle": "Ferdoos Abdel Hamid",
+                        "filmTitle": "The Street Player"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Mariel Hemingway (Star 80)"
+                        "nameOrTitle": "Michelle Pfeiffer",
+                        "filmTitle": "Scarface"
                     }
                 ]
             },
@@ -106,12 +116,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Jack Nicholson (Terms of Endearment)",
+                        "nameOrTitle": "Jack Nicholson",
+                        "filmTitle": "Terms of Endearment",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "John Lithgow (Terms of Endearment)"
+                        "nameOrTitle": "John Lithgow",
+                        "filmTitle": "Terms of Endearment"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harrison Ford",
+                        "filmTitle": "Return of the Jedi"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Patrick Swayze",
+                        "filmTitle": "The Outsiders"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Ralph Macchio",
+                        "filmTitle": "The Outsiders"
                     }
                 ]
             },
@@ -121,11 +148,436 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Fanny and Alexander",
+                        "filmTitle": "Sweden"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The 4th Man",
+                        "filmTitle": "Netherlands"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Project A",
+                        "filmTitle": "Hong Kong"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Street Player",
+                        "filmTitle": "Egypt",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Nostalgia",
+                        "filmTitle": "USSR"
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Mary Elizabeth Mastrantonio",
+                        "filmTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Ellen Barkin",
+                        "filmTitle": "Eddie and the Cruisers"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Rebecca De Mornay",
+                        "filmTitle": "Risky Business"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Glenn Close",
+                        "filmTitle": "The Big Chill",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Diane Lane",
+                        "filmTitle": "The Outsiders"
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Brian De Palma",
+                        "filmTitle": "Scarface",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "The 4th Man"
+                        "nameOrTitle": "Mohamed Khan",
+                        "filmTitle": "The Street Player"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Francis Ford Coppola",
+                        "filmTitle": "The Outsiders"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "James L. Brooks",
+                        "filmTitle": "Terms of Endearment"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Andrei Tarkovsky",
+                        "filmTitle": "Nostalgia"
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Outsiders"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "National Lampoon's Vacation"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Terms of Endearment",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Outsiders"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Terms of Endearment",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Trading Places"
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Terms of Endearment"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Project A"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Nostalgia"
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Nostalgia"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Terms of Endearment"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Project A"
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Outsiders"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Project A"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Terms of Endearment"
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Outsiders"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Terms of Endearment"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Project A"
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Outsiders"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Project A"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Terms of Endearment"
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Outsiders"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Eddie and the Cruisers"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Terms of Endearment"
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scarface"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Return of the Jedi"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Outsiders",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Tradinf Places"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Terms of Endearment"
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Return of the Jedi",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "A Christmas Story"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Right Stuff"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Superman III"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Jaws 3-D"
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Trading Places"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Project A"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Street Player",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Nostalgia"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Fanny and Alexander"
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Holiday Road",
+                        "filmTitle": "National Lampoon's Vacation",
+                        "artistName": "Lindsey Buckingham",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Over You",
+                        "filmTitle": "Tender Mercies",
+                        "artistName": "Lane Brody"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Woman in You",
+                        "filmTitle": "Staying Alive",
+                        "artistName": "Bee Gees"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Life Goes On",
+                        "filmTitle": "Staying Alive",
+                        "artistName": "Bee Gees"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "On the Dark Side",
+                        "filmTitle": "Eddie and the Cruisers",
+                        "artistName": "John Cafferty"
+                    }
+                ]
+            },
+            "Best Animated Short": {
+                "categoryName": "Best Animated Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Mickey's Christmas Carol",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Best Christmas Pageant Ever"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "A Pencil Cannonball"
+                    },
+                    {
+                        "slotIndex": 3
+                    },
+                    {
+                        "slotIndex": 4
                     }
                 ]
             }
