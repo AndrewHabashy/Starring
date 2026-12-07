@@ -7420,10 +7420,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7481,10 +7483,14 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Ingmar Bergman",
+                        "filmTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Gillo Pontecorvo",
+                        "filmTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7503,10 +7509,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7526,10 +7534,14 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona",
+                        "filmTitle": "Sweden"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers",
+                        "filmTitle": "Italy"
                     },
                     {
                         "slotIndex": 3
@@ -7548,10 +7560,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7570,10 +7584,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7592,10 +7608,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7614,10 +7632,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7636,10 +7656,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7658,10 +7680,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7680,10 +7704,12 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
                     },
                     {
                         "slotIndex": 3
@@ -7699,6 +7725,56 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Andrei Rublev",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Persona"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Algiers"
+                    },
+                    {
+                        "slotIndex": 3
+                    },
+                    {
+                        "slotIndex": 4
+                    }
+                ]
+            },
+            "Best Actress": {
+                "categoryName": "Best Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Bibi Anderson",
+                        "filmTitle": "Persona"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Liv Ullmann",
+                        "filmTitle": "Persona",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2
+                    },
+                    {
+                        "slotIndex": 3
+                    },
+                    {
+                        "slotIndex": 4
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Margaretha Krook",
+                        "filmTitle": "Persona",
                         "isWinner": true
                     },
                     {
