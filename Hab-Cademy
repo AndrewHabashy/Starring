@@ -9119,15 +9119,15 @@
                     },
                     {
                         "slotIndex": 7,
-                        "nameOrTitle": "Tuner"
+                        "nameOrTitle": "Josephine"
                     },
                     {
                         "slotIndex": 8,
-                        "nameOrTitle": "The Furious"
+                        "nameOrTitle": "Tuner"
                     },
                     {
                         "slotIndex": 9,
-                        "nameOrTitle": "Wild Horse Nine"
+                        "nameOrTitle": "The Furious"
                     }
                 ]
             },
@@ -9167,24 +9167,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Inde Navarrette (Obsession)",
+                        "nameOrTitle": "Inde Navarrette",
+                        "filmTitle": "Obsession",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Rose Byrne (Tow)"
+                        "nameOrTitle": "Mason Reeves",
+                        "filmTitle": "Josephine"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Olivia Wilde (The Invite)"
+                        "nameOrTitle": "Olivia Wilde",
+                        "filmTitle": "The Invite"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Emily Blunt (Disclosure Day)"
+                        "nameOrTitle": "Emily Blunt",
+                        "filmTitle": "Disclosure Day"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Zendaya (The Drama)"
+                        "nameOrTitle": "Zendaya",
+                        "filmTitle": "The Drama"
                     }
                 ]
             },
@@ -9204,8 +9209,8 @@
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Jay McCarroll",
-                        "filmTitle": "Nirvanna the Band the Show the Movie"
+                        "nameOrTitle": "Channing Tatum",
+                        "filmTitle": "Josephine"
                     },
                     {
                         "slotIndex": 3,
@@ -9295,7 +9300,7 @@
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Obsession"
+                        "nameOrTitle": "Josephine"
                     },
                     {
                         "slotIndex": 3,
@@ -9551,7 +9556,7 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Send Help"
+                        "nameOrTitle": "Josephine"
                     },
                     {
                         "slotIndex": 2,
@@ -9681,7 +9686,7 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "The Hunger Games: Sunrise on the Reaping"
+                        "nameOrTitle": "Josephine"
                     },
                     {
                         "slotIndex": 2,
