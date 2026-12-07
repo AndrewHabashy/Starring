@@ -7428,25 +7428,32 @@
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Seconds"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Django"
                     },
                     {
-                        "slotIndex": 5
+                        "slotIndex": 5,
+                        "nameOrTitle": "Who's Afraid of Virginia Woolf?"
                     },
                     {
-                        "slotIndex": 6
+                        "slotIndex": 6,
+                        "nameOrTitle": "The Face of Another"
                     },
                     {
-                        "slotIndex": 7
+                        "slotIndex": 7,
+                        "nameOrTitle": "Batman"
                     },
                     {
-                        "slotIndex": 8
+                        "slotIndex": 8,
+                        "nameOrTitle": "The Fortune Cookie"
                     },
                     {
-                        "slotIndex": 9
+                        "slotIndex": 9,
+                        "nameOrTitle": "A Man for All Seasons"
                     }
                 ]
             },
@@ -7460,16 +7467,24 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Rock Hudson",
+                        "filmTitle": "Seconds"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Franco Nero",
+                        "filmTitle": "Django"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Richard Burton",
+                        "filmTitle": "Who's Afraid of Virginia Woolf?"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Jack Lemmon",
+                        "filmTitle": "The Fortune Cookie"
                     }
                 ]
             },
@@ -7493,10 +7508,14 @@
                         "filmTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "John Frankenheimer",
+                        "filmTitle": "Seconds"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Mike Nichols",
+                        "filmTitle": "Who's Afraid of Virginia Woolf?"
                     }
                 ]
             },
@@ -7517,10 +7536,12 @@
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Django"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Fortune Cookie"
                     }
                 ]
             },
@@ -7544,10 +7565,14 @@
                         "filmTitle": "Italy"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Django ",
+                        "filmTitle": "Italy"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Face of Another",
+                        "filmTitle": "Japan"
                     }
                 ]
             },
@@ -7561,17 +7586,19 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Persona"
+                        "nameOrTitle": "Return of the Seven"
                     },
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Batman"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Django"
                     }
                 ]
             },
@@ -7585,17 +7612,19 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Persona"
+                        "nameOrTitle": "Who's Afraid of Virginia Woolf?"
                     },
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Batman"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Django"
                     }
                 ]
             },
@@ -7616,10 +7645,12 @@
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Sword of Doom"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Who's Afraid of Virginia Woolf?"
                     }
                 ]
             },
@@ -7640,10 +7671,12 @@
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Seconds"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Face of Another"
                     }
                 ]
             },
@@ -7652,22 +7685,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Andrei Rublev",
-                        "isWinner": true
+                        "nameOrTitle": "Andrei Rublev"
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Persona"
+                        "nameOrTitle": "Batman",
+                        "isWinner": true
                     },
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Face of Another"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Django"
                     }
                 ]
             },
@@ -7688,10 +7723,12 @@
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Seconds"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Who's Afraid of Virginia Woolf?"
                     }
                 ]
             },
@@ -7705,17 +7742,19 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Persona"
+                        "nameOrTitle": "Batman"
                     },
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Face of Another"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Django"
                     }
                 ]
             },
@@ -7736,10 +7775,12 @@
                         "nameOrTitle": "The Battle of Algiers"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Fortune Cookie"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Who's Afraid of Virginia Woolf?"
                     }
                 ]
             },
@@ -7758,13 +7799,19 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Soad Hosny",
+                        "filmTitle": "Cairo 30"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Judi West",
+                        "filmTitle": "The Fortune Cookie"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Elizabeth Taylor",
+                        "filmTitle": "Who's Afraid of Virginia Woolf?"
                     }
                 ]
             },
@@ -7774,7 +7821,144 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Margaretha Krook",
-                        "filmTitle": "Persona",
+                        "filmTitle": "Persona"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Sandy Dennis",
+                        "filmTitle": "Who's Afraid of Virginia Woolf?",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Lee Meriwether",
+                        "filmTitle": "Batman"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Wendy Hiller",
+                        "filmTitle": "A Man for All Seasons"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Vivien Merchant",
+                        "filmTitle": "Alfie"
+                    }
+                ]
+            },
+            "Best Animated Short": {
+                "categoryName": "Best Animated Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "It's the Great Pumpkin, Charlie Brown",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "How the Grinch Stole Christmas!"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Bon voyage, Sim"
+                    },
+                    {
+                        "slotIndex": 3
+                    },
+                    {
+                        "slotIndex": 4
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Seconds"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Who's Afraid of Virginia Woolf?",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Face of Another"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Batman"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "A Man for All Seasons"
+                    }
+                ]
+            },
+            "Best Supporting Actor": {
+                "categoryName": "Best Supporting Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "George Segal",
+                        "filmTitle": "Who's Afraid of Virginia Woolf?"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Mikijirō Hira",
+                        "filmTitle": "The Face of Another"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Cesar Romero",
+                        "filmTitle": "Batman"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Walter Mattau",
+                        "filmTitle": "The Fortune Cookie",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Robert Shaw",
+                        "filmTitle": "A Man for All Seasons"
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Batman",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Sword of Doom"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Seconds"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Ebirah, Horror of the Deep"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The War of the Gargantuas"
+                    }
+                ]
+            },
+            "Best Documentary Feature": {
+                "categoryName": "Best Documentary Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The War Game",
                         "isWinner": true
                     },
                     {
