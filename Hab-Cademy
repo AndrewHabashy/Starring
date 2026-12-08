@@ -5100,6 +5100,42 @@
                         "slotIndex": 4
                     }
                 ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "It Don't Worry Me",
+                        "filmTitle": "Nashville",
+                        "artistName": "Keith Carradine"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "How Lucky Can You Get",
+                        "filmTitle": "Funny Girl",
+                        "artistName": "Barbra Streisland"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Main Title (Theme From Jaws)",
+                        "filmTitle": "Jaws",
+                        "artistName": "John Williams",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Time Warp",
+                        "filmTitle": "The Rocky Horror Picture Show",
+                        "artistName": "Richard O'Brien"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Sweet Transvestite",
+                        "filmTitle": "The Rocky Horror Picture Show",
+                        "artistName": "Tim Curry"
+                    }
+                ]
             }
         }
     },
@@ -5851,24 +5887,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Don Cheadle (Hotel Rwanda)",
+                        "nameOrTitle": "Don Cheadle",
+                        "filmTitle": "Hotel Rwanda",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Ethan Hawke (Before Sunset)"
+                        "nameOrTitle": "Ethan Hawke",
+                        "filmTitle": "Before Sunset"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Tom Hanks (The Terminal)"
+                        "nameOrTitle": "Tom Hanks",
+                        "filmTitle": "The Terminal"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Jim Carrey (Eternal Sunshine of the Spotless Mind)"
+                        "nameOrTitle": "Jim Carrey",
+                        "filmTitle": "Eternal Sunshine of the Spotless Mind"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Paul Giamatti (Sideways)"
+                        "nameOrTitle": "Paul Giamatti",
+                        "filmTitle": "Sideways"
                     }
                 ]
             },
@@ -5877,24 +5918,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Julie Delpy (Before Sunset)",
+                        "nameOrTitle": "Julie Delpy",
+                        "filmTitle": "Before Sunset",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Kate Winslet (Eternal Sunshine of the Spotless Mind)"
+                        "nameOrTitle": "Kate Winslet",
+                        "filmTitle": "Eternal Sunshine of the Spotless Mind"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Lindsay Lohan (Mean Girls)"
+                        "nameOrTitle": "Lindsay Lohan",
+                        "filmTitle": "Mean Girls"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Hilary Swank (Million Dollar Baby)"
+                        "nameOrTitle": "Hilary Swank",
+                        "filmTitle": "Million Dollar Baby"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Rachel McAdams (The Notebook)"
+                        "nameOrTitle": "Rachel McAdams",
+                        "filmTitle": "The Notebook"
                     }
                 ]
             },
@@ -5903,24 +5949,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Alfred Molina (Spider-Man 2)",
+                        "nameOrTitle": "Alfred Molina",
+                        "filmTitle": "Spider-Man 2",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Thomas Haden Church (Sideways)"
+                        "nameOrTitle": "Thomas Haden Church",
+                        "filmTitle": "Sideways"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Jamie Foxx (Collateral)"
+                        "nameOrTitle": "Ben Stiller",
+                        "filmTitle": "DodgeBall: A True Underdog Story"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Morgan Freeman (Million Dollar Baby)"
+                        "nameOrTitle": "Morgan Freeman",
+                        "filmTitle": "Million Dollar Baby"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Robbie Coltrane (Harry Potter and the Prisoner of Azkaban)"
+                        "nameOrTitle": "Robbie Coltrane",
+                        "filmTitle": "Harry Potter and the Prisoner of Azkaban"
                     }
                 ]
             },
@@ -5929,24 +5980,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Rachel McAdams (Mean Girls)",
+                        "nameOrTitle": "Rachel McAdams",
+                        "filmTitle": "Mean Girls",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Cate Blanchett (The Aviator)"
+                        "nameOrTitle": "Cate Blanchett",
+                        "filmTitle": "The Aviator"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Judy Greer (13 Going on 30)"
+                        "nameOrTitle": "Amanda Seyfried",
+                        "filmTitle": "Mean Girls"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Virginia Madsen (Sideways)"
+                        "nameOrTitle": "Virginia Madsen",
+                        "filmTitle": "Sideways"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Sophie Okonedo (Hotel Rwanda)"
+                        "nameOrTitle": "Sophie Okonedo",
+                        "filmTitle": "Hotel Rwanda"
                     }
                 ]
             },
@@ -5955,24 +6011,29 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Sam Raimi (Spider-Man 2)",
+                        "nameOrTitle": "Sam Raimi",
+                        "filmTitle": "Spider-Man 2",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Richard Linklater (Before Sunset)"
+                        "nameOrTitle": "Richard Linklater",
+                        "filmTitle": "Before Sunset"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Alexander Pane (Sideways)"
+                        "nameOrTitle": "Alexander Payne",
+                        "filmTitle": "Sideways"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Steven Spielberg (The Terminal)"
+                        "nameOrTitle": "Steven Spielberg",
+                        "filmTitle": "The Terminal"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Clint Eastwood (Million Dollar Baby)"
+                        "nameOrTitle": "Clint Eastwood",
+                        "filmTitle": "Million Dollar Baby"
                     }
                 ]
             },
@@ -6007,20 +6068,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Million Dollar Baby",
+                        "nameOrTitle": "Million Dollar Baby"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Before Sunset",
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 2,
+                        "nameOrTitle": "Sidewaya"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 3,
+                        "nameOrTitle": "Mean Girls"
                     },
                     {
-                        "slotIndex": 3
-                    },
-                    {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Harry Potter and the Prisoner of Azkaban"
                     }
                 ]
             },
@@ -6029,20 +6094,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Million Dollar Baby",
+                        "nameOrTitle": "Million Dollar Baby"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Before Sunset",
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man 2"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 3,
+                        "nameOrTitle": "National Treasure"
                     },
                     {
-                        "slotIndex": 3
-                    },
-                    {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Hotel Rwanda"
                     }
                 ]
             },
@@ -6055,6 +6124,295 @@
                         "isWinner": true
                     },
                     {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Year of the Yao"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Stealing a Nation"
+                    },
+                    {
+                        "slotIndex": 3
+                    },
+                    {
+                        "slotIndex": 4
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Before Sunset",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Spider-Man 2"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harry Potter and the Prisoner of Azkaban"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Passion of the Christ"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Ocean's Twelve"
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Ocean's Twelve"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Spider-Man 2"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Aviator",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Harry Potter and the Prisoner of Azkaban"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Terminal"
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Before Sunset"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "White Chicks"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harry Potter and the Prisoner of Azkaban"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Anchorman: The Legend of Ron Burgundy"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Lemony Snicket's A Series of Unfortunate Events",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Spider-Man 2",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "National Treasure"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harry Potter and the Prisoner of Azkaban"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Aviator"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Polar Express"
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Spider-Man 2",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Lemony Snicket's A Series of Unfortunate Events"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Hotel Rwanda"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Harry Potter and the Prisoner of Azkaban"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Aviator"
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Spider-Man 2"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "National Treasure"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Aviator"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Lemony Snicket's A Series of Unfortunate Events",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Kill Bill: Vol. 2"
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Spider-Man 2",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "National Treasure"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harry Potter and the Prisoner of Azkaban"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Lemony Snicket's A Series of Unfortunate Events"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Day After Tomorrow"
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Aviator"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Mean Girls",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Anchorman: The Legend of Ron Burgundy"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Hotel Rwanda"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Sideways"
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Incredibles",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Shrek 2"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Howl's Moving Castle"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Mind Game"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Polar Express"
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Turtles Can Fly",
+                        "filmTitle": "Iran",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Howl's Moving Castle",
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Swing Girls",
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Alexandria... New York",
+                        "filmTitle": "Egypt"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "3-Iron",
+                        "filmTitle": "South Korea"
+                    }
+                ]
+            },
+            "Best Live Action Short": {
+                "categoryName": "Best Live Action Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Six Shooter",
+                        "isWinner": true
+                    },
+                    {
                         "slotIndex": 1
                     },
                     {
@@ -6065,6 +6423,42 @@
                     },
                     {
                         "slotIndex": 4
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Scotty Doesn't Know",
+                        "filmTitle": "Eurotrip",
+                        "artistName": "Lustra",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Accidently in Love",
+                        "filmTitle": "Shrek 2",
+                        "artistName": "Counting Crows"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Million Voices",
+                        "filmTitle": "Hotel Rwanda",
+                        "artistName": "Wyclef Jean"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Believe",
+                        "filmTitle": "The Polar Express",
+                        "artistName": "Josh Groban"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Al Otro Lado del Rio",
+                        "filmTitle": "The Motorcycle Diaries",
+                        "artistName": "Jorge Drexler"
                     }
                 ]
             }
