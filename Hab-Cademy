@@ -4603,7 +4603,7 @@
                     },
                     {
                         "slotIndex": 9,
-                        "nameOrTitle": "Derzu Uzala"
+                        "nameOrTitle": "Dersu Uzala"
                     }
                 ]
             },
@@ -4622,13 +4622,19 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Al Pacino",
+                        "filmTitle": "Dog Day Afternoon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Tim Curry",
+                        "filmTitle": "The Rocky Horror Picture Show"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Gene Hackman",
+                        "filmTitle": "Night Moves"
                     }
                 ]
             },
@@ -4637,14 +4643,13 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Robert Shaw",
-                        "filmTitle": "Jaws"
+                        "nameOrTitle": "Chris Sarandon",
+                        "filmTitle": "Dog Day Afternoon"
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "Richard Dreyfuss",
-                        "filmTitle": "Jaws",
-                        "isWinner": true
+                        "filmTitle": "Jaws"
                     },
                     {
                         "slotIndex": 2,
@@ -4652,10 +4657,15 @@
                         "filmTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "John Cazale",
+                        "filmTitle": "Dog Day Afternoon",
+                        "isWinner": true
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "John Cleese",
+                        "filmTitle": "Monty Python and the Holy Grail"
                     }
                 ]
             },
@@ -4665,20 +4675,28 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Lorraine Gary",
-                        "filmTitle": "Jaws",
+                        "filmTitle": "Jaws"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Ignat Daniltsev",
+                        "filmTitle": "Mirror"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Lily Tomlin",
+                        "filmTitle": "Nashville",
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 3,
+                        "nameOrTitle": "Roner Blakley",
+                        "filmTitle": "Nashville"
                     },
                     {
-                        "slotIndex": 2
-                    },
-                    {
-                        "slotIndex": 3
-                    },
-                    {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Lee Grant",
+                        "filmTitle": "Shampoo"
                     }
                 ]
             },
@@ -4697,13 +4715,19 @@
                         "filmTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Sidney Lumet",
+                        "filmTitle": "Dog Day Afternoon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Woody Allen",
+                        "filmTitle": "Love and Death"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Stanley Kubrick",
+                        "filmTitle": "Barry Lyndon"
                     }
                 ]
             },
@@ -4720,13 +4744,16 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Barry Lyndon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Rocky Horror Picture Show"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Dersu Uzala"
                     }
                 ]
             },
@@ -4743,13 +4770,16 @@
                         "nameOrTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Rocky Horror Picture Show"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Monty Python and the Holy Grail"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Barry Lyndon"
                     }
                 ]
             },
@@ -4766,13 +4796,16 @@
                         "nameOrTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dog Day Afternoon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Monty Python and the Holy Grail"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Barry Lyndon"
                     }
                 ]
             },
@@ -4781,21 +4814,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Jaws",
-                        "isWinner": true
+                        "nameOrTitle": "Jaws"
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dog Day Afternoon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Rocky Horror Picture Show"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Barry Lyndon",
+                        "isWinner": true
                     }
                 ]
             },
@@ -4804,21 +4840,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Jaws",
-                        "isWinner": true
+                        "nameOrTitle": "Jaws"
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dog Day Afternoon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Barry Lyndon",
+                        "isWinner": true
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Dersu Uzala"
                     }
                 ]
             },
@@ -4827,21 +4866,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Jaws",
-                        "isWinner": true
+                        "nameOrTitle": "Jaws"
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Barry Lyndon",
+                        "isWinner": true
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Monty Python and the Holy Grail"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Love and Death"
                     }
                 ]
             },
@@ -4858,13 +4900,16 @@
                         "nameOrTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dog Day Afternoon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Monty Python and the Holy Grail"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Barry Lyndon"
                     }
                 ]
             },
@@ -4877,16 +4922,20 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Terror of Mechagodzilla"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Rocky Horror Picture Show"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Rollerball"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Monty Python and the Holy Grail"
                     }
                 ]
             },
@@ -4895,21 +4944,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Jaws",
-                        "isWinner": true
+                        "nameOrTitle": "Jaws"
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dog Day Afternoon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Monty Python and the Holy Grail"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Barry Lyndon",
+                        "isWinner": true
                     }
                 ]
             },
@@ -4918,21 +4970,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Jaws",
-                        "isWinner": true
+                        "nameOrTitle": "Jaws"
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "One Flew Over the Cuckoos Nest"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dog Day Afternoon"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Monty Python and the Holy Grail",
+                        "isWinner": true
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "nameOrTitle": "Nashville"
                     }
                 ]
             },
@@ -4942,7 +4997,94 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Louise Fletcher",
-                        "filmTitle": "One Flew Over the Cuckoos Nest",
+                        "filmTitle": "One Flew Over the Cuckoos Nest"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Barbra Streisand",
+                        "filmTitle": "Funny Lady"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Diane Keaton",
+                        "filmTitle": "Love and Death"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Katharine Hepburn",
+                        "filmTitle": "Rooster Cogburn"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Susan Sarandon",
+                        "filmTitle": "The Rocky Horror Picture Show",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dog Day Afternoon",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Monty Python and the Holy Grail"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Night Moves"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Love and Death"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Mirror"
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Mirror",
+                        "filmTitle": "USSR",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Dersu Uzala",
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Battle of Chile: Part 1",
+                        "filmTitle": "Chile"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Jeanne Dielman, 23 Commerce Quay, 1080 Brussels",
+                        "filmTitle": "France"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Manila in the Claws of Light",
+                        "filmTitle": "Philippines"
+                    }
+                ]
+            },
+            "Best Documentary Feature": {
+                "categoryName": "Best Documentary Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Battle of Chile: Part 1",
                         "isWinner": true
                     },
                     {
