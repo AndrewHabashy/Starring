@@ -967,6 +967,199 @@
             }
         }
     },
+    "1958": {
+        "year": 1958,
+        "categories": {
+            "Best Picture": {
+                "categoryName": "Best Picture",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Actor": {
+                "categoryName": "Best Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Toshirō Mifune",
+                        "filmTitle": "The Hidden Fortress",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "",
+                        "filmTitle": "The Hidden Fortress",
+                        "artistName": "",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Actress": {
+                "categoryName": "Best Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Misa Uehara",
+                        "filmTitle": "The Hidden Fortress",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Supporting Actor": {
+                "categoryName": "Best Supporting Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": " Minoru Chiaki",
+                        "filmTitle": "The Hidden Fortress",
+                        "artistName": "",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Kamatari Fujiwara",
+                        "filmTitle": "The Hidden Fortress",
+                        "artistName": "",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            }
+        }
+    },
     "1960": {
         "year": 1960,
         "categories": {
