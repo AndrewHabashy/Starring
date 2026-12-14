@@ -9701,7 +9701,8 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Renée Zellweger (Chicago)"
+                        "nameOrTitle": "Rosario Dawson",
+                        "filmTitle": "25th Hour"
                     }
                 ]
             },
@@ -9726,6 +9727,260 @@
                     },
                     {
                         "slotIndex": 4
+                    }
+                ]
+            },
+            "Best Supporting Actor": {
+                "categoryName": "Best Supporting Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Kenneth Branagh",
+                        "isWinner": false,
+                        "filmTitle": "Harry Potter and the Chamber of Secrets"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Philip Seymour Hoffman",
+                        "isWinner": true,
+                        "filmTitle": "25th Hour"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Willem Dafoe",
+                        "isWinner": false,
+                        "filmTitle": "Spider-Man"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "James Franco",
+                        "isWinner": false,
+                        "filmTitle": "Spider-Man"
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Chris Columbus",
+                        "isWinner": false,
+                        "filmTitle": "Harry Potter and the Chamber of Secrets"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Spike Lee",
+                        "isWinner": true,
+                        "filmTitle": "25th Hour"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Sam Raimi",
+                        "isWinner": false,
+                        "filmTitle": "Spider-Man"
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "25th Hour",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "25th Hour",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "25th Hour",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "25th Hour",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "25th Hour",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "25th Hour",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "25th Hour",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Anna Paquin",
+                        "isWinner": true,
+                        "filmTitle": "25th Hour"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Rosemary Harris",
+                        "isWinner": false,
+                        "filmTitle": "Spider-Man"
                     }
                 ]
             }
