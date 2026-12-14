@@ -980,6 +980,13 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -992,6 +999,13 @@
                         "filmTitle": "The Hidden Fortress",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "James Stewart",
+                        "filmTitle": "Vertigo",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1000,10 +1014,17 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "",
+                        "nameOrTitle": "Akira Kurosawa",
                         "filmTitle": "The Hidden Fortress",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Alfred Hitchcock",
+                        "filmTitle": "Vertigo",
+                        "artistName": "",
+                        "isWinner": true
                     }
                 ]
             },
@@ -1016,6 +1037,13 @@
                         "filmTitle": "The Hidden Fortress",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Kim Novak",
+                        "filmTitle": "Vertigo",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1033,6 +1061,13 @@
                         "slotIndex": 1,
                         "nameOrTitle": "Kamatari Fujiwara",
                         "filmTitle": "The Hidden Fortress",
+                        "artistName": "",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Tom Helmore",
+                        "filmTitle": "Vertigo",
                         "artistName": "",
                         "isWinner": false
                     }
@@ -1071,6 +1106,13 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1083,6 +1125,13 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1095,6 +1144,13 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1104,6 +1160,13 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
@@ -1119,6 +1182,13 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1131,6 +1201,13 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1143,6 +1220,13 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1152,6 +1236,37 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "The Hidden Fortress",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Vertigo",
+                        "filmTitle": "",
+                        "artistName": "",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Barbara Bel Geddes",
+                        "filmTitle": "Vertigo",
+                        "artistName": "",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Vertigo",
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
