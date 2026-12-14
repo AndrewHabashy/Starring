@@ -987,6 +987,11 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1006,6 +1011,12 @@
                         "filmTitle": "Vertigo",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Charlton Heston",
+                        "isWinner": false,
+                        "filmTitle": "Touch of Evil"
                     }
                 ]
             },
@@ -1025,6 +1036,12 @@
                         "filmTitle": "Vertigo",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Orson Welles",
+                        "isWinner": false,
+                        "filmTitle": "Touch of Evil"
                     }
                 ]
             },
@@ -1044,6 +1061,12 @@
                         "filmTitle": "Vertigo",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Janet Leigh",
+                        "isWinner": false,
+                        "filmTitle": "Touch of Evil"
                     }
                 ]
             },
@@ -1070,6 +1093,12 @@
                         "filmTitle": "Vertigo",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Orson Welles",
+                        "isWinner": false,
+                        "filmTitle": "Touch of Evil"
                     }
                 ]
             },
@@ -1091,7 +1120,7 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "The Hidden Fortress",
-                        "filmTitle": "",
+                        "filmTitle": "Japan",
                         "artistName": "",
                         "isWinner": true
                     }
@@ -1113,6 +1142,11 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1132,6 +1166,11 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1143,13 +1182,18 @@
                         "nameOrTitle": "The Hidden Fortress",
                         "filmTitle": "",
                         "artistName": "",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "Vertigo",
                         "filmTitle": "",
                         "artistName": "",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
                         "isWinner": false
                     }
                 ]
@@ -1170,6 +1214,11 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1188,6 +1237,11 @@
                         "nameOrTitle": "Vertigo",
                         "filmTitle": "",
                         "artistName": "",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
                         "isWinner": false
                     }
                 ]
@@ -1208,6 +1262,11 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1227,6 +1286,11 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1245,6 +1309,11 @@
                         "nameOrTitle": "Vertigo",
                         "filmTitle": "",
                         "artistName": "",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Touch of Evil",
                         "isWinner": false
                     }
                 ]
@@ -1270,6 +1339,11 @@
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
                     }
                 ]
             }
