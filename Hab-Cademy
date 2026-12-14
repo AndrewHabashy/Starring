@@ -979,7 +979,7 @@
                         "nameOrTitle": "The Hidden Fortress",
                         "filmTitle": "",
                         "artistName": "",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
@@ -992,6 +992,41 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Mon Oncle",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "A Time to Love and a Time to Die",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 5,
+                        "nameOrTitle": "The Defiant Ones",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 6,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 7,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 8,
+                        "nameOrTitle": "Violent Road",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 9,
+                        "nameOrTitle": "Gigi",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1003,7 +1038,7 @@
                         "nameOrTitle": "Toshirō Mifune",
                         "filmTitle": "The Hidden Fortress",
                         "artistName": "",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
@@ -1017,6 +1052,18 @@
                         "nameOrTitle": "Charlton Heston",
                         "isWinner": false,
                         "filmTitle": "Touch of Evil"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Sidney Poitier",
+                        "isWinner": true,
+                        "filmTitle": "The Defiant Ones"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Tony Curtis",
+                        "isWinner": false,
+                        "filmTitle": "The Defiant Ones"
                     }
                 ]
             },
@@ -1042,6 +1089,18 @@
                         "nameOrTitle": "Orson Welles",
                         "isWinner": false,
                         "filmTitle": "Touch of Evil"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Stanley Kramer",
+                        "isWinner": false,
+                        "filmTitle": "The Defiant Ones"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Youssef Chahine",
+                        "isWinner": false,
+                        "filmTitle": "Cairo Station"
                     }
                 ]
             },
@@ -1067,6 +1126,18 @@
                         "nameOrTitle": "Janet Leigh",
                         "isWinner": false,
                         "filmTitle": "Touch of Evil"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Hind Rostom",
+                        "isWinner": false,
+                        "filmTitle": "Cairo Station"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Liselotte Pulver",
+                        "isWinner": false,
+                        "filmTitle": "A Time to Love and a Time to Die"
                     }
                 ]
             },
@@ -1089,8 +1160,8 @@
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Tom Helmore",
-                        "filmTitle": "Vertigo",
+                        "nameOrTitle": "Farid Shawqi",
+                        "filmTitle": "Cairo Station",
                         "artistName": "",
                         "isWinner": false
                     },
@@ -1099,6 +1170,12 @@
                         "nameOrTitle": "Orson Welles",
                         "isWinner": false,
                         "filmTitle": "Touch of Evil"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Theodore Bikel",
+                        "isWinner": false,
+                        "filmTitle": "The Defiant Ones"
                     }
                 ]
             },
@@ -1110,7 +1187,22 @@
                         "nameOrTitle": "The Hidden Fortress",
                         "filmTitle": "",
                         "artistName": "",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Mon Oncle",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Defiant Ones",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1122,7 +1214,19 @@
                         "nameOrTitle": "The Hidden Fortress",
                         "filmTitle": "Japan",
                         "artistName": "",
-                        "isWinner": true
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Mon Oncle",
+                        "isWinner": false,
+                        "filmTitle": "France"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": true,
+                        "filmTitle": "Egypt"
                     }
                 ]
             },
@@ -1147,6 +1251,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Defiant Ones",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1158,18 +1272,28 @@
                         "nameOrTitle": "The Hidden Fortress",
                         "filmTitle": "",
                         "artistName": "",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "Vertigo",
                         "filmTitle": "",
                         "artistName": "",
-                        "isWinner": false
+                        "isWinner": true
                     },
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "A Time to Love and a Time to Die",
                         "isWinner": false
                     }
                 ]
@@ -1195,6 +1319,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Defiant Ones",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1219,6 +1353,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Gigi",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1230,11 +1374,11 @@
                         "nameOrTitle": "The Hidden Fortress",
                         "filmTitle": "",
                         "artistName": "",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Vertigo",
+                        "nameOrTitle": "Gigi",
                         "filmTitle": "",
                         "artistName": "",
                         "isWinner": false
@@ -1242,6 +1386,16 @@
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "A Time to Love and a Time to Die",
                         "isWinner": false
                     }
                 ]
@@ -1267,6 +1421,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Defiant Ones",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1290,6 +1454,16 @@
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Gigi",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Cairo Station",
                         "isWinner": false
                     }
                 ]
@@ -1315,6 +1489,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Touch of Evil",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Defiant Ones",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Cairo Station",
+                        "isWinner": false
                     }
                 ]
             },
@@ -1327,6 +1511,30 @@
                         "filmTitle": "Vertigo",
                         "artistName": "",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Cara Williams",
+                        "isWinner": false,
+                        "filmTitle": "The Defiant Ones"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Naima Wasfy",
+                        "isWinner": false,
+                        "filmTitle": "Cairo Station"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Joanna Barnes",
+                        "isWinner": false,
+                        "filmTitle": "Violent Road"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Wendy Hiller",
+                        "isWinner": false,
+                        "filmTitle": "Separate Tables"
                     }
                 ]
             },
@@ -1343,6 +1551,232 @@
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "Touch of Evil",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "A Time to Love and a Time to Die",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Violent Road",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Gigi",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Live Action Short": {
+                "categoryName": "Best Live Action Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Grand Canyon",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Documentary Short": {
+                "categoryName": "Best Documentary Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Grand Canyon",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Night They Invented Champagne",
+                        "isWinner": false,
+                        "filmTitle": "Gigi",
+                        "artistName": "Frederick Loewe"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Gigi",
+                        "isWinner": true,
+                        "artistName": "Frederick Loewe",
+                        "filmTitle": "Gigi"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Bonjour Tristesse",
+                        "isWinner": false,
+                        "artistName": "Juliette Gréco",
+                        "filmTitle": "Bonjour Tristesse\""
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Separate Tables",
+                        "isWinner": false,
+                        "filmTitle": "Separate Tables",
+                        "artistName": "Vic Damone"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Adios, Mario",
+                        "isWinner": false,
+                        "filmTitle": "Mon Oncle",
+                        "artistName": "Jean-Claude Carrière"
+                    }
+                ]
+            }
+        }
+    },
+    "1959": {
+        "year": 1959,
+        "categories": {
+            "Best Picture": {
+                "categoryName": "Best Picture",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Actor": {
+                "categoryName": "Best Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Laurence Harvey",
+                        "isWinner": false,
+                        "filmTitle": "Room at the Top"
+                    }
+                ]
+            },
+            "Best Actress": {
+                "categoryName": "Best Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Simone Signoret",
+                        "isWinner": false,
+                        "filmTitle": "Room at the Top"
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Hermione Baddeley",
+                        "isWinner": false,
+                        "filmTitle": "Room at the Top"
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Jack Clayton",
+                        "isWinner": false,
+                        "filmTitle": "Room at the Top"
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Room at the Top",
                         "isWinner": false
                     }
                 ]
