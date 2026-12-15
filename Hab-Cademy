@@ -9629,7 +9629,7 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Punch Drunk Love"
+                        "nameOrTitle": "Punch-Drunk Love"
                     },
                     {
                         "slotIndex": 5,
@@ -9671,7 +9671,8 @@
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Adam Sandler (Punch Drunk Love)"
+                        "nameOrTitle": "Adam Sandler",
+                        "filmTitle": "Punch-Drunk Love"
                     },
                     {
                         "slotIndex": 4,
@@ -9756,6 +9757,12 @@
                         "nameOrTitle": "James Franco",
                         "isWinner": false,
                         "filmTitle": "Spider-Man"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Ian McKellen",
+                        "isWinner": false,
+                        "filmTitle": "The Lord of the Rings: The Two Towers"
                     }
                 ]
             },
@@ -9779,6 +9786,18 @@
                         "nameOrTitle": "Sam Raimi",
                         "isWinner": false,
                         "filmTitle": "Spider-Man"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Peter Jackson",
+                        "isWinner": false,
+                        "filmTitle": "The Lord of the Rings: The Two Towers"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Paul Thomas Anderson",
+                        "isWinner": false,
+                        "filmTitle": "Punch-Drunk Love"
                     }
                 ]
             },
@@ -9798,6 +9817,11 @@
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
                         "isWinner": false
                     }
                 ]
@@ -9819,6 +9843,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Spider-Man",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Punch-Drunk Love",
+                        "isWinner": false
                     }
                 ]
             },
@@ -9838,6 +9872,16 @@
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Punch-Drunk Love",
                         "isWinner": false
                     }
                 ]
@@ -9859,6 +9903,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Spider-Man",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Punch-Drunk Love",
+                        "isWinner": false
                     }
                 ]
             },
@@ -9879,6 +9933,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Spider-Man",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Punch-Drunk Love",
+                        "isWinner": false
                     }
                 ]
             },
@@ -9894,6 +9958,11 @@
                         "slotIndex": 1,
                         "nameOrTitle": "Spider-Man",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
                     }
                 ]
             },
@@ -9914,6 +9983,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Spider-Man",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Punch-Drunk Love",
+                        "isWinner": false
                     }
                 ]
             },
@@ -9929,6 +10008,11 @@
                         "slotIndex": 1,
                         "nameOrTitle": "Spider-Man",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
                     }
                 ]
             },
@@ -9943,6 +10027,11 @@
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "Spider-Man",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
                         "isWinner": false
                     }
                 ]
@@ -9964,6 +10053,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "Spider-Man",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Punch-Drunk Love",
+                        "isWinner": false
                     }
                 ]
             },
@@ -9981,6 +10080,16 @@
                         "nameOrTitle": "Rosemary Harris",
                         "isWinner": false,
                         "filmTitle": "Spider-Man"
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Punch-Drunk Love",
+                        "isWinner": true
                     }
                 ]
             }
