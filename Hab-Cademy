@@ -10076,7 +10076,7 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "nameOrTitle": "8 Mile",
                         "isWinner": false
                     },
                     {
@@ -10146,6 +10146,16 @@
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "28 Days Later",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "8 Mile",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Signs",
                         "isWinner": false
                     }
                 ]
