@@ -9754,15 +9754,15 @@
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "James Franco",
+                        "nameOrTitle": "Tom Hanks",
                         "isWinner": false,
-                        "filmTitle": "Spider-Man"
+                        "filmTitle": "Catch Me If You Can"
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Ian McKellen",
+                        "nameOrTitle": "Brendan Gleeson",
                         "isWinner": false,
-                        "filmTitle": "The Lord of the Rings: The Two Towers"
+                        "filmTitle": "28 Days Later"
                     }
                 ]
             },
@@ -9771,9 +9771,9 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Chris Columbus",
+                        "nameOrTitle": "Steven Spielberg",
                         "isWinner": false,
-                        "filmTitle": "Harry Potter and the Chamber of Secrets"
+                        "filmTitle": "Catch Me If You Can"
                     },
                     {
                         "slotIndex": 1,
@@ -9789,9 +9789,9 @@
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Peter Jackson",
+                        "nameOrTitle": "Roman Polanski",
                         "isWinner": false,
-                        "filmTitle": "The Lord of the Rings: The Two Towers"
+                        "filmTitle": "The Pianist"
                     },
                     {
                         "slotIndex": 4,
@@ -9806,7 +9806,7 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "nameOrTitle": "The Pianist",
                         "isWinner": false
                     },
                     {
@@ -9822,6 +9822,11 @@
                     {
                         "slotIndex": 3,
                         "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Catch Me If You Can",
                         "isWinner": false
                     }
                 ]
@@ -9851,7 +9856,7 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Punch-Drunk Love",
+                        "nameOrTitle": "Catch Me If You Can",
                         "isWinner": false
                     }
                 ]
@@ -9881,7 +9886,7 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Punch-Drunk Love",
+                        "nameOrTitle": "Catch Me If You Can",
                         "isWinner": false
                     }
                 ]
@@ -9911,7 +9916,7 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Punch-Drunk Love",
+                        "nameOrTitle": "The Pianist",
                         "isWinner": false
                     }
                 ]
@@ -9936,12 +9941,12 @@
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "nameOrTitle": "The Pianist",
                         "isWinner": false
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Punch-Drunk Love",
+                        "nameOrTitle": "Catch Me If You Can",
                         "isWinner": false
                     }
                 ]
@@ -9963,6 +9968,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "The Lord of the Rings: The Two Towers",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Catch Me If You Can",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Pianist",
+                        "isWinner": false
                     }
                 ]
             },
@@ -9971,7 +9986,7 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Harry Potter and the Chamber of Secrets",
+                        "nameOrTitle": "The Pianist",
                         "isWinner": false
                     },
                     {
@@ -10013,6 +10028,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "The Lord of the Rings: The Two Towers",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Catch Me If You Can",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "28 Days Later",
+                        "isWinner": false
                     }
                 ]
             },
@@ -10022,7 +10047,7 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Harry Potter and the Chamber of Secrets",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
@@ -10033,6 +10058,16 @@
                         "slotIndex": 2,
                         "nameOrTitle": "The Lord of the Rings: The Two Towers",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Pianist",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "28 Days Later",
+                        "isWinner": true
                     }
                 ]
             },
@@ -10056,7 +10091,7 @@
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "The Lord of the Rings: The Two Towers",
+                        "nameOrTitle": "My Big Fat Greek Wedding",
                         "isWinner": false
                     },
                     {
@@ -10080,6 +10115,18 @@
                         "nameOrTitle": "Rosemary Harris",
                         "isWinner": false,
                         "filmTitle": "Spider-Man"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Lainie Kazan",
+                        "isWinner": false,
+                        "filmTitle": "My Big Fat Greek Wedding"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Amy Adams",
+                        "isWinner": false,
+                        "filmTitle": "Catch Me If You Can"
                     }
                 ]
             },
@@ -10089,6 +10136,26 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Punch-Drunk Love",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "My Big Fat Greek Wedding",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "28 Days Later",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Lilo & Stitch",
                         "isWinner": true
                     }
                 ]
