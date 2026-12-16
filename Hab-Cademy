@@ -17002,27 +17002,31 @@
                         "slotIndex": 0,
                         "nameOrTitle": "Inde Navarrette",
                         "filmTitle": "Obsession",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "Mason Reeves",
-                        "filmTitle": "Josephine"
+                        "filmTitle": "Josephine",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 2,
                         "nameOrTitle": "Olivia Wilde",
-                        "filmTitle": "The Invite"
+                        "filmTitle": "The Invite",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 3,
                         "nameOrTitle": "Emily Blunt",
-                        "filmTitle": "Disclosure Day"
+                        "filmTitle": "Disclosure Day",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Zendaya",
-                        "filmTitle": "The Drama"
+                        "nameOrTitle": "Julianne Moore",
+                        "filmTitle": "The Debut",
+                        "isWinner": true
                     }
                 ]
             },
@@ -17052,8 +17056,8 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Jesse Plemons",
-                        "filmTitle": "The Hunger Games: Sunrise on the Reaping"
+                        "nameOrTitle": "Paul Giamatti",
+                        "filmTitle": "The Debut"
                     }
                 ]
             },
@@ -17129,7 +17133,7 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Tuner"
+                        "nameOrTitle": "The Debut"
                     },
                     {
                         "slotIndex": 2,
@@ -17568,20 +17572,24 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Fjord",
-                        "isWinner": true
+                        "nameOrTitle": "",
+                        "isWinner": false
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "isWinner": false
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "isWinner": false
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "isWinner": false
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "isWinner": false
                     }
                 ]
             }
