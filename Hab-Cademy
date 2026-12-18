@@ -17195,8 +17195,8 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Destin Daniel Cretton",
-                        "filmTitle": "Spider-Man: Brand New Day"
+                        "nameOrTitle": "Denis Villeneuve",
+                        "filmTitle": "Dune: Part Three"
                     }
                 ]
             },
@@ -17391,7 +17391,7 @@
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Artifical"
+                        "nameOrTitle": "Dune: Part Three"
                     },
                     {
                         "slotIndex": 4,
@@ -17458,7 +17458,7 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Project Hail Mary"
+                        "nameOrTitle": "Dune: Part Three"
                     }
                 ]
             },
@@ -17484,7 +17484,7 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Backrooms"
+                        "nameOrTitle": "Dune: Part Three"
                     }
                 ]
             },
@@ -17502,7 +17502,7 @@
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Spider-Man: Brand New Day"
+                        "nameOrTitle": "Dune: Part Three"
                     },
                     {
                         "slotIndex": 3,
@@ -17536,7 +17536,7 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Spider-Man: Brand New Day"
+                        "nameOrTitle": "Dune: Part Three"
                     }
                 ]
             },
@@ -17562,7 +17562,7 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "The Drama"
+                        "nameOrTitle": "Dune: Part Three"
                     }
                 ]
             },
@@ -17572,23 +17572,27 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Godzilla Minus Zero",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Project Hail Mary"
+                        "nameOrTitle": "Project Hail Mary",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Spider-Man: Brand New Day"
+                        "nameOrTitle": "Dune: Part Three",
+                        "isWinner": true
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "The Odyssey"
+                        "nameOrTitle": "The Odyssey",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Wildwood"
+                        "nameOrTitle": "Wildwood",
+                        "isWinner": false
                     }
                 ]
             },
@@ -17606,7 +17610,7 @@
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "The Bride!"
+                        "nameOrTitle": "Dune: Part Three"
                     },
                     {
                         "slotIndex": 3,
