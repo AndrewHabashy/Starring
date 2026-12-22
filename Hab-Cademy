@@ -14647,7 +14647,7 @@
                     },
                     {
                         "slotIndex": 7,
-                        "nameOrTitle": "Everybody Wants Some!"
+                        "nameOrTitle": "Everybody Wants Some!!"
                     },
                     {
                         "slotIndex": 8,
@@ -14751,11 +14751,11 @@
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "The Red Turtle"
+                        "nameOrTitle": "Kubo and the Two Strings"
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "My Life as a Zucchini"
+                        "nameOrTitle": "Your Name."
                     },
                     {
                         "slotIndex": 4,
@@ -14774,21 +14774,23 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "A Man Called Ove",
-                        "filmTitle": "Sweden"
+                        "nameOrTitle": "The Handmaiden",
+                        "filmTitle": "South Korea"
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Tanna",
-                        "filmTitle": "Australia"
-                    },
-                    {
-                        "slotIndex": 3,
-                        "nameOrTitle": "A Silent Voice: The Movie",
+                        "nameOrTitle": "Your Name.",
                         "filmTitle": "Japan"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 3,
+                        "nameOrTitle": "Shin Godzilla",
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Train to Busan",
+                        "filmTitle": "South Korea"
                     }
                 ]
             },
@@ -14801,7 +14803,8 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "This Magic Moment"
                     },
                     {
                         "slotIndex": 2
@@ -14811,6 +14814,487 @@
                     },
                     {
                         "slotIndex": 4
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Fences",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Arrival",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Deadpool",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Silence",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Moonlight",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Captain America: Civil War",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "La La Land",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Arrival",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Rogue One: A Star Wars Story",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Hacksaw Ridge",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Rogue One: A Star Wars Story",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "La La Land",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Arrival",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Silence",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Doctor Strange",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Handmaiden",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "La La Land",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Arrival",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Silence",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Moonlight",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Captain America: Civil War",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "La La Land",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Deadpool",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Silence",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Doctor Strange",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Rogue One: A Star Wars Story",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "La La Land",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Arrival",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Manchester by the Sea",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Deadpool",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Jungle Book",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Arrival",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Shin Godzilla",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Doctor Strange",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Rogue One: A Star Wars Story",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Moonlight",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "La La Land",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Manchester by the Sea",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Deadpool",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Everybody Wants Some!!",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Damien Chazelle",
+                        "isWinner": true,
+                        "filmTitle": "La La Land"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Denis Villeneuve",
+                        "isWinner": false,
+                        "filmTitle": "Arrival"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Kenneth Lonergan",
+                        "isWinner": false,
+                        "filmTitle": "Manchester by the Sea"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Martin Scorsese",
+                        "isWinner": false,
+                        "filmTitle": "Silence"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Barry Jenkins",
+                        "isWinner": false,
+                        "filmTitle": "Moonlight"
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "La La Land",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Manchester by the Sea",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Everybody Wants Some!!",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Founder",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Nice Guys",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "La La Land",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Arrival",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Silence",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Moonlight",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Rogue One: A Star Wars Story",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Another Day of Sun",
+                        "isWinner": true,
+                        "filmTitle": "La La Land",
+                        "artistName": "Justin Hurwitz"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "City of Stars",
+                        "isWinner": false,
+                        "filmTitle": "La La Land ",
+                        "artistName": "Justin Hurwitz"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "How Far I'll Go",
+                        "isWinner": false,
+                        "filmTitle": "Moana",
+                        "artistName": "Lin-Manuel Miranda"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Zoo",
+                        "isWinner": false,
+                        "artistName": "Shakira",
+                        "filmTitle": "Zootopia"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Finest Girl (Bin Laden Song)",
+                        "isWinner": false,
+                        "filmTitle": "Popstar: Never Stop Popping",
+                        "artistName": "Andy Samberg"
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Michelle Williams",
+                        "isWinner": false,
+                        "filmTitle": "Manchester by the Sea"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Anya Taylor-Joy",
+                        "isWinner": false,
+                        "filmTitle": "Split"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Naomie Harris",
+                        "isWinner": false,
+                        "filmTitle": "Moonlight"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Tilda Swinton",
+                        "isWinner": false,
+                        "filmTitle": "Doctor Strange"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Viola Davis",
+                        "isWinner": true,
+                        "filmTitle": "Fences"
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Deadpool",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Split",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Train to Busan",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Doctor Strange",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Rogue One: A Star Wars Story",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Live Action Short": {
+                "categoryName": "Best Live Action Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Team Thor",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Battalion to My Beat",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Lost Cause",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Documentary Short": {
+                "categoryName": "Best Documentary Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The White Helmets",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Inasmuch - Spirit of the Norfolk Island Custodian",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Life on Tristan da Cunha",
+                        "isWinner": false
                     }
                 ]
             }
