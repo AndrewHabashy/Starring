@@ -3863,6 +3863,617 @@
                         "nameOrTitle": "The Way We Were"
                     }
                 ]
+            },
+            "Best Actor": {
+                "categoryName": "Best Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Max von Sydow",
+                        "isWinner": true,
+                        "filmTitle": "The Exorcist"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Elliott Gould",
+                        "isWinner": false,
+                        "filmTitle": "The Long Goodbye"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Jack Lemmon",
+                        "isWinner": false,
+                        "filmTitle": "Save the Tiger"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Robert Redford",
+                        "isWinner": false,
+                        "filmTitle": "The Sting"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Al Pacino",
+                        "isWinner": false,
+                        "filmTitle": "Serpico"
+                    }
+                ]
+            },
+            "Best Actress": {
+                "categoryName": "Best Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Ellen Burstyn",
+                        "isWinner": true,
+                        "filmTitle": "The Exorcist"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Meiko Kaji",
+                        "isWinner": false,
+                        "filmTitle": "Lady Snowblood"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Sissy Spacek",
+                        "isWinner": false,
+                        "filmTitle": "Badlands"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Barbra Streisand",
+                        "isWinner": false,
+                        "filmTitle": "The Way We Were"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Nina van Pallandt",
+                        "isWinner": false,
+                        "filmTitle": "The Long Goodbye"
+                    }
+                ]
+            },
+            "Best Supporting Actor": {
+                "categoryName": "Best Supporting Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Jason Miller",
+                        "isWinner": true,
+                        "filmTitle": "The Exorcist"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Paul Newman",
+                        "isWinner": false,
+                        "filmTitle": "The Sting"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harvey Keitel",
+                        "isWinner": false,
+                        "filmTitle": "Mean Streets"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Dustin Hoffman",
+                        "isWinner": false,
+                        "filmTitle": "Papillon"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Jack Gilford",
+                        "isWinner": false,
+                        "filmTitle": "Save the Tiger"
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Linda Blair",
+                        "isWinner": false,
+                        "filmTitle": "The Exorcist"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Tatum O'Neal",
+                        "isWinner": true,
+                        "filmTitle": "Paper Moon"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Candy Clark",
+                        "isWinner": false,
+                        "filmTitle": "American Grafitti"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Madeline Kahn",
+                        "isWinner": false,
+                        "filmTitle": "Paper Moon"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Olivia Hussey",
+                        "isWinner": false,
+                        "filmTitle": "Lost Horizon"
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "William Friedkin",
+                        "isWinner": true,
+                        "filmTitle": "The Exorcist"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Peter Bogdanovich",
+                        "isWinner": false,
+                        "filmTitle": "Paper Moon"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "George Lucas",
+                        "isWinner": false,
+                        "filmTitle": "American Graffiti"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Terrence Malick",
+                        "isWinner": false,
+                        "filmTitle": "Badlands"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "George Roy Hill",
+                        "isWinner": false,
+                        "filmTitle": "The Sting"
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Long Goodbye",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Paper Moon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Serpico",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Way We Were",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Sting",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Way We Were",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Papillon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Live and Let Die",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Paper Moon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Badlands",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Sting",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Johnny Corncob",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Holy Mountain",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Way We Were",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Badlands",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Sting",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Holy Mountain",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Badlands",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Sting",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Way We Were",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Holy Mountain",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Lady Snowblood",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Sting",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Way We Were",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "American Graffiti",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Sting",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Day of the Jackal",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Serpico",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Holy Mountain",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Godzilla vs. Megalon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Battle for the Planet of the Apes",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Fantastic Planet",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Holy Mountain",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Lady Snowblood",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Way We Were",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Mean Streets",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Exorcist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Paper Moon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "American Graffiti",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Sting",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Way We Were",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "American Graffiti",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Badlands",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Sting",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Mean Streets",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Cries and Whispers",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Lady Snowblood",
+                        "isWinner": false,
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Johnny Corncob",
+                        "isWinner": true,
+                        "filmTitle": "Hungary"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Fantastic Planet",
+                        "isWinner": false,
+                        "filmTitle": "France"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Day for Night",
+                        "isWinner": false,
+                        "filmTitle": "France"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Spirit of the Beehive",
+                        "isWinner": false,
+                        "filmTitle": "Spain"
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Johnny Corncob",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Fantastic Planet",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Robin Hood",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Short": {
+                "categoryName": "Best Animated Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "A Charlie Brown Thanksgiving",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Live and Let Die",
+                        "isWinner": true,
+                        "filmTitle": "Live and Let Die",
+                        "artistName": "Paul McCartney"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Way We Were",
+                        "isWinner": false,
+                        "artistName": "Barbra Streisand",
+                        "filmTitle": "The Way We Were"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Love",
+                        "isWinner": false,
+                        "filmTitle": "Robin Hood",
+                        "artistName": "Nancy Adams"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Knockin' on Heaven's Door",
+                        "isWinner": false,
+                        "artistName": "Bob Dylan",
+                        "filmTitle": "Pat Garrett & Billy the Kid"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Are You Man Enough",
+                        "isWinner": false,
+                        "artistName": "Four Tops",
+                        "filmTitle": "Shaft in Africa"
+                    }
+                ]
             }
         }
     },
