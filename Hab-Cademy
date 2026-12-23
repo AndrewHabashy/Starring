@@ -17842,16 +17842,175 @@
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 1,
+                        "nameOrTitle": "Everything Everywhere All At Once"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 2,
+                        "nameOrTitle": "Babylon"
                     },
                     {
                         "slotIndex": 3
                     },
                     {
                         "slotIndex": 4
+                    }
+                ]
+            },
+            "Best Supporting Actor": {
+                "categoryName": "Best Supporting Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Ke Huy Quan",
+                        "isWinner": true,
+                        "filmTitle": "Everything Everywhere All At Once"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Brad Pitt",
+                        "isWinner": false,
+                        "filmTitle": "Babylon"
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Stephanie Hsu",
+                        "isWinner": true,
+                        "filmTitle": "Everything Everywhere All At Once"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Jamie Lee Curtis",
+                        "isWinner": false,
+                        "filmTitle": "Everything Everywhere All At Once"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Jean Smart",
+                        "isWinner": false,
+                        "filmTitle": "Babylon"
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Daniel Kwan and Daniel Scheinert",
+                        "isWinner": true,
+                        "filmTitle": "Everything Everywhere All At Once"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Damien Chazelle",
+                        "isWinner": false,
+                        "filmTitle": "Babylon"
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Everything Everywhere All At Once",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Babylon",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Everything Everywhere All At Once",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Babylon",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Everything Everywhere All At Once",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Babylon",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Everything Everywhere All At Once",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Babylon",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Babylon",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Babylon",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Babylon",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Babylon",
+                        "isWinner": true
                     }
                 ]
             }
