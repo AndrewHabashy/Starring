@@ -17839,21 +17839,27 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Barbarian",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Everything Everywhere All At Once"
+                        "nameOrTitle": "Everything Everywhere All At Once",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Babylon"
+                        "nameOrTitle": "Babylon",
+                        "isWinner": false
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Banshees of Inisherin",
+                        "isWinner": true
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "isWinner": false,
+                        "nameOrTitle": "Aftersun"
                     }
                 ]
             },
@@ -17868,9 +17874,27 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Brad Pitt",
+                        "nameOrTitle": "Paul Dano",
                         "isWinner": false,
-                        "filmTitle": "Babylon"
+                        "filmTitle": "The Fabelmans"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Brendan Gleeson",
+                        "isWinner": false,
+                        "filmTitle": "The Banshees of Inisherin"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Barry Keoghan",
+                        "isWinner": false,
+                        "filmTitle": "The Banshees of Inisherin"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Ralph Fiennes",
+                        "isWinner": false,
+                        "filmTitle": "The Menu"
                     }
                 ]
             },
@@ -17891,9 +17915,21 @@
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Jean Smart",
+                        "nameOrTitle": "Angela Bassett",
                         "isWinner": false,
-                        "filmTitle": "Babylon"
+                        "filmTitle": "Black Panther: Wakanda Forever"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Kerry Condon",
+                        "isWinner": false,
+                        "filmTitle": "The Banshees of Inisherin"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Frankie Corio",
+                        "isWinner": false,
+                        "filmTitle": "Aftersun"
                     }
                 ]
             },
@@ -17911,6 +17947,24 @@
                         "nameOrTitle": "Damien Chazelle",
                         "isWinner": false,
                         "filmTitle": "Babylon"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Martin McDonagh",
+                        "isWinner": false,
+                        "filmTitle": "The Banshees of Inisherin"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Steven Spielberg",
+                        "isWinner": false,
+                        "filmTitle": "The Fabelmans"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Joseph Kosinski",
+                        "isWinner": false,
+                        "filmTitle": "Top Gun: Maverick"
                     }
                 ]
             },
@@ -17926,6 +17980,21 @@
                         "slotIndex": 1,
                         "nameOrTitle": "Babylon",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Banshees of Inisherin",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Fabelmans",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "TÁR",
+                        "isWinner": false
                     }
                 ]
             },
@@ -17940,6 +18009,21 @@
                     {
                         "slotIndex": 1,
                         "nameOrTitle": "Babylon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Northman",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Women Talking",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Batman",
                         "isWinner": false
                     }
                 ]
@@ -17956,6 +18040,21 @@
                         "slotIndex": 1,
                         "nameOrTitle": "Babylon",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Banshees of Inisherin",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Decision to Leave",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "TÁR",
+                        "isWinner": false
                     }
                 ]
             },
@@ -17971,6 +18070,21 @@
                         "slotIndex": 1,
                         "nameOrTitle": "Babylon",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Vengeance",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Top Gun: Maverick",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Aftersun",
+                        "isWinner": false
                     }
                 ]
             },
@@ -17980,7 +18094,27 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Babylon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Avatar: The Way of Water",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Top Gun: Maverick",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Barbarian",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "TÁR",
+                        "isWinner": false
                     }
                 ]
             },
@@ -17991,6 +18125,26 @@
                         "slotIndex": 0,
                         "nameOrTitle": "Babylon",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Avatar: The Way of Water",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Top Gun: Maverick",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Northman",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Fabelmans",
+                        "isWinner": false
                     }
                 ]
             },
@@ -18001,6 +18155,26 @@
                         "slotIndex": 0,
                         "nameOrTitle": "Babylon",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Banshees of Inisherin",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Northman",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Top Gun: Maverick",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Nope",
+                        "isWinner": false
                     }
                 ]
             },
@@ -18010,7 +18184,283 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Babylon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Northman",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Whale",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Black Panther: Wakanda Forever",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Elvis",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar: The Way of Water",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Bones & All",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Northman",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Women Talking",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Glass Onion: A Knives Out Mystery",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar: The Way of Water",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Batman",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Top Gun: Maverick",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Barbarian",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Hundreds of Beavers",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Decision to Leave",
+                        "isWinner": true,
+                        "filmTitle": "South Korea"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "RRR",
+                        "isWinner": false,
+                        "filmTitle": "India"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "All Quiet on the Western Front",
+                        "isWinner": false,
+                        "filmTitle": "Germany"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Close",
+                        "isWinner": false,
+                        "filmTitle": "Belguim"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Speak No Evil",
+                        "isWinner": false,
+                        "filmTitle": "Denmark"
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Naatu Naatu",
+                        "isWinner": true,
+                        "filmTitle": "RRR",
+                        "artistName": "M. M. Keeravani"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Lift Me Up",
+                        "isWinner": false,
+                        "artistName": "Rihanna",
+                        "filmTitle": "Black Panther: Wakanda Forever"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "I Ain't Worried",
+                        "isWinner": false,
+                        "artistName": "One Republic",
+                        "filmTitle": "Top Gun: Maverick"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Marry Me",
+                        "isWinner": false,
+                        "artistName": "Jennifer Lopez",
+                        "filmTitle": "Marry Me"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "My Mind & Me",
+                        "isWinner": false,
+                        "artistName": "Selena Gomez",
+                        "filmTitle": "Selena Gomez: My Mind & Me"
+                    }
+                ]
+            },
+            "Best Documentary Feature": {
+                "categoryName": "Best Documentary Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "\"Sr.\"",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "All the Beauty and the Bloodshed",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Stutz",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Navalny",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Redeem Team",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Guillermo del Toro's Pinocchio",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Entergalactic",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Chip 'n Dale: Rescue Rangers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Puss in Boots: The Last Wish",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Turning Red",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Live Action Short": {
+                "categoryName": "Best Live Action Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "An Irish Goodbye",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Ivalu",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Le Pupille",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Night Ride",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Red Suitcase",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Short": {
+                "categoryName": "Best Animated Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Boy, the Mole, the Fox and the Horse",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Flying Sailor",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Ice Merchants",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "My Year of Dicks",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "An Ostrich Told Me the World Is Fake and I Think I Believe It",
+                        "isWinner": false
                     }
                 ]
             }
