@@ -17637,7 +17637,7 @@
                     },
                     {
                         "slotIndex": 9,
-                        "nameOrTitle": "The Fallout"
+                        "nameOrTitle": "Dune"
                     }
                 ]
             },
@@ -17655,7 +17655,8 @@
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Nicolas Cage (Pig)"
+                        "nameOrTitle": "Cooper Hoffman",
+                        "filmTitle": "Licorice Pizza"
                     },
                     {
                         "slotIndex": 3,
@@ -17685,7 +17686,8 @@
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Nicole Kidman (Being the Ricardos)"
+                        "nameOrTitle": "Jenna Ortega",
+                        "filmTitle": "The Fallout"
                     },
                     {
                         "slotIndex": 4,
@@ -17724,7 +17726,178 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Better Days",
+                        "nameOrTitle": "Drive My Car",
+                        "isWinner": true,
+                        "filmTitle": "Japan"
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Arianna Debose",
+                        "isWinner": true,
+                        "filmTitle": "West Side Story"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Florence Pugh",
+                        "isWinner": false,
+                        "filmTitle": "Black Widow"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Maddie Zegler",
+                        "isWinner": false,
+                        "filmTitle": "The Fallout"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Kirsten Dunst",
+                        "isWinner": false,
+                        "filmTitle": "The Power of the Dog"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Aunjanue Ellis",
+                        "isWinner": false,
+                        "filmTitle": "King Richard"
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Steven Spielberg",
+                        "isWinner": true,
+                        "filmTitle": "West Side Story"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Ryusuke Hamaguchi",
+                        "isWinner": false,
+                        "filmTitle": "Drive My Car"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Sian Heder",
+                        "isWinner": false,
+                        "filmTitle": "CODA"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Joe Wright",
+                        "isWinner": false,
+                        "filmTitle": "Cyrano"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Denis Villeneuve",
+                        "isWinner": false,
+                        "filmTitle": "Dune"
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "King Richard",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Licorice Pizza",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Worst Person in the World",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Fallout",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Petite Maman",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "CODA",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Drive My Car",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dune",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "tick, tick...BOOM!",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Eyes of Tammy Faye",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Mitchells vs. the Machines",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Encanto",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Raya and the Last Dragon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Toldi",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Flee",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Live Action Short": {
+                "categoryName": "Best Live Action Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Please Hold",
                         "isWinner": true
                     }
                 ]
