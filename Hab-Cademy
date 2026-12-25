@@ -17729,6 +17729,30 @@
                         "nameOrTitle": "Drive My Car",
                         "isWinner": true,
                         "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Wheel of Fortune and Fantasy",
+                        "isWinner": false,
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Jujutsu Kaisen 0",
+                        "isWinner": false,
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Petite Maman",
+                        "isWinner": false,
+                        "filmTitle": "France"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Parallel Mothers",
+                        "isWinner": false,
+                        "filmTitle": "Spain"
                     }
                 ]
             },
@@ -17899,6 +17923,397 @@
                         "slotIndex": 0,
                         "nameOrTitle": "Please Hold",
                         "isWinner": true
+                    }
+                ]
+            },
+            "Best Documentary Feature": {
+                "categoryName": "Best Documentary Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Marvel Studios Assembled: The Making of WandaVision",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Untold: Malice at the Palace",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Marvel Studios Assembled: The Making of Shang-Chi and The Legend of The Ten Rings",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Summer of Soul (…Or, When the Revolution Could Not Be Televised)",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Muggsy: Always Believe",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Encanto",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Parallel Mothers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Power of the Dog",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Cyrano",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "No Time to Die",
+                        "isWinner": false,
+                        "filmTitle": "No Time to Die",
+                        "artistName": "Billie Eilish"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "We Don't Talk About Bruno",
+                        "isWinner": true,
+                        "filmTitle": "Encanto",
+                        "artistName": "Lin-Manuel Miranda"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Beyond the Shore",
+                        "isWinner": false,
+                        "filmTitle": "CODA",
+                        "artistName": "Emilia Jones"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Just Look Up",
+                        "isWinner": false,
+                        "artistName": "Ariana Grande and Kid Cudi",
+                        "filmTitle": "Don't Look Up"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Fire in the Sky",
+                        "isWinner": false,
+                        "artistName": "Anderson .Paak",
+                        "filmTitle": "Shang-Chi and the Legend of the Ten Rings"
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "No Time to Die",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "West Side Story",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Cyrano",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Belfast",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Nightmare Alley",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "No Time to Die",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Tragedy of Macbeth",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "West Side Story",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Nightmare Alley",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "West Side Story",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Tragedy of Macbeth",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Drive My Car",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Cruella",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "West Side Story",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dune",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Cyrano",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Nightmare Alley",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "King Richard",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "tick, tick...BOOM!",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "West Side Story",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Worst Person in the World",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Shang-Chi and the Legend of the Ten Rings",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Spider-Man: No Way Home",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "No Time to Die",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Eternals",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Eyes of Tammy Faye",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Coming 2 America",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Cruella",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Dune",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Green Knight",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "West Side Story",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Dune",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "CODA",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Cyrano",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Licorice Pizza",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Documentary Short": {
+                "categoryName": "Best Documentary Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Queen of Basketball",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Audible",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Lead Me Home",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Three Songs for Benazir",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Nuisance Bear",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Short": {
+                "categoryName": "Best Animated Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Robin Robin",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Steakhouse",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Black Slide",
+                        "isWinner": false
                     }
                 ]
             }
@@ -18876,7 +19291,8 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Timothée Chalamet (A Complete Unknown)"
+                        "nameOrTitle": "Timothée Chalamet",
+                        "filmTitle": "Dune: Part Two"
                     }
                 ]
             },
@@ -18887,19 +19303,261 @@
                         "slotIndex": 0,
                         "nameOrTitle": "J.K. Simmons",
                         "filmTitle": "Juror #2",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "filmTitle": "Dune: Part Two",
+                        "nameOrTitle": "Javier Bardem",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "filmTitle": "The Brutalist",
+                        "nameOrTitle": "Guy Pearce",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Channing Tatum",
+                        "filmTitle": "Deadpool & Wolverine",
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 4,
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Rebecca Ferguson",
+                        "isWinner": true,
+                        "filmTitle": "Dune: Part Two"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 1,
+                        "nameOrTitle": "Fernanda Montenegro",
+                        "isWinner": false,
+                        "filmTitle": "I’m Still Here"
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Denis Villeneuve",
+                        "isWinner": false,
+                        "filmTitle": "Dune: Part Two"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 1,
+                        "nameOrTitle": "Brady Corbet",
+                        "isWinner": false,
+                        "filmTitle": "The Brutalist"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 2,
+                        "nameOrTitle": "Walter Salles",
+                        "isWinner": false,
+                        "filmTitle": "I’m Still Here"
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune: Part Two",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Deadpool & Wolverine",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "I’m Still Here",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune: Part Two",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune: Part Two",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Brutalist",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune: Part Two",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Brutalist",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune: Part Two",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Brutalist",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Snack Shack",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "I’m Still Here",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune: Part Two",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Brutalist",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Deadpool & Wolverine",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dune: Part Two",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Brutalist",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Snack Shack",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Brutalist",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Brutalist",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Snack Shack",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "I’m Still Here",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Short": {
+                "categoryName": "Best Animated Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The 21",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Actress": {
+                "categoryName": "Best Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Fernanda Torres",
+                        "isWinner": true,
+                        "filmTitle": "I’m Still Here"
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "I’m Still Here",
+                        "isWinner": true,
+                        "filmTitle": "Brazil"
                     }
                 ]
             }
