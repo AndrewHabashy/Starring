@@ -1,12 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:33:38.416Z",
+  "updatedAt": "2026-12-26T17:34:42.214Z",
   "ratings": [
+    {
+      "slug": "all-my-loving",
+      "film": "All My Loving",
+      "rating": 3.17,
+      "updatedAt": "2026-12-26T17:34:23.824Z"
+    },
+    {
+      "slug": "da-sweet-blood-of-jesus",
+      "film": "Da Sweet Blood of Jesus",
+      "rating": 2.7,
+      "updatedAt": "2026-12-26T17:34:05.215Z"
+    },
+    {
+      "slug": "fast-food-nation",
+      "film": "Fast Food Nation",
+      "rating": 2.91,
+      "updatedAt": "2026-12-26T17:34:12.478Z"
+    },
     {
       "slug": "fist-of-the-north-star",
       "film": "Fist of the North Star",
       "rating": 3.61,
       "updatedAt": "2026-12-26T17:33:36.045Z"
+    },
+    {
+      "slug": "inglourious-basterds",
+      "film": "Inglourious Basterds",
+      "rating": 4.37,
+      "updatedAt": "2026-12-26T17:33:50.346Z"
+    },
+    {
+      "slug": "labyrinth-of-cinema",
+      "film": "Labyrinth of Cinema",
+      "rating": 3.92,
+      "updatedAt": "2026-12-26T17:34:35.123Z"
     },
     {
       "slug": "love-and-cameras-in-america",
@@ -15,10 +45,58 @@
       "updatedAt": "2026-12-26T17:33:28.970Z"
     },
     {
+      "slug": "on-the-beach",
+      "film": "On the Beach",
+      "rating": 3.54,
+      "updatedAt": "2026-12-26T17:34:08.846Z"
+    },
+    {
       "slug": "reconciliation",
       "film": "Reconciliation",
       "rating": 3.15,
       "updatedAt": "2026-12-26T17:33:30.816Z"
+    },
+    {
+      "slug": "red-sparrow",
+      "film": "Red Sparrow",
+      "rating": 2.94,
+      "updatedAt": "2026-12-26T17:34:20.050Z"
+    },
+    {
+      "slug": "the-dirty-dozen",
+      "film": "The Dirty Dozen",
+      "rating": 3.85,
+      "updatedAt": "2026-12-26T17:34:27.662Z"
+    },
+    {
+      "slug": "the-last-sentence",
+      "film": "The Last Sentence",
+      "rating": 3.33,
+      "updatedAt": "2026-12-26T17:34:31.431Z"
+    },
+    {
+      "slug": "the-lovely-bones",
+      "film": "The Lovely Bones",
+      "rating": 3.44,
+      "updatedAt": "2026-12-26T17:34:16.201Z"
+    },
+    {
+      "slug": "thoroughly-modern-millie",
+      "film": "Thoroughly Modern Millie",
+      "rating": 3.29,
+      "updatedAt": "2026-12-26T17:33:57.474Z"
+    },
+    {
+      "slug": "waffles-and-bullet-holes-a-return-to-sioux-falls",
+      "film": "Waffles and Bullet Holes: A Return to Sioux Falls",
+      "rating": 3.83,
+      "updatedAt": "2026-12-26T17:34:01.149Z"
+    },
+    {
+      "slug": "witness-for-the-prosecution",
+      "film": "Witness for the Prosecution",
+      "rating": 4,
+      "updatedAt": "2026-12-26T17:34:38.862Z"
     }
   ]
 }
