@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:33:32.428Z",
+  "updatedAt": "2026-12-26T17:33:38.416Z",
   "ratings": [
+    {
+      "slug": "fist-of-the-north-star",
+      "film": "Fist of the North Star",
+      "rating": 3.61,
+      "updatedAt": "2026-12-26T17:33:36.045Z"
+    },
     {
       "slug": "love-and-cameras-in-america",
       "film": "Love and Cameras in America",
