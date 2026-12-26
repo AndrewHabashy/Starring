@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:34:42.214Z",
+  "updatedAt": "2026-12-26T17:35:37.757Z",
   "ratings": [
+    {
+      "slug": "a-fistful-of-fingers",
+      "film": "A Fistful of Fingers",
+      "rating": 2.89,
+      "updatedAt": "2026-12-26T17:35:26.767Z"
+    },
+    {
+      "slug": "a-little-princess",
+      "film": "A Little Princess",
+      "rating": 3.58,
+      "updatedAt": "2026-12-26T17:34:47.113Z"
+    },
+    {
+      "slug": "a-very-murray-christmas",
+      "film": "A Very Murray Christmas",
+      "rating": 2.68,
+      "updatedAt": "2026-12-26T17:35:33.448Z"
+    },
     {
       "slug": "all-my-loving",
       "film": "All My Loving",
@@ -9,10 +27,46 @@
       "updatedAt": "2026-12-26T17:34:23.824Z"
     },
     {
+      "slug": "apocalypse-now",
+      "film": "Apocalypse Now",
+      "rating": 4.43,
+      "updatedAt": "2026-12-26T17:35:34.099Z"
+    },
+    {
+      "slug": "buena-vista-social-club",
+      "film": "Buena Vista Social Club",
+      "rating": 3.97,
+      "updatedAt": "2026-12-26T17:35:27.451Z"
+    },
+    {
+      "slug": "cowboys-aliens",
+      "film": "Cowboys & Aliens",
+      "rating": 2.39,
+      "updatedAt": "2026-12-26T17:35:31.245Z"
+    },
+    {
       "slug": "da-sweet-blood-of-jesus",
       "film": "Da Sweet Blood of Jesus",
       "rating": 2.7,
       "updatedAt": "2026-12-26T17:34:05.215Z"
+    },
+    {
+      "slug": "downsizing",
+      "film": "Downsizing",
+      "rating": 2.41,
+      "updatedAt": "2026-12-26T17:35:31.829Z"
+    },
+    {
+      "slug": "dracula-dead-and-loving-it",
+      "film": "Dracula: Dead and Loving It",
+      "rating": 2.87,
+      "updatedAt": "2026-12-26T17:35:18.766Z"
+    },
+    {
+      "slug": "drunken-monkey",
+      "film": "Drunken Monkey",
+      "rating": 3.25,
+      "updatedAt": "2026-12-26T17:35:14.354Z"
     },
     {
       "slug": "fast-food-nation",
@@ -27,10 +81,40 @@
       "updatedAt": "2026-12-26T17:33:36.045Z"
     },
     {
+      "slug": "full-metal-jacket",
+      "film": "Full Metal Jacket",
+      "rating": 4.19,
+      "updatedAt": "2026-12-26T17:35:34.870Z"
+    },
+    {
+      "slug": "green-hell",
+      "film": "Green Hell",
+      "rating": 3.03,
+      "updatedAt": "2026-12-26T17:35:25.226Z"
+    },
+    {
+      "slug": "hollow-man",
+      "film": "Hollow Man",
+      "rating": 2.8,
+      "updatedAt": "2026-12-26T17:35:32.701Z"
+    },
+    {
+      "slug": "how-do-you-know",
+      "film": "How Do You Know",
+      "rating": 2.34,
+      "updatedAt": "2026-12-26T17:35:18.049Z"
+    },
+    {
       "slug": "inglourious-basterds",
       "film": "Inglourious Basterds",
       "rating": 4.37,
       "updatedAt": "2026-12-26T17:33:50.346Z"
+    },
+    {
+      "slug": "killer-joe",
+      "film": "Killer Joe",
+      "rating": 3.5,
+      "updatedAt": "2026-12-26T17:35:30.485Z"
     },
     {
       "slug": "labyrinth-of-cinema",
@@ -39,16 +123,40 @@
       "updatedAt": "2026-12-26T17:34:35.123Z"
     },
     {
+      "slug": "life-is-but-a-dream",
+      "film": "Life is But a Dream",
+      "rating": 3.25,
+      "updatedAt": "2026-12-26T17:35:28.323Z"
+    },
+    {
+      "slug": "louder-than-bombs",
+      "film": "Louder Than Bombs",
+      "rating": 3.47,
+      "updatedAt": "2026-12-26T17:35:09.012Z"
+    },
+    {
       "slug": "love-and-cameras-in-america",
       "film": "Love and Cameras in America",
       "rating": 3.7,
       "updatedAt": "2026-12-26T17:33:28.970Z"
     },
     {
+      "slug": "officer-down",
+      "film": "Officer Down",
+      "rating": 2.02,
+      "updatedAt": "2026-12-26T17:35:20.442Z"
+    },
+    {
       "slug": "on-the-beach",
       "film": "On the Beach",
       "rating": 3.54,
       "updatedAt": "2026-12-26T17:34:08.846Z"
+    },
+    {
+      "slug": "pixels",
+      "film": "Pixels",
+      "rating": 3.44,
+      "updatedAt": "2026-12-26T17:35:24.527Z"
     },
     {
       "slug": "reconciliation",
@@ -63,10 +171,70 @@
       "updatedAt": "2026-12-26T17:34:20.050Z"
     },
     {
+      "slug": "savage",
+      "film": "Savage",
+      "rating": 3.3,
+      "updatedAt": "2026-12-26T17:35:24.094Z"
+    },
+    {
+      "slug": "seven-brides-for-seven-brothers",
+      "film": "Seven Brides for Seven Brothers",
+      "rating": 3.47,
+      "updatedAt": "2026-12-26T17:35:26.005Z"
+    },
+    {
+      "slug": "song-to-song",
+      "film": "Song to Song",
+      "rating": 3,
+      "updatedAt": "2026-12-26T17:35:29.811Z"
+    },
+    {
+      "slug": "tabu-a-story-of-the-south-seas",
+      "film": "Tabu: A Story of the South Seas",
+      "rating": 3.87,
+      "updatedAt": "2026-12-26T17:35:11.668Z"
+    },
+    {
+      "slug": "the-ballad-of-buster-scruggs",
+      "film": "The Ballad of Buster Scruggs",
+      "rating": 3.65,
+      "updatedAt": "2026-12-26T17:35:21.175Z"
+    },
+    {
       "slug": "the-dirty-dozen",
       "film": "The Dirty Dozen",
       "rating": 3.85,
       "updatedAt": "2026-12-26T17:34:27.662Z"
+    },
+    {
+      "slug": "the-empty-table",
+      "film": "The Empty Table",
+      "rating": 3.53,
+      "updatedAt": "2026-12-26T17:35:36.174Z"
+    },
+    {
+      "slug": "the-french-dispatch-of-the-liberty-kansas-evening-sun",
+      "film": "The French Dispatch of the Liberty, Kansas Evening Sun",
+      "rating": 3.66,
+      "updatedAt": "2026-12-26T17:35:35.455Z"
+    },
+    {
+      "slug": "the-front-runner",
+      "film": "The Front Runner",
+      "rating": 3.04,
+      "updatedAt": "2026-12-26T17:35:23.080Z"
+    },
+    {
+      "slug": "the-ghost-sonata",
+      "film": "The Ghost Sonata",
+      "rating": 2.94,
+      "updatedAt": "2026-12-26T17:35:29.107Z"
+    },
+    {
+      "slug": "the-great-dictator",
+      "film": "The Great Dictator",
+      "rating": 4.33,
+      "updatedAt": "2026-12-26T17:35:17.587Z"
     },
     {
       "slug": "the-last-sentence",
@@ -81,16 +249,34 @@
       "updatedAt": "2026-12-26T17:34:16.201Z"
     },
     {
+      "slug": "the-way-back",
+      "film": "The Way Back",
+      "rating": 3.5,
+      "updatedAt": "2026-12-26T17:35:36.997Z"
+    },
+    {
       "slug": "thoroughly-modern-millie",
       "film": "Thoroughly Modern Millie",
       "rating": 3.29,
       "updatedAt": "2026-12-26T17:33:57.474Z"
     },
     {
+      "slug": "three-seats-for-the-26th",
+      "film": "Three Seats for the 26th",
+      "rating": 3.4,
+      "updatedAt": "2026-12-26T17:35:22.366Z"
+    },
+    {
       "slug": "waffles-and-bullet-holes-a-return-to-sioux-falls",
       "film": "Waffles and Bullet Holes: A Return to Sioux Falls",
       "rating": 3.83,
       "updatedAt": "2026-12-26T17:34:01.149Z"
+    },
+    {
+      "slug": "what-women-want",
+      "film": "What Women Want",
+      "rating": 2.88,
+      "updatedAt": "2026-12-26T17:35:19.602Z"
     },
     {
       "slug": "witness-for-the-prosecution",
