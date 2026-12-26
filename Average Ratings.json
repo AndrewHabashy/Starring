@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:36:38.826Z",
+  "updatedAt": "2026-12-26T17:37:47.230Z",
   "ratings": [
     {
       "slug": "a-fistful-of-fingers",
@@ -51,6 +51,12 @@
       "updatedAt": "2026-12-26T17:35:27.451Z"
     },
     {
+      "slug": "cameron-winter-at-carnegie-hall",
+      "film": "Cameron Winter at Carnegie Hall",
+      "rating": 4.36,
+      "updatedAt": "2026-12-26T17:37:38.211Z"
+    },
+    {
       "slug": "cowboys-aliens",
       "film": "Cowboys & Aliens",
       "rating": 2.39,
@@ -90,7 +96,7 @@
       "slug": "fist-of-the-north-star",
       "film": "Fist of the North Star",
       "rating": 3.61,
-      "updatedAt": "2026-12-26T17:33:36.045Z"
+      "updatedAt": "2026-12-26T17:37:34.754Z"
     },
     {
       "slug": "full-metal-jacket",
@@ -132,7 +138,7 @@
       "slug": "inglourious-basterds",
       "film": "Inglourious Basterds",
       "rating": 4.37,
-      "updatedAt": "2026-12-26T17:33:50.346Z"
+      "updatedAt": "2026-12-26T17:37:40.596Z"
     },
     {
       "slug": "junior",
@@ -174,7 +180,7 @@
       "slug": "love-and-cameras-in-america",
       "film": "Love and Cameras in America",
       "rating": 3.7,
-      "updatedAt": "2026-12-26T17:33:28.970Z"
+      "updatedAt": "2026-12-26T17:37:19.149Z"
     },
     {
       "slug": "melies-tales-of-terror",
@@ -222,7 +228,7 @@
       "slug": "reconciliation",
       "film": "Reconciliation",
       "rating": 3.15,
-      "updatedAt": "2026-12-26T17:33:30.816Z"
+      "updatedAt": "2026-12-26T17:37:20.997Z"
     },
     {
       "slug": "red-sparrow",
@@ -366,7 +372,7 @@
       "slug": "thoroughly-modern-millie",
       "film": "Thoroughly Modern Millie",
       "rating": 3.29,
-      "updatedAt": "2026-12-26T17:33:57.474Z"
+      "updatedAt": "2026-12-26T17:37:46.999Z"
     },
     {
       "slug": "three-seats-for-the-26th",
