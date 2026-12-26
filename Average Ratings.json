@@ -1,12 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:35:37.757Z",
+  "updatedAt": "2026-12-26T17:36:38.826Z",
   "ratings": [
     {
       "slug": "a-fistful-of-fingers",
       "film": "A Fistful of Fingers",
       "rating": 2.89,
       "updatedAt": "2026-12-26T17:35:26.767Z"
+    },
+    {
+      "slug": "a-hole-in-the-head",
+      "film": "A Hole in the Head",
+      "rating": 3.15,
+      "updatedAt": "2026-12-26T17:35:39.402Z"
     },
     {
       "slug": "a-little-princess",
@@ -31,6 +37,12 @@
       "film": "Apocalypse Now",
       "rating": 4.43,
       "updatedAt": "2026-12-26T17:35:34.099Z"
+    },
+    {
+      "slug": "australia",
+      "film": "Australia",
+      "rating": 2.95,
+      "updatedAt": "2026-12-26T17:36:03.662Z"
     },
     {
       "slug": "buena-vista-social-club",
@@ -87,6 +99,18 @@
       "updatedAt": "2026-12-26T17:35:34.870Z"
     },
     {
+      "slug": "gosford-park",
+      "film": "Gosford Park",
+      "rating": 3.65,
+      "updatedAt": "2026-12-26T17:35:42.528Z"
+    },
+    {
+      "slug": "grand-prix",
+      "film": "Grand Prix",
+      "rating": 3.79,
+      "updatedAt": "2026-12-26T17:36:12.367Z"
+    },
+    {
       "slug": "green-hell",
       "film": "Green Hell",
       "rating": 3.03,
@@ -111,6 +135,12 @@
       "updatedAt": "2026-12-26T17:33:50.346Z"
     },
     {
+      "slug": "junior",
+      "film": "Junior",
+      "rating": 2.5,
+      "updatedAt": "2026-12-26T17:35:40.739Z"
+    },
+    {
       "slug": "killer-joe",
       "film": "Killer Joe",
       "rating": 3.5,
@@ -121,6 +151,12 @@
       "film": "Labyrinth of Cinema",
       "rating": 3.92,
       "updatedAt": "2026-12-26T17:34:35.123Z"
+    },
+    {
+      "slug": "last-vegas",
+      "film": "Last Vegas",
+      "rating": 2.87,
+      "updatedAt": "2026-12-26T17:35:46.712Z"
     },
     {
       "slug": "life-is-but-a-dream",
@@ -141,6 +177,24 @@
       "updatedAt": "2026-12-26T17:33:28.970Z"
     },
     {
+      "slug": "melies-tales-of-terror",
+      "film": "Méliès: Tales of Terror",
+      "rating": 3.03,
+      "updatedAt": "2026-12-26T17:35:55.263Z"
+    },
+    {
+      "slug": "music-of-the-heart",
+      "film": "Music of the Heart",
+      "rating": 3.2,
+      "updatedAt": "2026-12-26T17:35:40.165Z"
+    },
+    {
+      "slug": "oblivion",
+      "film": "Oblivion",
+      "rating": 2.58,
+      "updatedAt": "2026-12-26T17:35:45.297Z"
+    },
+    {
       "slug": "officer-down",
       "film": "Officer Down",
       "rating": 2.02,
@@ -157,6 +211,12 @@
       "film": "Pixels",
       "rating": 3.44,
       "updatedAt": "2026-12-26T17:35:24.527Z"
+    },
+    {
+      "slug": "postcard",
+      "film": "Postcard",
+      "rating": 3.53,
+      "updatedAt": "2026-12-26T17:35:47.441Z"
     },
     {
       "slug": "reconciliation",
@@ -189,10 +249,34 @@
       "updatedAt": "2026-12-26T17:35:29.811Z"
     },
     {
+      "slug": "starting-over",
+      "film": "Starting Over",
+      "rating": 3.32,
+      "updatedAt": "2026-12-26T17:36:20.800Z"
+    },
+    {
+      "slug": "super",
+      "film": "Super",
+      "rating": 3.26,
+      "updatedAt": "2026-12-26T17:35:43.891Z"
+    },
+    {
       "slug": "tabu-a-story-of-the-south-seas",
       "film": "Tabu: A Story of the South Seas",
       "rating": 3.87,
       "updatedAt": "2026-12-26T17:35:11.668Z"
+    },
+    {
+      "slug": "tess",
+      "film": "Tess",
+      "rating": 3.85,
+      "updatedAt": "2026-12-26T17:35:44.608Z"
+    },
+    {
+      "slug": "the-awful-truth",
+      "film": "The Awful Truth",
+      "rating": 3.88,
+      "updatedAt": "2026-12-26T17:36:34.323Z"
     },
     {
       "slug": "the-ballad-of-buster-scruggs",
@@ -237,6 +321,18 @@
       "updatedAt": "2026-12-26T17:35:17.587Z"
     },
     {
+      "slug": "the-hindenburg",
+      "film": "The Hindenburg",
+      "rating": 3.01,
+      "updatedAt": "2026-12-26T17:35:51.111Z"
+    },
+    {
+      "slug": "the-imaginarium-of-doctor-parnassus",
+      "film": "The Imaginarium of Doctor Parnassus",
+      "rating": 3.24,
+      "updatedAt": "2026-12-26T17:36:07.874Z"
+    },
+    {
       "slug": "the-last-sentence",
       "film": "The Last Sentence",
       "rating": 3.33,
@@ -249,10 +345,22 @@
       "updatedAt": "2026-12-26T17:34:16.201Z"
     },
     {
+      "slug": "the-red-tent",
+      "film": "The Red Tent",
+      "rating": 3.47,
+      "updatedAt": "2026-12-26T17:36:16.616Z"
+    },
+    {
       "slug": "the-way-back",
       "film": "The Way Back",
       "rating": 3.5,
       "updatedAt": "2026-12-26T17:35:36.997Z"
+    },
+    {
+      "slug": "the-woman-in-the-window",
+      "film": "The Woman in the Window",
+      "rating": 3.71,
+      "updatedAt": "2026-12-26T17:35:41.498Z"
     },
     {
       "slug": "thoroughly-modern-millie",
@@ -267,10 +375,40 @@
       "updatedAt": "2026-12-26T17:35:22.366Z"
     },
     {
+      "slug": "thx-1138",
+      "film": "THX 1138",
+      "rating": 3.39,
+      "updatedAt": "2026-12-26T17:35:59.229Z"
+    },
+    {
+      "slug": "topsy-turvy",
+      "film": "Topsy-Turvy",
+      "rating": 3.86,
+      "updatedAt": "2026-12-26T17:36:25.172Z"
+    },
+    {
+      "slug": "trash",
+      "film": "Trash",
+      "rating": 3.46,
+      "updatedAt": "2026-12-26T17:36:29.684Z"
+    },
+    {
+      "slug": "vozes-de-paracatu-e-bento",
+      "film": "Vozes de Paracatu e Bento",
+      "rating": 3.44,
+      "updatedAt": "2026-12-26T17:35:45.945Z"
+    },
+    {
       "slug": "waffles-and-bullet-holes-a-return-to-sioux-falls",
       "film": "Waffles and Bullet Holes: A Return to Sioux Falls",
       "rating": 3.83,
       "updatedAt": "2026-12-26T17:34:01.149Z"
+    },
+    {
+      "slug": "werwulf",
+      "film": "Werwulf",
+      "rating": 3.84,
+      "updatedAt": "2026-12-26T17:35:43.114Z"
     },
     {
       "slug": "what-women-want",
