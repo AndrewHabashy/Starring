@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T17:33:32.428Z",
+  "ratings": [
+    {
+      "slug": "love-and-cameras-in-america",
+      "film": "Love and Cameras in America",
+      "rating": 3.7,
+      "updatedAt": "2026-12-26T17:33:28.970Z"
+    },
+    {
+      "slug": "reconciliation",
+      "film": "Reconciliation",
+      "rating": 3.15,
+      "updatedAt": "2026-12-26T17:33:30.816Z"
+    }
+  ]
+}
