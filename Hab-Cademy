@@ -7376,8 +7376,8 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Kevin Costner",
-                        "filmTitle": "Bull Durham"
+                        "nameOrTitle": "Forest Whitaker",
+                        "filmTitle": "Bird"
                     },
                     {
                         "slotIndex": 1,
@@ -7632,21 +7632,27 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "The Last Temptation of Christ"
+                        "nameOrTitle": "The Last Temptation of Christ",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Beetlejuice"
+                        "nameOrTitle": "Beetlejuice",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Die Hard"
+                        "nameOrTitle": "Die Hard",
+                        "isWinner": false
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 3,
+                        "nameOrTitle": "Bird",
+                        "isWinner": true
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 4,
+                        "isWinner": false
                     }
                 ]
             },
