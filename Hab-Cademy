@@ -5204,6 +5204,16 @@
                         "nameOrTitle": "The Message"
                     }
                 ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Outlaw Josey Wales",
+                        "isWinner": true
+                    }
+                ]
             }
         }
     },
