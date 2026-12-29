@@ -12738,7 +12738,7 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "High School Musical 3"
+                        "nameOrTitle": "High School Musical 3: Senior Year"
                     },
                     {
                         "slotIndex": 2,
@@ -12758,11 +12758,11 @@
                     },
                     {
                         "slotIndex": 6,
-                        "nameOrTitle": "The Hurt Locker"
+                        "nameOrTitle": "The Curious Case of Benjamin Button"
                     },
                     {
                         "slotIndex": 7,
-                        "nameOrTitle": "Still Walking"
+                        "nameOrTitle": "Pineapple Express"
                     },
                     {
                         "slotIndex": 8,
@@ -12805,8 +12805,39 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Scarlett Johansson (Vicky Cristina Barcelona)",
-                        "isWinner": true
+                        "nameOrTitle": "Scarlett Johansson",
+                        "isWinner": false,
+                        "filmTitle": "Vicky Cristina Barcelona"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Angelina Jolie",
+                        "isWinner": false,
+                        "filmTitle": "Changeling"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Amanda Seyfried",
+                        "isWinner": false,
+                        "filmTitle": "Mamma Mia!"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Cate Blanchett",
+                        "isWinner": false,
+                        "filmTitle": "The Curious Case of Benjamin Button"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Kate Winslet",
+                        "isWinner": true,
+                        "filmTitle": "The Reader"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Gwyneth Paltrow",
+                        "isWinner": false,
+                        "filmTitle": "Two Lovers"
                     }
                 ]
             },
@@ -12817,6 +12848,30 @@
                         "slotIndex": 0,
                         "nameOrTitle": "Penélope Cruz (Vicky Cristina Barcelona)",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Gwyneth Paltrow",
+                        "isWinner": false,
+                        "filmTitle": "Iron Man"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Taraji P. Henson",
+                        "isWinner": false,
+                        "filmTitle": "The Curious Case of Benjamin Button"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Marisa Tomei",
+                        "isWinner": false,
+                        "filmTitle": "The Wrestler"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Tilda Swinton",
+                        "isWinner": false,
+                        "filmTitle": "Burn After Reading"
                     }
                 ]
             },
@@ -12826,7 +12881,533 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Linha de Passe",
+                        "isWinner": false,
+                        "filmTitle": "Brazil"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Still Walking",
+                        "isWinner": true,
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Ponyo",
+                        "isWinner": false,
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Let the Right One In",
+                        "isWinner": false,
+                        "filmTitle": "Sweden"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Tokyo Sonata",
+                        "isWinner": false,
+                        "filmTitle": "Japan"
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Changeling",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "High School Musical 3: Senior Year",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Iron Man",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Mamma Mia!",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Dark Knight",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Kenny Ortega",
+                        "isWinner": false,
+                        "filmTitle": "High School Musical 3: Senior Year"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Jon Favreau",
+                        "isWinner": true,
+                        "filmTitle": "Iron Man"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Charlie Kaufman",
+                        "isWinner": false,
+                        "filmTitle": "Synecdoche, New York"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Christopher Nolan",
+                        "isWinner": false,
+                        "filmTitle": "The Dark Knight"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "David Fincher",
+                        "isWinner": false,
+                        "filmTitle": "The Curious Case of Benjamin Button"
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Now or Never",
+                        "isWinner": false,
+                        "filmTitle": "High School Musical 3: Senior Year",
+                        "artistName": "Matthew Gerrard & Robbie Nevil"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "This is Me",
+                        "isWinner": true,
+                        "filmTitle": "Camp Rock",
+                        "artistName": "Demi Lovato & Joe Jonas"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "A Night to Remember",
+                        "isWinner": false,
+                        "filmTitle": "High School Musical 3: Senior Year",
+                        "artistName": "Matthew Gerrard & Robbie Nevil"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Hasta La Vista",
+                        "isWinner": false,
+                        "filmTitle": "Camp Rock",
+                        "artistName": "Jordan Francis & Roshon Fegan"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "High School Musical",
+                        "isWinner": false,
+                        "filmTitle": "High School Musical 3: Senior Year",
+                        "artistName": "Matthew Gerrard & Robbie Nevil"
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "High School Musical 3: Senior Year",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Iron Man",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Mamma Mia!",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Dark Knight",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Curious Case of Benjamin Button",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "High School Musical 3: Senior Year",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Iron Man",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Chronicles of Narnia: Prince Caspian",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Dark Knight",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Curious Case of Benjamin Button",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "High School Musical 3: Senior Year",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Iron Man",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Dark Knight",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Curious Case of Benjamin Button",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Minutemen",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Iron Man",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Mamma Mia!",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Slumdog Millionaire",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Bedtime Stories",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Chronicles of Narnia: Prince Caspian",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Iron Man",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Dark Knight",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Curious Case of Benjamin Button",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "In Bruges",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Synecdoche, New York",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Iron Man",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Dark Knight",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Curious Case of Benjamin Button",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Synecdoche, New York",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Chronicles of Narnia: Prince Caspian",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Iron Man",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Forgetting Sarah Marshall",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Mamma Mia!",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Camp Rock",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Step Brothers",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Supporting Actor": {
+                "categoryName": "Best Supporting Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Heath Ledger",
+                        "isWinner": true,
+                        "filmTitle": "The Dark Knight"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Ralph Fiennes",
+                        "isWinner": false,
+                        "filmTitle": "In Bruges"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Robert Downey Jr. ",
+                        "isWinner": false,
+                        "filmTitle": "Tropic Thunder"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Ralph Fiennes",
+                        "isWinner": false,
+                        "filmTitle": "The Reader"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Javier Bardem",
+                        "isWinner": false,
+                        "filmTitle": "Vicky Cristina Barcelona"
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Dark Knight",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Curious Case of Benjamin Button",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Tropic Thunder",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Hellboy II: The Golden Army",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Saw V",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "WALL-E",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Ponyo",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Kung Fu Panda",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Bolt",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Star Wars: The Clone Wars",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "WALL-E",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Curious Case of Benjamin Button",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Milk",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Slumdog Millionaire",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "In Bruges",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Tropic Thunder",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Synecdoche, New York",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Pineapple Express",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Two Lovers",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Live Action Short": {
+                "categoryName": "Best Live Action Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Our Anguilla",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Documentary Short": {
+                "categoryName": "Best Documentary Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Nauru 1973",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Documentary Feature": {
+                "categoryName": "Best Documentary Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Food I",
+                        "isWinner": false
                     }
                 ]
             }
@@ -13009,6 +13590,26 @@
                     {
                         "slotIndex": 4,
                         "nameOrTitle": "Sam Raimi (Drag Me to Hell)"
+                    }
+                ]
+            },
+            "Best Animated Short": {
+                "categoryName": "Best Animated Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "A Matter of Loaf and Death",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Documentary Feature": {
+                "categoryName": "Best Documentary Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Food, Inc.",
+                        "isWinner": false
                     }
                 ]
             }
@@ -14244,8 +14845,8 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Patricia Arquette",
-                        "filmTitle": "Boyhood"
+                        "nameOrTitle": "Anne Hathaway",
+                        "filmTitle": "Interstellar"
                     }
                 ]
             },
@@ -14301,8 +14902,8 @@
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Scarlett Johansson",
-                        "filmTitle": "Captain America: The Winter Soldier"
+                        "nameOrTitle": "Patricia Arquette",
+                        "filmTitle": "Boyhood"
                     },
                     {
                         "slotIndex": 4,
