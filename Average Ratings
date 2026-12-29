@@ -1,432 +1,975 @@
-{
-  "version": 1,
-  "updatedAt": "2026-12-26T17:37:47.230Z",
-  "ratings": [
-    {
-      "slug": "a-fistful-of-fingers",
-      "film": "A Fistful of Fingers",
-      "rating": 2.89,
-      "updatedAt": "2026-12-26T17:35:26.767Z"
-    },
-    {
-      "slug": "a-hole-in-the-head",
-      "film": "A Hole in the Head",
-      "rating": 3.15,
-      "updatedAt": "2026-12-26T17:35:39.402Z"
-    },
-    {
-      "slug": "a-little-princess",
-      "film": "A Little Princess",
-      "rating": 3.58,
-      "updatedAt": "2026-12-26T17:34:47.113Z"
-    },
-    {
-      "slug": "a-very-murray-christmas",
-      "film": "A Very Murray Christmas",
-      "rating": 2.68,
-      "updatedAt": "2026-12-26T17:35:33.448Z"
-    },
-    {
-      "slug": "all-my-loving",
-      "film": "All My Loving",
-      "rating": 3.17,
-      "updatedAt": "2026-12-26T17:34:23.824Z"
-    },
-    {
-      "slug": "apocalypse-now",
-      "film": "Apocalypse Now",
-      "rating": 4.43,
-      "updatedAt": "2026-12-26T17:35:34.099Z"
-    },
-    {
-      "slug": "australia",
-      "film": "Australia",
-      "rating": 2.95,
-      "updatedAt": "2026-12-26T17:36:03.662Z"
-    },
-    {
-      "slug": "buena-vista-social-club",
-      "film": "Buena Vista Social Club",
-      "rating": 3.97,
-      "updatedAt": "2026-12-26T17:35:27.451Z"
-    },
-    {
-      "slug": "cameron-winter-at-carnegie-hall",
-      "film": "Cameron Winter at Carnegie Hall",
-      "rating": 4.36,
-      "updatedAt": "2026-12-26T17:37:38.211Z"
-    },
-    {
-      "slug": "cowboys-aliens",
-      "film": "Cowboys & Aliens",
-      "rating": 2.39,
-      "updatedAt": "2026-12-26T17:35:31.245Z"
-    },
-    {
-      "slug": "da-sweet-blood-of-jesus",
-      "film": "Da Sweet Blood of Jesus",
-      "rating": 2.7,
-      "updatedAt": "2026-12-26T17:34:05.215Z"
-    },
-    {
-      "slug": "downsizing",
-      "film": "Downsizing",
-      "rating": 2.41,
-      "updatedAt": "2026-12-26T17:35:31.829Z"
-    },
-    {
-      "slug": "dracula-dead-and-loving-it",
-      "film": "Dracula: Dead and Loving It",
-      "rating": 2.87,
-      "updatedAt": "2026-12-26T17:35:18.766Z"
-    },
-    {
-      "slug": "drunken-monkey",
-      "film": "Drunken Monkey",
-      "rating": 3.25,
-      "updatedAt": "2026-12-26T17:35:14.354Z"
-    },
-    {
-      "slug": "fast-food-nation",
-      "film": "Fast Food Nation",
-      "rating": 2.91,
-      "updatedAt": "2026-12-26T17:34:12.478Z"
-    },
-    {
-      "slug": "fist-of-the-north-star",
-      "film": "Fist of the North Star",
-      "rating": 3.61,
-      "updatedAt": "2026-12-26T17:37:34.754Z"
-    },
-    {
-      "slug": "full-metal-jacket",
-      "film": "Full Metal Jacket",
-      "rating": 4.19,
-      "updatedAt": "2026-12-26T17:35:34.870Z"
-    },
-    {
-      "slug": "gosford-park",
-      "film": "Gosford Park",
-      "rating": 3.65,
-      "updatedAt": "2026-12-26T17:35:42.528Z"
-    },
-    {
-      "slug": "grand-prix",
-      "film": "Grand Prix",
-      "rating": 3.79,
-      "updatedAt": "2026-12-26T17:36:12.367Z"
-    },
-    {
-      "slug": "green-hell",
-      "film": "Green Hell",
-      "rating": 3.03,
-      "updatedAt": "2026-12-26T17:35:25.226Z"
-    },
-    {
-      "slug": "hollow-man",
-      "film": "Hollow Man",
-      "rating": 2.8,
-      "updatedAt": "2026-12-26T17:35:32.701Z"
-    },
-    {
-      "slug": "how-do-you-know",
-      "film": "How Do You Know",
-      "rating": 2.34,
-      "updatedAt": "2026-12-26T17:35:18.049Z"
-    },
-    {
-      "slug": "inglourious-basterds",
-      "film": "Inglourious Basterds",
-      "rating": 4.37,
-      "updatedAt": "2026-12-26T17:37:40.596Z"
-    },
-    {
-      "slug": "junior",
-      "film": "Junior",
-      "rating": 2.5,
-      "updatedAt": "2026-12-26T17:35:40.739Z"
-    },
-    {
-      "slug": "killer-joe",
-      "film": "Killer Joe",
-      "rating": 3.5,
-      "updatedAt": "2026-12-26T17:35:30.485Z"
-    },
-    {
-      "slug": "labyrinth-of-cinema",
-      "film": "Labyrinth of Cinema",
-      "rating": 3.92,
-      "updatedAt": "2026-12-26T17:34:35.123Z"
-    },
-    {
-      "slug": "last-vegas",
-      "film": "Last Vegas",
-      "rating": 2.87,
-      "updatedAt": "2026-12-26T17:35:46.712Z"
-    },
-    {
-      "slug": "life-is-but-a-dream",
-      "film": "Life is But a Dream",
-      "rating": 3.25,
-      "updatedAt": "2026-12-26T17:35:28.323Z"
-    },
-    {
-      "slug": "louder-than-bombs",
-      "film": "Louder Than Bombs",
-      "rating": 3.47,
-      "updatedAt": "2026-12-26T17:35:09.012Z"
-    },
-    {
-      "slug": "love-and-cameras-in-america",
-      "film": "Love and Cameras in America",
-      "rating": 3.7,
-      "updatedAt": "2026-12-26T17:37:19.149Z"
-    },
-    {
-      "slug": "melies-tales-of-terror",
-      "film": "Méliès: Tales of Terror",
-      "rating": 3.03,
-      "updatedAt": "2026-12-26T17:35:55.263Z"
-    },
-    {
-      "slug": "music-of-the-heart",
-      "film": "Music of the Heart",
-      "rating": 3.2,
-      "updatedAt": "2026-12-26T17:35:40.165Z"
-    },
-    {
-      "slug": "oblivion",
-      "film": "Oblivion",
-      "rating": 2.58,
-      "updatedAt": "2026-12-26T17:35:45.297Z"
-    },
-    {
-      "slug": "officer-down",
-      "film": "Officer Down",
-      "rating": 2.02,
-      "updatedAt": "2026-12-26T17:35:20.442Z"
-    },
-    {
-      "slug": "on-the-beach",
-      "film": "On the Beach",
-      "rating": 3.54,
-      "updatedAt": "2026-12-26T17:34:08.846Z"
-    },
-    {
-      "slug": "pixels",
-      "film": "Pixels",
-      "rating": 3.44,
-      "updatedAt": "2026-12-26T17:35:24.527Z"
-    },
-    {
-      "slug": "postcard",
-      "film": "Postcard",
-      "rating": 3.53,
-      "updatedAt": "2026-12-26T17:35:47.441Z"
-    },
-    {
-      "slug": "reconciliation",
-      "film": "Reconciliation",
-      "rating": 3.15,
-      "updatedAt": "2026-12-26T17:37:20.997Z"
-    },
-    {
-      "slug": "red-sparrow",
-      "film": "Red Sparrow",
-      "rating": 2.94,
-      "updatedAt": "2026-12-26T17:34:20.050Z"
-    },
-    {
-      "slug": "savage",
-      "film": "Savage",
-      "rating": 3.3,
-      "updatedAt": "2026-12-26T17:35:24.094Z"
-    },
-    {
-      "slug": "seven-brides-for-seven-brothers",
-      "film": "Seven Brides for Seven Brothers",
-      "rating": 3.47,
-      "updatedAt": "2026-12-26T17:35:26.005Z"
-    },
-    {
-      "slug": "song-to-song",
-      "film": "Song to Song",
-      "rating": 3,
-      "updatedAt": "2026-12-26T17:35:29.811Z"
-    },
-    {
-      "slug": "starting-over",
-      "film": "Starting Over",
-      "rating": 3.32,
-      "updatedAt": "2026-12-26T17:36:20.800Z"
-    },
-    {
-      "slug": "super",
-      "film": "Super",
-      "rating": 3.26,
-      "updatedAt": "2026-12-26T17:35:43.891Z"
-    },
-    {
-      "slug": "tabu-a-story-of-the-south-seas",
-      "film": "Tabu: A Story of the South Seas",
-      "rating": 3.87,
-      "updatedAt": "2026-12-26T17:35:11.668Z"
-    },
-    {
-      "slug": "tess",
-      "film": "Tess",
-      "rating": 3.85,
-      "updatedAt": "2026-12-26T17:35:44.608Z"
-    },
-    {
-      "slug": "the-awful-truth",
-      "film": "The Awful Truth",
-      "rating": 3.88,
-      "updatedAt": "2026-12-26T17:36:34.323Z"
-    },
-    {
-      "slug": "the-ballad-of-buster-scruggs",
-      "film": "The Ballad of Buster Scruggs",
-      "rating": 3.65,
-      "updatedAt": "2026-12-26T17:35:21.175Z"
-    },
-    {
-      "slug": "the-dirty-dozen",
-      "film": "The Dirty Dozen",
-      "rating": 3.85,
-      "updatedAt": "2026-12-26T17:34:27.662Z"
-    },
-    {
-      "slug": "the-empty-table",
-      "film": "The Empty Table",
-      "rating": 3.53,
-      "updatedAt": "2026-12-26T17:35:36.174Z"
-    },
-    {
-      "slug": "the-french-dispatch-of-the-liberty-kansas-evening-sun",
-      "film": "The French Dispatch of the Liberty, Kansas Evening Sun",
-      "rating": 3.66,
-      "updatedAt": "2026-12-26T17:35:35.455Z"
-    },
-    {
-      "slug": "the-front-runner",
-      "film": "The Front Runner",
-      "rating": 3.04,
-      "updatedAt": "2026-12-26T17:35:23.080Z"
-    },
-    {
-      "slug": "the-ghost-sonata",
-      "film": "The Ghost Sonata",
-      "rating": 2.94,
-      "updatedAt": "2026-12-26T17:35:29.107Z"
-    },
-    {
-      "slug": "the-great-dictator",
-      "film": "The Great Dictator",
-      "rating": 4.33,
-      "updatedAt": "2026-12-26T17:35:17.587Z"
-    },
-    {
-      "slug": "the-hindenburg",
-      "film": "The Hindenburg",
-      "rating": 3.01,
-      "updatedAt": "2026-12-26T17:35:51.111Z"
-    },
-    {
-      "slug": "the-imaginarium-of-doctor-parnassus",
-      "film": "The Imaginarium of Doctor Parnassus",
-      "rating": 3.24,
-      "updatedAt": "2026-12-26T17:36:07.874Z"
-    },
-    {
-      "slug": "the-last-sentence",
-      "film": "The Last Sentence",
-      "rating": 3.33,
-      "updatedAt": "2026-12-26T17:34:31.431Z"
-    },
-    {
-      "slug": "the-lovely-bones",
-      "film": "The Lovely Bones",
-      "rating": 3.44,
-      "updatedAt": "2026-12-26T17:34:16.201Z"
-    },
-    {
-      "slug": "the-red-tent",
-      "film": "The Red Tent",
-      "rating": 3.47,
-      "updatedAt": "2026-12-26T17:36:16.616Z"
-    },
-    {
-      "slug": "the-way-back",
-      "film": "The Way Back",
-      "rating": 3.5,
-      "updatedAt": "2026-12-26T17:35:36.997Z"
-    },
-    {
-      "slug": "the-woman-in-the-window",
-      "film": "The Woman in the Window",
-      "rating": 3.71,
-      "updatedAt": "2026-12-26T17:35:41.498Z"
-    },
-    {
-      "slug": "thoroughly-modern-millie",
-      "film": "Thoroughly Modern Millie",
-      "rating": 3.29,
-      "updatedAt": "2026-12-26T17:37:46.999Z"
-    },
-    {
-      "slug": "three-seats-for-the-26th",
-      "film": "Three Seats for the 26th",
-      "rating": 3.4,
-      "updatedAt": "2026-12-26T17:35:22.366Z"
-    },
-    {
-      "slug": "thx-1138",
-      "film": "THX 1138",
-      "rating": 3.39,
-      "updatedAt": "2026-12-26T17:35:59.229Z"
-    },
-    {
-      "slug": "topsy-turvy",
-      "film": "Topsy-Turvy",
-      "rating": 3.86,
-      "updatedAt": "2026-12-26T17:36:25.172Z"
-    },
-    {
-      "slug": "trash",
-      "film": "Trash",
-      "rating": 3.46,
-      "updatedAt": "2026-12-26T17:36:29.684Z"
-    },
-    {
-      "slug": "vozes-de-paracatu-e-bento",
-      "film": "Vozes de Paracatu e Bento",
-      "rating": 3.44,
-      "updatedAt": "2026-12-26T17:35:45.945Z"
-    },
-    {
-      "slug": "waffles-and-bullet-holes-a-return-to-sioux-falls",
-      "film": "Waffles and Bullet Holes: A Return to Sioux Falls",
-      "rating": 3.83,
-      "updatedAt": "2026-12-26T17:34:01.149Z"
-    },
-    {
-      "slug": "werwulf",
-      "film": "Werwulf",
-      "rating": 3.84,
-      "updatedAt": "2026-12-26T17:35:43.114Z"
-    },
-    {
-      "slug": "what-women-want",
-      "film": "What Women Want",
-      "rating": 2.88,
-      "updatedAt": "2026-12-26T17:35:19.602Z"
-    },
-    {
-      "slug": "witness-for-the-prosecution",
-      "film": "Witness for the Prosecution",
-      "rating": 4,
-      "updatedAt": "2026-12-26T17:34:38.862Z"
-    }
-  ]
-}
+Aaron Burns - Mother (2016): 2.86 / 5
+Aaron Horvath - The Super Mario Bros. Movie (2023): 3.21 / 5
+Aaron Horvath - The Super Mario Galaxy Movie (2026): 2.88 / 5
+Aaron Horvath - Teen Titans Go! To the Movies (2018): 3.24 / 5
+Aaron Schneider - Greyhound (2020): 3.25 / 5
+Aaron Schneider - Get Low (2009): 3.38 / 5
+Aaron Schneider - Two Soldiers (2003): 3.29 / 5
+Aaron Sorkin - The Trial of the Chicago 7 (2020): 3.78 / 5
+Aaron Sorkin - The Social Reckoning (2026): 2.95 / 5
+Aaron Sorkin - Molly's Game (2017): 3.59 / 5
+Aaron Sorkin - Being the Ricardos (2021): 3.00 / 5
+Abbas Kiarostami - Taste of Cherry (1997): 4.32 / 5
+Abbas Kiarostami - Close-Up (1990): 4.40 / 5
+Abbas Kiarostami - Where Is the Friend's House? (1987): 4.37 / 5
+Abbas Kiarostami - Certified Copy (2010): 4.07 / 5
+Abbas Kiarostami - Life, and Nothing More… (1992): 4.30 / 5
+Abbas Kiarostami - Through the Olive Trees (1994): 4.17 / 5
+Abbas Kiarostami - The Wind Will Carry Us (1999): 4.07 / 5
+Abbas Kiarostami - Like Someone in Love (2012): 3.83 / 5
+Abbas Kiarostami - To Each His Own Cinema (2007): 3.47 / 5
+Abbas Kiarostami - Venice 70: Future Reloaded (2013): 3.35 / 5
+Abbas Kiarostami - Ten (2002): 3.85 / 5
+Abbas Kiarostami - 24 Frames (2017): 3.74 / 5
+Abbas Kiarostami - Homework (1989): 4.06 / 5
+Abbas Kiarostami - Lumière & Company (1995): 3.50 / 5
+Abbas Kiarostami - The Traveler (1974): 3.89 / 5
+Abbas Kiarostami - Shirin (2008): 3.51 / 5
+Abbas Kiarostami - The Bread and Alley (1970): 3.69 / 5
+Abbas Kiarostami - Colors (1976): 3.67 / 5
+Abbas Kiarostami - Two Solutions to One Problem (1975): 3.49 / 5
+Abbas Kiarostami - First Case, Second Case (1979): 3.81 / 5
+Abbas Kiarostami - The Report (1977): 3.57 / 5
+Abbas Kiarostami - Experience (1973): 3.61 / 5
+Abbas Kiarostami - The Chorus (1982): 3.83 / 5
+Abbas Kiarostami - Breaktime (1972): 3.46 / 5
+Abbas Kiarostami - A Wedding Suit (1976): 3.69 / 5
+Abbas Kiarostami - So Can I (1975): 3.30 / 5
+Abbas Kiarostami - Five Dedicated to Ozu (2003): 3.54 / 5
+Abbas Kiarostami - Orderly or Disorderly? (1981): 3.61 / 5
+Abbas Kiarostami - Tickets (2005): 3.55 / 5
+Abbas Kiarostami - First Graders (1984): 3.73 / 5
+Abbas Kiarostami - ABC Africa (2001): 3.45 / 5
+Abbas Kiarostami - Toothache (1980): 3.37 / 5
+Abbas Kiarostami - Fellow Citizen (1983): 3.44 / 5
+Abbas Kiarostami - Tribute to the Teachers (1977): 3.34 / 5
+Abbas Kiarostami - 10 on Ten (2004): 3.55 / 5
+Abbas Kiarostami - Solution No. 1 (1978): 3.53 / 5
+Abbas Kiarostami - Víctor Erice – Abbas Kiarostami: Correspondences (2007): 3.68 / 5
+Abbas Kiarostami - Roads of Kiarostami (2006): 3.57 / 5
+Abbas Kiarostami - Seagull Eggs (2008): 3.50 / 5
+Abbas Kiarostami - Persian Carpet (2007): 3.35 / 5
+Abbas Kiarostami - No (2010): 3.33 / 5
+Abbas Kiarostami - Is There a Place to Approach? (2006): 3.30 / 5
+Abbas Kiarostami - Take Me Home (2016): 3.42 / 5
+Abbas Kiarostami - The Birth of Light (1997): 3.20 / 5
+Abbas Kiarostami - How to Make Use of Leisure Time: Painting (1977): 3.44 / 5
+Abby Kohn - I Feel Pretty (2018): 2.48 / 5
+Abel Ferrara - King of New York (1990): 3.76 / 5
+Abel Ferrara - Ms .45 (1981): 3.77 / 5
+Abel Ferrara - Bad Lieutenant (1992): 3.77 / 5
+Abel Ferrara - The Addiction (1995): 3.63 / 5
+Abel Ferrara - New Rose Hotel (1998): 3.39 / 5
+Abel Ferrara - Body Snatchers (1993): 3.30 / 5
+Abel Ferrara - The Driller Killer (1979): 3.06 / 5
+Abel Ferrara - The Funeral (1996): 3.69 / 5
+Abel Ferrara - Pasolini (2014): 3.32 / 5
+Abel Ferrara - Dangerous Game (1993): 3.52 / 5
+Abel Ferrara - Fear City (1984): 3.12 / 5
+Abel Ferrara - Tommaso (2019): 3.49 / 5
+Abel Ferrara - China Girl (1987): 3.52 / 5
+Abel Ferrara - Siberia (2020): 3.02 / 5
+Abel Ferrara - 4:44 Last Day on Earth (2011): 3.22 / 5
+Abel Ferrara - The Blackout (1997): 3.59 / 5
+Abel Ferrara - Zeros and Ones (2021): 2.96 / 5
+Abel Ferrara - Go Go Tales (2007): 3.59 / 5
+Abel Ferrara - Padre Pio (2022): 2.76 / 5
+Abel Ferrara - 'R Xmas (2001): 3.31 / 5
+Abel Ferrara - Welcome to New York (2014): 3.40 / 5
+Abel Ferrara - Mary (2005): 3.53 / 5
+Abel Ferrara - 42 One Dream Rush (2010): 3.14 / 5
+Abel Ferrara - 9 Lives of a Wet Pussy (1976): 2.44 / 5
+Abel Ferrara - Cat Chaser (1989): 2.70 / 5
+Abel Ferrara - The Projectionist (2019): 3.24 / 5
+Abel Ferrara - Subway Stories (1997): 3.26 / 5
+Abel Ferrara - The Gladiator (1986): 2.74 / 5
+Abel Ferrara - Napoli, Napoli, Napoli (2009): 3.39 / 5
+Abel Ferrara - Chelsea on the Rocks (2008): 3.26 / 5
+Abel Ferrara - Sportin' Life (2020): 3.29 / 5
+Abel Ferrara - Mulberry St. (2010): 3.38 / 5
+Abel Ferrara - Piazza Vittorio (2017): 3.37 / 5
+Abel Ferrara - Alive in France (2017): 3.30 / 5
+Abel Ferrara - Turn in the Wound (2024): 2.93 / 5
+Abel Ferrara - Crime Story: Pilot (1986): 3.55 / 5
+Abel Ferrara - Talking with the Vampires (2018): 3.39 / 5
+Abel Ferrara - Nicky's Film (1971): 2.84 / 5
+Abel Ferrara - Could This Be Love (1973): 3.21 / 5
+Abu Bakr Shawky - The Stories (2025): 3.96 / 5
+Abu Bakr Shawky - 30/30 Vision: Three Decades of Strand Releasing (2019): 3.17 / 5
+Abu Bakr Shawky - Yomeddine (2018): 3.61 / 5
+Abu Bakr Shawky - Hajjan (2023): 3.51 / 5
+Adam Elliot - Memoir of a Snail (2024): 4.19 / 5
+Adam Elliot - Mary and Max (2009): 4.27 / 5
+Adam Elliot - Harvie Krumpet (2003): 3.98 / 5
+Adam Elliot - Uncle (1997): 3.68 / 5
+Adam Elliot - Cousin (1999): 3.69 / 5
+Adam Elliot - Brother (2000): 3.76 / 5
+Adam Elliot - Ernie Biscuit (2015): 3.72 / 5
+Adam Elliot - Human Behavioural Case Studies. Series One. (1996): 3.14 / 5
+Adam McKay - Don't Look Up (2021): 3.07 / 5
+Adam McKay - The Big Short (2015): 3.86 / 5
+Adam McKay - Step Brothers (2008): 3.48 / 5
+Adam McKay - Anchorman: The Legend of Ron Burgundy (2004): 3.49 / 5
+Adam McKay - The Other Guys (2010): 3.29 / 5
+Adam McKay - Vice (2018): 3.50 / 5
+Adam McKay - Talladega Nights: The Ballad of Ricky Bobby (2006): 3.36 / 5
+Adam McKay - Anchorman 2: The Legend Continues (2013): 3.06 / 5
+Adam McKay - Wake Up, Ron Burgundy: The Lost Movie (2004): 3.14 / 5
+Adam McKay - The Landlord (2007): 3.82 / 5
+Adam McKay - Good Cop, Baby Cop (2007): 3.58 / 5
+Adam McKay - The Procedure (2007): 3.28 / 5
+Adam McKay - Green Team (2007): 3.23 / 5
+Adam McKay - The Unbelievably Sweet Alpacas (2014): 3.08 / 5
+Adam Rehmeier - Dinner in America (2020): 4.01 / 5
+Adam Rehmeier - Snack Shack (2024): 3.59 / 5
+Adam Rehmeier - Carolina Caroline (2025): 3.44 / 5
+Adam Rehmeier - The Bunny Game (2011): 1.95 / 5
+Adam Shankman - Hairspray (2007): 3.59 / 5
+Adam Shankman - A Walk to Remember (2002): 3.49 / 5
+Adam Shankman - The Wedding Planner (2001): 2.72 / 5
+Adam Shankman - Bedtime Stories (2008): 2.95 / 5
+Adam Shankman - The Pacifier (2005): 2.79 / 5
+Adam Shankman - Disenchanted (2022): 2.29 / 5
+Adam Shankman - Cheaper by the Dozen 2 (2005): 3.14 / 5
+Adam Shankman - Stop! That! Train! (2026): 3.06 / 5
+Adam Shankman - The Man with the Bag (2026): 2.25 / 5
+Adam Shankman - Rock of Ages (2012): 2.76 / 5
+Adam Shankman - What Men Want (2019): 2.49 / 5
+Adam Shankman - Bringing Down the House (2003): 2.66 / 5
+Adam Shankman - Prop 8: The Musical (2008): 3.38 / 5
+Adam Shankman - Zac Efron's Pool Party (2009): 2.66 / 5
+Adam Wingard - Godzilla vs. Kong (2021): 2.85 / 5
+Adam Wingard - Godzilla × Kong: The New Empire (2024): 2.72 / 5
+Adam Wingard - You're Next (2011): 3.34 / 5
+Adam Wingard - Death Note (2017): 1.50 / 5
+Adam Wingard - V/H/S (2012): 2.78 / 5
+Adam Wingard - The Guest (2014): 3.40 / 5
+Adam Wingard - Blair Witch (2016): 2.47 / 5
+Adam Wingard - V/H/S/2 (2013): 2.98 / 5
+Adam Wingard - Onslaught (2026): 2.69 / 5
+Adam Wingard - The ABCs of Death (2012): 2.46 / 5
+Adam Wingard - A Horrible Way to Die (2010): 2.88 / 5
+Adam Wingard - Autoerotic (2011): 2.59 / 5
+Adam Wingard - 60 Seconds of Solitude in Year Zero (2011): 3.08 / 5
+Adam Wingard - Pop Skull (2007): 3.12 / 5
+Adam Wingard - Home Sick (2007): 2.95 / 5
+Adam Wingard - Laura Panic (2008): 3.15 / 5
+Adil El Arbi - Bad Boys: Ride or Die (2024): 3.18 / 5
+Adil El Arbi - Ms. Marvel (2022): 2.65 / 5
+Adil El Arbi - Bad Boys for Life (2020): 2.97 / 5
+Adil El Arbi - Rebel (2022): 3.80 / 5
+Adil El Arbi - 7 Dogs (2026): 2.62 / 5
+Adil El Arbi - Black (2015): 3.27 / 5
+Adil El Arbi - Gangsta (2018): 3.21 / 5
+Adil El Arbi - Gangstas (2025): 3.20 / 5
+Adil El Arbi - Image (2014): 3.24 / 5
+Adil El Arbi - Soil (2021): 3.49 / 5
+Adrian Grünberg - Rambo: Last Blood (2019): 2.62 / 5
+Adrian Grünberg - Get the Gringo (2012): 3.15 / 5
+Adrian Grünberg - The Black Demon (2023): 1.61 / 5
+Adrian Grünberg - Protector (2025): 2.40 / 5
+Adrian Lyne - Jacob's Ladder (1990): 3.88 / 5
+Adrian Lyne - Lolita (1997): 3.07 / 5
+Adrian Lyne - Fatal Attraction (1987): 3.48 / 5
+Adrian Lyne - Deep Water (2022): 2.34 / 5
+Adrian Lyne - Flashdance (1983): 3.17 / 5
+Adrian Lyne - Indecent Proposal (1993): 2.92 / 5
+Adrian Lyne - Unfaithful (2002): 3.24 / 5
+Adrian Lyne - 9½ Weeks (1986): 2.92 / 5
+Adrian Lyne - Foxes (1980): 3.23 / 5
+Agnès Varda - Cléo from 5 to 7 (1962): 4.17 / 5
+Agnès Varda - Le Bonheur (1965): 4.15 / 5
+Agnès Varda - Vagabond (1985): 4.10 / 5
+Agnès Varda - The Gleaners and I (2000): 4.26 / 5
+Agnès Varda - One Sings, the Other Doesn't (1977): 4.14 / 5
+Agnès Varda - Faces Places (2017): 4.14 / 5
+Agnès Varda - The Beaches of Agnès (2008): 4.32 / 5
+Agnès Varda - Black Panthers (1968): 4.13 / 5
+Agnès Varda - La Pointe Courte (1955): 3.71 / 5
+Agnès Varda - Jane B. by Agnès V. (1988): 4.00 / 5
+Agnès Varda - Along the Coast (1958): 3.96 / 5
+Agnès Varda - Varda by Agnès (2019): 4.06 / 5
+Agnès Varda - Uncle Yanco (1967): 4.07 / 5
+Agnès Varda - Hello Cubans (1963): 4.03 / 5
+Agnès Varda - Jacquot de Nantes (1991): 4.16 / 5
+Agnès Varda - Daguerréotypes (1975): 4.02 / 5
+Agnès Varda - One Hundred and One Nights (1995): 3.75 / 5
+Agnès Varda - Mur Murs (1981): 3.98 / 5
+Agnès Varda - Women Reply (1975): 3.63 / 5
+Agnès Varda - Kung-Fu Master! (1988): 3.60 / 5
+Agnès Varda - Far from Vietnam (1967): 3.90 / 5
+Agnès Varda - Diary of a Pregnant Woman (1958): 3.69 / 5
+Agnès Varda - Lions Love (1969): 3.38 / 5
+Agnès Varda - Documenteur (1981): 3.78 / 5
+Agnès Varda - The Creatures (1966): 3.50 / 5
+Agnès Varda - Ulysse (1983): 3.92 / 5
+Agnès Varda - Fiancés on the Bridge (1962): 3.40 / 5
+Agnès Varda - The Pleasure of Love in Iran (1976): 3.49 / 5
+Agnès Varda - You've Got Beautiful Stairs, You Know... (1986): 3.38 / 5
+Agnès Varda - Tribute to Zgougou the Cat (2002): 3.99 / 5
+Agnès Varda - The Young Girls Turn 25 (1993): 3.81 / 5
+Agnès Varda - Agnès Varda: From Here to There (2011): 4.06 / 5
+Agnès Varda - The Gleaners and I: Two Years Later (2002): 3.81 / 5
+Agnès Varda - The So-Called Caryatids (1984): 3.75 / 5
+Agnès Varda - Pier Paolo Pasolini - Agnès Varda - New York - 1967 (2022): 3.83 / 5
+Agnès Varda - O Seasons, O Castles (1958): 3.64 / 5
+Agnès Varda - The World of Jacques Demy (1995): 3.76 / 5
+Agnès Varda - The Vanishing Lion (2003): 3.44 / 5
+Agnès Varda - Les 3 Boutons (2015): 3.13 / 5
+Agnès Varda - Elsa the Rose (1966): 3.68 / 5
+Agnès Varda - Seven Rooms, Kitchen, Bathroom, for Sale (1984): 3.57 / 5
+Agnès Varda - Ydessa, the Bears and etc. (2004): 3.62 / 5
+Agnès Varda - Nausicaa (1971): 3.47 / 5
+Agnès Varda - Cléo from 5 to 7: Remembrances and Anecdotes (2005): 3.87 / 5
+Agnès Varda - In Chris Marker's Studio (2011): 3.68 / 5
+Agnès Varda - One Minute for One Image (1983): 3.65 / 5
+Agnès Varda - 20 Little Films (2012): 3.27 / 5
+Agnès Varda - The Little Story of Gwen from French Brittany (2008): 3.42 / 5
+Agnès Varda - Rue Daguerre in 2005 (2005): 3.61 / 5
+Agnès Varda - Henri Langlois vu par... (2014): 3.22 / 5
+Agnès Varda - Vagabond: Remembrances, Interviews, Notes and Comments (2003): 3.65 / 5
+Agnès Varda - Some Widows of Noirmoutier (2006): 3.63 / 5
+Agnès Varda - More So-called Caryatids (2005): 3.15 / 5
+Agnès Varda - The Story of an Old Lady (2003): 3.53 / 5
+Agnès Varda - Christmas Carole (1966): 3.37 / 5
+Agnès Varda - Cinévardaphoto (2004): 3.57 / 5
+Agnès Varda - Agnès Tells a Sad and Happy Story (2008): 3.62 / 5
+Agnès Varda - Souvenirs and Evocations (2008): 3.37 / 5
+Agnès Varda - Un salut à Henri Langlois (2014): 3.40 / 5
+Akira Kurosawa - Seven Samurai (1954): 4.60 / 5
+Akira Kurosawa - Ran (1985): 4.51 / 5
+Akira Kurosawa - Ikiru (1952): 4.52 / 5
+Akira Kurosawa - High and Low (1963): 4.61 / 5
+Akira Kurosawa - Rashomon (1950): 4.19 / 5
+Akira Kurosawa - Yojimbo (1961): 4.30 / 5
+Akira Kurosawa - Dreams (1990): 4.24 / 5
+Akira Kurosawa - Throne of Blood (1957): 4.26 / 5
+Akira Kurosawa - The Hidden Fortress (1958): 4.15 / 5
+Akira Kurosawa - Sanjuro (1962): 4.14 / 5
+Akira Kurosawa - Kagemusha (1980): 4.23 / 5
+Akira Kurosawa - Red Beard (1965): 4.39 / 5
+Akira Kurosawa - Dersu Uzala (1975): 4.30 / 5
+Akira Kurosawa - Stray Dog (1949): 4.02 / 5
+Akira Kurosawa - The Bad Sleep Well (1960): 4.12 / 5
+Akira Kurosawa - Drunken Angel (1948): 3.91 / 5
+Akira Kurosawa - The Idiot (1951): 3.58 / 5
+Akira Kurosawa - Dodes'ka-den (1970): 3.71 / 5
+Akira Kurosawa - Madadayo (1993): 3.83 / 5
+Akira Kurosawa - I Live in Fear (1955): 3.74 / 5
+Akira Kurosawa - Sanshiro Sugata (1943): 3.35 / 5
+Akira Kurosawa - Rhapsody in August (1991): 3.69 / 5
+Akira Kurosawa - One Wonderful Sunday (1947): 3.78 / 5
+Akira Kurosawa - No Regrets for Our Youth (1946): 3.59 / 5
+Akira Kurosawa - The Lower Depths (1957): 3.59 / 5
+Akira Kurosawa - Scandal (1950): 3.51 / 5
+Akira Kurosawa - The Men Who Tread on the Tiger's Tail (1945): 3.32 / 5
+Akira Kurosawa - The Quiet Duel (1949): 3.61 / 5
+Akira Kurosawa - The Most Beautiful (1944): 2.69 / 5
+Akira Kurosawa - Sanshiro Sugata, Part Two (1945): 2.87 / 5
+Akira Kurosawa - Song of the Horse (1970): 3.13 / 5
+Akira Kurosawa - Those Who Make Tomorrow (1946): 3.19 / 5
+Akiva Schaffer - The Naked Gun (2025): 3.26 / 5
+Akiva Schaffer - Popstar: Never Stop Never Stopping (2016): 3.64 / 5
+Akiva Schaffer - Hot Rod (2007): 3.55 / 5
+Akiva Schaffer - Chip 'n Dale: Rescue Rangers (2022): 3.25 / 5
+Akiva Schaffer - The Watch (2012): 2.60 / 5
+Akiva Schaffer - The Lonely Island Presents: The Unauthorized Bash Brothers Experience (2019): 3.49 / 5
+Akiva Schaffer - Michael Bolton's Big, Sexy Valentine's Day Special (2017): 3.45 / 5
+Akiva Schaffer - Awesometown (2006): 3.57 / 5
+Akiva Schaffer - SNL Presents: A Very Gilly Christmas (2009): 3.34 / 5
+Akiva Schaffer - White Power (2001): 3.50 / 5
+Akiva Schaffer - Regarding Ardy (2003): 3.58 / 5
+Akiva Schaffer - Football Town (2005): 3.60 / 5
+Alain Resnais - Hiroshima Mon Amour (1959): 4.14 / 5
+Alain Resnais - Last Year at Marienbad (1961): 4.08 / 5
+Alain Resnais - Night and Fog (1956): 4.56 / 5
+Alain Resnais - Je T'Aime, Je T'Aime (1968): 3.82 / 5
+Alain Resnais - My American Uncle (1980): 3.89 / 5
+Alain Resnais - Far from Vietnam (1967): 3.90 / 5
+Alain Resnais - Muriel, or the Time of Return (1963): 3.74 / 5
+Alain Resnais - Statues Also Die (1953): 3.82 / 5
+Alain Resnais - Providence (1977): 3.78 / 5
+Alain Resnais - Same Old Song (1997): 3.72 / 5
+Alain Resnais - All the World's Memory (1956): 3.94 / 5
+Alain Resnais - The War Is Over (1966): 3.70 / 5
+Alain Resnais - Wild Grass (2009): 3.45 / 5
+Alain Resnais - Mélo (1986): 3.71 / 5
+Alain Resnais - The Song of Styrene (1958): 3.64 / 5
+Alain Resnais - You Ain't Seen Nothin' Yet (2012): 3.59 / 5
+Alain Resnais - Stavisky... (1974): 3.28 / 5
+Alain Resnais - Smoking / No Smoking (1993): 3.77 / 5
+Alain Resnais - Private Fears in Public Places (2006): 3.58 / 5
+Alain Resnais - Guernica (1951): 3.62 / 5
+Alain Resnais - Love Unto Death (1984): 3.49 / 5
+Alain Resnais - Van Gogh (1948): 3.41 / 5
+Alain Resnais - Life Is a Bed of Roses (1983): 3.29 / 5
+Alain Resnais - Life of Riley (2014): 3.24 / 5
+Alain Resnais - Not on the Lips (2003): 3.41 / 5
+Alain Resnais - Cinétracts (1968): 3.45 / 5
+Alain Resnais - Smoking (1993): 3.59 / 5
+Alain Resnais - I Want to Go Home (1989): 3.15 / 5
+Alain Resnais - No Smoking (1993): 3.63 / 5
+Alain Resnais - Gauguin (1950): 3.30 / 5
+Alan J. Pakula - All the President's Men (1976): 4.19 / 5
+Alan J. Pakula - Klute (1971): 3.86 / 5
+Alan J. Pakula - Sophie's Choice (1982): 3.66 / 5
+Alan J. Pakula - The Parallax View (1974): 3.85 / 5
+Alan J. Pakula - The Pelican Brief (1993): 3.34 / 5
+Alan J. Pakula - Presumed Innocent (1990): 3.52 / 5
+Alan J. Pakula - The Devil's Own (1997): 2.96 / 5
+Alan J. Pakula - Starting Over (1979): 3.32 / 5
+Alan J. Pakula - Consenting Adults (1992): 2.74 / 5
+Alan J. Pakula - Comes a Horseman (1978): 3.27 / 5
+Alan J. Pakula - The Sterile Cuckoo (1969): 3.32 / 5
+Alan J. Pakula - Rollover (1981): 2.87 / 5
+Alan J. Pakula - See You in the Morning (1989): 3.18 / 5
+Alan J. Pakula - Love and Pain and the Whole Damn Thing (1973): 3.31 / 5
+Alan J. Pakula - Dream Lover (1986): 2.95 / 5
+Alan J. Pakula - Orphans (1987): 3.33 / 5
+Alan Mak Siu-fai - Infernal Affairs (2002): 4.06 / 5
+Alan Mak Siu-fai - Infernal Affairs II (2003): 3.71 / 5
+Alan Mak Siu-fai - Infernal Affairs III (2003): 3.30 / 5
+Alan Mak Siu-fai - Initial D (2005): 3.12 / 5
+Alan Mak Siu-fai - Confession of Pain (2006): 3.21 / 5
+Alan Mak Siu-fai - Overheard (2009): 3.50 / 5
+Alan Mak Siu-fai - The Lost Bladesman (2011): 3.01 / 5
+Alan Mak Siu-fai - The Silent War (2012): 3.23 / 5
+Alan Mak Siu-fai - Overheard 2 (2011): 3.34 / 5
+Alan Mak Siu-fai - Extraordinary Mission (2017): 3.26 / 5
+Alan Mak Siu-fai - Overheard 3 (2014): 3.11 / 5
+Alan Mak Siu-fai - Under Current (2025): 2.99 / 5
+Alan Mak Siu-fai - Integrity (2019): 2.94 / 5
+Alan Mehrez - Bloodsport II (1996): 2.64 / 5
+Alan Mehrez - Bloodsport III (1996): 2.55 / 5
+Alan Taylor - Thor: The Dark World (2013): 2.35 / 5
+Alan Taylor - Terminator Genisys (2015): 2.27 / 5
+Alan Taylor - BLUE EYE SAMURAI (2023): 4.48 / 5
+Alan Taylor - The Many Saints of Newark (2021): 2.83 / 5
+Alan Taylor - The Crowded Room (2023): 4.09 / 5
+Alan Taylor - Philip K. Dick's Electric Dreams (2017): 3.56 / 5
+Alan Taylor - Palookaville (1995): 3.32 / 5
+Alan Taylor - The Emperor's New Clothes (2001): 3.35 / 5
+Albert Lamorisse - The Red Balloon (1956): 4.09 / 5
+Albert Lamorisse - White Mane (1953): 3.66 / 5
+Albert Lamorisse - Stowaway in the Sky (1960): 3.55 / 5
+Albert Lamorisse - Bim, the Little Donkey (1951): 3.44 / 5
+Albert Lamorisse - Circus Angel (1965): 3.45 / 5
+Albert Lamorisse - The Lovers' Wind (1978): 3.78 / 5
+Alec Griffen Roth - Billy Knight (2025): 3.12 / 5
+Alejandro G. Iñárritu - The Revenant (2015): 3.93 / 5
+Alejandro G. Iñárritu - Birdman or (The Unexpected Virtue of Ignorance) (2014): 4.00 / 5
+Alejandro G. Iñárritu - Digger (2026): 3.91 / 5
+Alejandro G. Iñárritu - Amores Perros (2000): 4.19 / 5
+Alejandro G. Iñárritu - Babel (2006): 3.69 / 5
+Alejandro G. Iñárritu - 21 Grams (2003): 3.75 / 5
+Alejandro G. Iñárritu - Biutiful (2010): 3.90 / 5
+Alejandro G. Iñárritu - BARDO, False Chronicle of a Handful of Truths (2022): 3.51 / 5
+Alejandro G. Iñárritu - To Each His Own Cinema (2007): 3.47 / 5
+Alejandro G. Iñárritu - September 11 (2002): 3.41 / 5
+Alejandro G. Iñárritu - Powder Keg (2001): 3.26 / 5
+Alejandro G. Iñárritu - Naran Ja (2012): 3.16 / 5
+Alejandro Jodorowsky - The Holy Mountain (1973): 4.11 / 5
+Alejandro Jodorowsky - Santa Sangre (1989): 4.03 / 5
+Alejandro Jodorowsky - El Topo (1970): 3.77 / 5
+Alejandro Jodorowsky - Endless Poetry (2016): 3.87 / 5
+Alejandro Jodorowsky - The Dance of Reality (2013): 3.83 / 5
+Alejandro Jodorowsky - Fando and Lis (1968): 3.45 / 5
+Alejandro Jodorowsky - Psychomagic: A Healing Art (2019): 3.31 / 5
+Alejandro Jodorowsky - The Severed Heads (1957): 3.32 / 5
+Alejandro Jodorowsky - The Rainbow Thief (1990): 3.01 / 5
+Alejandro Jodorowsky - Tusk (1980): 2.74 / 5
+Alejandro Jodorowsky - Melodrama Sacramental (1965): 3.20 / 5
+Alejandro Monteverde - Sound of Freedom (2023): 3.40 / 5
+Alejandro Monteverde - Cabrini (2024): 3.46 / 5
+Alejandro Monteverde - Little Boy (2015): 3.21 / 5
+Alejandro Monteverde - Zero A.D.: The Birth of Christ (2026): 2.62 / 5
+Alejandro Monteverde - Bella (2006): 3.13 / 5
+Alessandro Carloni - Kung Fu Panda 3 (2016): 3.33 / 5
+Alessandro Carloni - The Cat in the Hat (2026): 2.99 / 5
+Alessandro Carloni - Panda Paws (2016): 2.75 / 5
+Alex Garland - Ex Machina (2015): 3.95 / 5
+Alex Garland - Civil War (2024): 3.56 / 5
+Alex Garland - Annihilation (2018): 3.58 / 5
+Alex Garland - Warfare (2025): 3.53 / 5
+Alex Garland - Men (2022): 2.82 / 5
+Alex Garland - Devs (2020): 3.93 / 5
+Alex Proyas - The Crow (1994): 3.84 / 5
+Alex Proyas - I, Robot (2004): 3.24 / 5
+Alex Proyas - Dark City (1998): 3.69 / 5
+Alex Proyas - Knowing (2009): 2.78 / 5
+Alex Proyas - Gods of Egypt (2016): 2.10 / 5
+Alex Proyas - Spirits of the Air, Gremlins of the Clouds (1987): 3.41 / 5
+Alex Proyas - Garage Days (2002): 3.08 / 5
+Alex Timbers - The Muppet Show (2026): 4.04 / 5
+Alex Timbers - John Mulaney: Baby J (2023): 3.90 / 5
+Alex Timbers - John Mulaney: Kid Gorgeous at Radio City (2018): 4.20 / 5
+Alex Timbers - Ben Platt: Live from Radio City Music Hall (2020): 4.14 / 5
+Alex Timbers - Alex Edelman: Just for Us (2024): 4.01 / 5
+Alex Winter - Freaked (1993): 3.59 / 5
+Alex Winter - Smosh: The Movie (2015): 1.84 / 5
+Alex Winter - Ben 10: Race Against Time (2007): 1.96 / 5
+Alex Winter - Zappa (2020): 3.79 / 5
+Alex Winter - Ben 10: Alien Swarm (2009): 2.07 / 5
+Alex Winter - Adulthood (2025): 2.58 / 5
+Alex Winter - Showbiz Kids (2020): 3.39 / 5
+Alex Winter - Deep Web (2015): 3.28 / 5
+Alex Winter - The Panama Papers (2018): 3.43 / 5
+Alex Winter - The YouTube Effect (2022): 3.21 / 5
+Alex Winter - Downloaded (2013): 3.43 / 5
+Alex Winter - Bar-B-Que Movie (1988): 3.43 / 5
+Alex Winter - Anyone Can Quantum (2016): 3.43 / 5
+Alex Winter - Squeal of Death (1985): 3.50 / 5
+Alex Winter - Fever (1999): 3.10 / 5
+Alexander Payne - The Holdovers (2023): 4.27 / 5
+Alexander Payne - Election (1999): 3.78 / 5
+Alexander Payne - Sideways (2004): 3.81 / 5
+Alexander Payne - Downsizing (2017): 2.41 / 5
+Alexander Payne - Nebraska (2013): 3.99 / 5
+Alexander Payne - The Descendants (2011): 3.62 / 5
+Alexander Payne - Paris Je T'aime (2006): 3.47 / 5
+Alexander Payne - About Schmidt (2002): 3.62 / 5
+Alexander Payne - Citizen Ruth (1996): 3.65 / 5
+Alexander Payne - Inside Out (1991): 3.24 / 5
+Alexander Payne - The Passion of Martin (1991): 3.42 / 5
+Alexander Payne - Carmen (1985): 3.03 / 5
+Alexander Payne - 14e Arrondissement (2006): 3.64 / 5
+Alexandre Aja - Crawl (2019): 2.87 / 5
+Alexandre Aja - The Hills Have Eyes (2006): 2.99 / 5
+Alexandre Aja - High Tension (2003): 3.24 / 5
+Alexandre Aja - Piranha 3D (2010): 2.35 / 5
+Alexandre Aja - Horns (2013): 2.90 / 5
+Alexandre Aja - Never Let Go (2024): 2.52 / 5
+Alexandre Aja - Oxygen (2021): 3.14 / 5
+Alexandre Aja - Mirrors (2008): 2.65 / 5
+Alexandre Aja - The 9th Life of Louis Drax (2016): 2.90 / 5
+Alexandre Aja - Furia (1999): 3.06 / 5
+Alexandre Aja - Over the Rainbow (1997): 3.28 / 5
+Alexandre Promio - Leaving Jerusalem by Railway (1897): 3.23 / 5
+Alexandre Promio - Panorama of the Grand Canal Taken from a Boat (1896): 3.36 / 5
+Alexandre Promio - Faust: Appearance of Mephistopheles (1897): 2.49 / 5
+Alexandre Promio - Enfants pêchant des crevettes (1896): 3.07 / 5
+Alexandre Promio - The Life and Passion of Jesus Christ (1898): 3.18 / 5
+Alexandre Promio - Football (London) (1897): 3.06 / 5
+Alexandre Promio - New York: Broadway at Union Square (1896): 3.04 / 5
+Alexandre Promio - Lion (1896): 2.87 / 5
+Alexandre Promio - Chicago Police Parade (1896): 2.84 / 5
+Alexandre Promio - The Pyramids (Overview) (1897): 3.31 / 5
+Alexandre Promio - Niagara Falls (1896): 3.01 / 5
+Alexandre Promio - Arab Cortege, Geneva (1896): 2.92 / 5
+Alexandre Promio - New York, Brooklyn Bridge (1896): 3.05 / 5
+Alexandre Promio - Jérusalem : porte de Jaffa, côté Est (1897): 3.23 / 5
+Alexandre Promio - Dance at the Bivouac (1896): 3.16 / 5
+Alexandre Promio - Passengers Descending from the Brooklyn Bridge (1896): 3.15 / 5
+Alexandre Promio - New York, Broadway (1896): 3.17 / 5
+Alexandre Promio - Vue prise d'une baleinière en marche (1900): 3.30 / 5
+Alexandre Promio - Colleurs d'affiches (1897): 3.11 / 5
+Alexandre Promio - Constantinople, panorama de la corne d'or (1897): 3.25 / 5
+Alexandre Promio - Death of Marat (1897): 3.07 / 5
+Alexandre Promio - Déchargement d’un navire (1896): 3.19 / 5
+Alexandre Promio - Donkeys (1896): 3.04 / 5
+Alexandre Promio - Rue Bab-Azoun (1897): 2.98 / 5
+Alexandre Promio - Néron essayant des poisons sur des esclaves (1898): 3.08 / 5
+Alexandre Promio - Panorama des rives du Nil, [I] (1897): 3.16 / 5
+Alexandre Promio - Rentrée à l'étable (1896): 3.03 / 5
+Alexandre Promio - New York. Arrival of a Train at Battery Place (1896): 3.03 / 5
+Alexandre Promio - Belfast, exercices de sauvetage (1897): 3.16 / 5
+Alexandre Promio - Caravane de chameaux (1897): 3.20 / 5
+Alexandre Promio - Piccadilly Circus (1896): 2.88 / 5
+Alexandre Promio - Princess Maud's Wedding Procession (1896): 2.93 / 5
+Alexandre Promio - New York, Whitehall Street (1896): 2.97 / 5
+Alexandre Promio - The Assassination of the Duke de Guise (1897): 3.10 / 5
+Alexandre Promio - Le Bey de Tunis et les personnages de sa suite descendant l'escalier du Bardo (1903): 3.03 / 5
+Alexandre Promio - Brooklyn, Fulton Street (1896): 3.01 / 5
+Alexandre Promio - Constantinople, panorama des rives du Bosphore (1897): 3.14 / 5
+Alexandre Promio - Fête au village (1896): 3.04 / 5
+Alexandre Promio - Muezzin's Prayer (1896): 2.94 / 5
+Alexandre Promio - Stockholm, entrée de l'exposition (1897): 3.00 / 5
+Alexandre Promio - Dublin, pompiers : un incendie, II (1897): 3.17 / 5
+Alexandre Promio - Fort-de-France : marché (1902): 3.13 / 5
+Alexandre Promio - Puerta del Sol (1896): 2.94 / 5
+Alexandre Promio - Tigers (1896): 2.92 / 5
+Alexandre Promio - The Crowd in the Opera Square (1896): 2.90 / 5
+Alexandre Promio - Paris: Russian Monarchs and the President of the Republic on the Champs-Élysées (1896): 2.88 / 5
+Alexandre Promio - Procession of the Sacred Carpet (1897): 3.01 / 5
+Alexandre Promio - Javanese Juggler (1896): 3.05 / 5
+Alexandre Promio - Descent of the Great Pyramid (1897): 3.06 / 5
+Alexandre Promio - Liverpool, panorama pris du chemin de fer électrique, IV (1897): 3.17 / 5
+Alexandre Promio - Chicago, Grande Roue (1896): 2.99 / 5
+Alexandre Promio - Place du Gouvernement (1898): 2.95 / 5
+Alexandre Promio - Ramassage du linge (1898): 3.07 / 5
+Alexandre Promio - Coal Market (with Camels) (1897): 2.96 / 5
+Alfonso Cuarón - Harry Potter and the Prisoner of Azkaban (2004): 4.16 / 5
+Alfonso Cuarón - Children of Men (2006): 4.30 / 5
+Alfonso Cuarón - Y Tu Mamá También (2001): 4.21 / 5
+Alfonso Cuarón - Gravity (2013): 3.52 / 5
+Alfonso Cuarón - Roma (2018): 4.10 / 5
+Alfonso Cuarón - Paris Je T'aime (2006): 3.47 / 5
+Alfonso Cuarón - A Little Princess (1995): 3.85 / 5
+Alfonso Cuarón - Great Expectations (1998): 3.16 / 5
+Alfonso Cuarón - Disclaimer (2024): 3.74 / 5
+Alfonso Cuarón - Love in the Time of Hysteria (1991): 3.41 / 5
+Alfonso Cuarón - Quartet for the End of Time (1983): 3.05 / 5
+Alfonso Cuarón - The Possibility of Hope (2007): 3.42 / 5
+Alfred E. Green - Baby Face (1933): 3.72 / 5
+Alfred E. Green - Dangerous (1935): 3.22 / 5
+Alfred E. Green - Disraeli (1929): 2.61 / 5
+Alfred E. Green - Cover Up (1949): 3.21 / 5
+Alfred E. Green - Smart Money (1931): 3.22 / 5
+Alfred E. Green - The Jackie Robinson Story (1950): 3.16 / 5
+Alfred E. Green - Invasion, U.S.A. (1952): 2.13 / 5
+Alfred E. Green - Ella Cinders (1926): 3.46 / 5
+Alfred E. Green - Union Depot (1932): 3.45 / 5
+Alfred E. Green - The Jolson Story (1946): 3.20 / 5
+Alfred E. Green - Copacabana (1947): 3.22 / 5
+Alfred E. Green - More Than a Secretary (1936): 3.12 / 5
+Alfred E. Green - A Thousand and One Nights (1945): 3.21 / 5
+Alfred E. Green - Parachute Jumper (1933): 3.20 / 5
+Alfred E. Green - A Lost Lady (1934): 2.94 / 5
+Alfred E. Green - Little Lord Fauntleroy (1921): 3.41 / 5
+Alfred E. Green - Sierra (1950): 3.29 / 5
+Alfred E. Green - The Green Goddess (1930): 2.95 / 5
+Alfred E. Green - Four Faces West (1948): 3.44 / 5
+Alfred E. Green - The Girl from 10th Avenue (1935): 3.29 / 5
+Alfred E. Green - The Dark Horse (1932): 3.28 / 5
+Alfred E. Green - The Rich Are Always with Us (1932): 3.25 / 5
+Alfred E. Green - Thoroughbreds Don't Cry (1937): 3.24 / 5
+Alfred E. Green - The Road to Singapore (1931): 3.27 / 5
+Alfred E. Green - Housewife (1934): 3.02 / 5
+Alfred E. Green - The Golden Arrow (1936): 3.15 / 5
+Alfred E. Green - Dark Hazard (1934): 3.23 / 5
+Alfred E. Green - The Gracie Allen Murder Case (1939): 3.34 / 5
+Alfred E. Green - The Fabulous Dorseys (1947): 3.12 / 5
+Alfred E. Green - The Goose and the Gander (1935): 3.34 / 5
+Alfred E. Green - Silver Dollar (1932): 3.18 / 5
+Alfred E. Green - Colleen (1936): 3.23 / 5
+Alfred E. Green - Flowing Gold (1940): 3.24 / 5
+Alfred E. Green - East of the River (1940): 3.20 / 5
+Alfred Hitchcock - Psycho (1960): 4.30 / 5
+Alfred Hitchcock - Vertigo (1958): 4.21 / 5
+Alfred Hitchcock - Rear Window (1954): 4.36 / 5
+Alfred Hitchcock - The Birds (1963): 3.73 / 5
+Alfred Hitchcock - Rope (1948): 4.14 / 5
+Alfred Hitchcock - North by Northwest (1959): 4.20 / 5
+Alfred Hitchcock - Dial M for Murder (1954): 4.16 / 5
+Alfred Hitchcock - Rebecca (1940): 4.13 / 5
+Alfred Hitchcock - Strangers on a Train (1951): 4.07 / 5
+Alfred Hitchcock - Notorious (1946): 4.08 / 5
+Alfred Hitchcock - To Catch a Thief (1955): 3.72 / 5
+Alfred Hitchcock - Spellbound (1945): 3.81 / 5
+Alfred Hitchcock - Shadow of a Doubt (1943): 3.95 / 5
+Alfred Hitchcock - The Man Who Knew Too Much (1956): 3.73 / 5
+Alfred Hitchcock - The 39 Steps (1935): 3.77 / 5
+Alfred Hitchcock - The Lady Vanishes (1938): 3.91 / 5
+Alfred Hitchcock - Marnie (1964): 3.58 / 5
+Alfred Hitchcock - Frenzy (1972): 3.71 / 5
+Alfred Hitchcock - Suspicion (1941): 3.53 / 5
+Alfred Hitchcock - The Wrong Man (1956): 3.75 / 5
+Alfred Hitchcock - The Man Who Knew Too Much (1934): 3.36 / 5
+Alfred Hitchcock - The Trouble with Harry (1955): 3.46 / 5
+Alfred Hitchcock - The Lodger: A Story of the London Fog (1927): 3.70 / 5
+Alfred Hitchcock - Lifeboat (1944): 3.83 / 5
+Alfred Hitchcock - Foreign Correspondent (1940): 3.72 / 5
+Alfred Hitchcock - Sabotage (1936): 3.52 / 5
+Alfred Hitchcock - Torn Curtain (1966): 3.21 / 5
+Alfred Hitchcock - I Confess (1953): 3.61 / 5
+Alfred Hitchcock - Saboteur (1942): 3.52 / 5
+Alfred Hitchcock - Family Plot (1976): 3.38 / 5
+Alfred Hitchcock - Blackmail (1929): 3.41 / 5
+Alfred Hitchcock - Stage Fright (1950): 3.53 / 5
+Alfred Hitchcock - Topaz (1969): 2.96 / 5
+Alfred Hitchcock - Mr. & Mrs. Smith (1941): 3.11 / 5
+Alfred Hitchcock - Young and Innocent (1937): 3.32 / 5
+Alfred Hitchcock - Under Capricorn (1949): 3.22 / 5
+Alfred Hitchcock - The Paradine Case (1947): 3.16 / 5
+Alfred Hitchcock - Jamaica Inn (1939): 3.05 / 5
+Alfred Hitchcock - Murder! (1930): 3.12 / 5
+Alfred Hitchcock - Secret Agent (1936): 3.16 / 5
+Alfred Hitchcock - The Ring (1927): 3.09 / 5
+Alfred Hitchcock - Downhill (1927): 2.92 / 5
+Alfred Hitchcock - Rich and Strange (1931): 2.72 / 5
+Alfred Hitchcock - Number Seventeen (1932): 2.77 / 5
+Alfred Hitchcock - The Pleasure Garden (1925): 2.81 / 5
+Alfred Hitchcock - Champagne (1928): 2.61 / 5
+Alfred Hitchcock - The Manxman (1929): 3.11 / 5
+Alfred Hitchcock - The Skin Game (1931): 2.74 / 5
+Alfred Hitchcock - The Farmer's Wife (1928): 2.70 / 5
+Alfred Hitchcock - Easy Virtue (1928): 2.68 / 5
+Alfred Hitchcock - Juno and the Paycock (1930): 2.21 / 5
+Alfred Hitchcock - Waltzes from Vienna (1934): 2.83 / 5
+Alfred Hitchcock - Bon Voyage (1944): 3.03 / 5
+Alfred Hitchcock - Mary (1931): 2.92 / 5
+Alfred Hitchcock - Aventure Malgache (1944): 2.69 / 5
+Alfred Hitchcock - The Fighting Generation (1944): 2.58 / 5
+Alfred Hitchcock - Sound Test for Blackmail (1929): 3.16 / 5
+Alfred Hitchcock - Elstree Calling (1930): 2.69 / 5
+Alfred Hitchcock - The Mountain Eagle (1926): 3.17 / 5
+Alfred Hitchcock - Always Tell Your Wife (1923): 3.13 / 5
+Alicia MacDonald - Finding Emily (2026): 3.76 / 5
+Alicia MacDonald - Too Much (2025): 3.47 / 5
+Alyce Tzue - Steps (2026): 3.27 / 5
+Alyce Tzue - Soar (2015): 3.26 / 5
+Amanda Kramer - Please Baby Please (2022): 3.34 / 5
+Amanda Kramer - By Design (2025): 3.11 / 5
+Amanda Kramer - Ladyworld (2018): 2.64 / 5
+Amanda Kramer - Give Me Pity! (2022): 3.33 / 5
+Amanda Kramer - Imaginal Disk (2026): 4.04 / 5
+Amanda Kramer - So Unreal (2023): 3.47 / 5
+Amanda Kramer - Bark (2016): 3.37 / 5
+Amy Heckerling - Clueless (1995): 3.68 / 5
+Amy Heckerling - Fast Times at Ridgemont High (1982): 3.47 / 5
+Amy Heckerling - Vamps (2012): 3.09 / 5
+Amy Heckerling - Look Who's Talking (1989): 2.97 / 5
+Amy Heckerling - National Lampoon's European Vacation (1985): 2.89 / 5
+Amy Heckerling - Loser (2000): 2.75 / 5
+Amy Heckerling - Look Who's Talking Too (1990): 2.45 / 5
+Amy Heckerling - I Could Never Be Your Woman (2007): 2.74 / 5
+Amy Heckerling - Johnny Dangerously (1984): 3.18 / 5
+Andrea Arnold - American Honey (2016): 3.78 / 5
+Andrea Arnold - Fish Tank (2009): 3.82 / 5
+Andrea Arnold - Bird (2024): 3.74 / 5
+Andrea Arnold - Wuthering Heights (2011): 3.20 / 5
+Andrea Arnold - Wasp (2003): 3.91 / 5
+Andrea Arnold - Red Road (2006): 3.64 / 5
+Andrea Arnold - Cow (2021): 3.63 / 5
+Andrea Arnold - Milk (1998): 3.47 / 5
+Andrea Arnold - Dog (2001): 3.34 / 5
+Andrei Tarkovsky - Stalker (1979): 4.38 / 5
+Andrei Tarkovsky - Solaris (1972): 4.22 / 5
+Andrei Tarkovsky - Mirror (1975): 4.30 / 5
+Andrei Tarkovsky - Andrei Rublev (1966): 4.44 / 5
+Andrei Tarkovsky - The Sacrifice (1986): 4.27 / 5
+Andrei Tarkovsky - Nostalgia (1983): 4.26 / 5
+Andrei Tarkovsky - Ivan's Childhood (1962): 4.19 / 5
+Andrei Tarkovsky - The Steamroller and the Violin (1961): 3.77 / 5
+Andrei Tarkovsky - The Killers (1956): 3.19 / 5
+Andrei Tarkovsky - Voyage in Time (1983): 3.69 / 5
+Andrei Tarkovsky - There Will Be No Leave Today (1959): 3.20 / 5
+Andrés Baiz - Griselda (2024): 3.58 / 5
+Andrés Baiz - The Hidden Face (2011): 3.32 / 5
+Andrés Baiz - Satanás - Profile of a Killer (2007): 3.34 / 5
+Andrés Baiz - Pimpinero: Blood and Oil (2024): 3.04 / 5
+Andrés Baiz - Roa (2013): 3.39 / 5
+Andrew Adamson - Shrek (2001): 4.13 / 5
+Andrew Adamson - Shrek 2 (2004): 4.12 / 5
+Andrew Adamson - The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005): 3.69 / 5
+Andrew Adamson - The Chronicles of Narnia: Prince Caspian (2008): 3.30 / 5
+Andrew Adamson - Shrek in the Swamp Karaoke Dance Party (2001): 3.33 / 5
+Andrew Adamson - Cirque du Soleil: Worlds Away (2012): 3.35 / 5
+Andrew Adamson - Mr. Pip (2012): 3.38 / 5
+Andrew Davis - Holes (2003): 3.56 / 5
+Andrew Davis - The Fugitive (1993): 3.93 / 5
+Andrew Davis - A Perfect Murder (1998): 3.23 / 5
+Andrew Davis - Under Siege (1992): 3.06 / 5
+Andrew Davis - The Guardian (2006): 3.43 / 5
+Andrew Davis - Chain Reaction (1996): 2.70 / 5
+Andrew Davis - Collateral Damage (2002): 2.60 / 5
+Andrew Davis - Above the Law (1988): 2.86 / 5
+Andrew Davis - The Package (1989): 3.18 / 5
+Andrew Davis - The Final Terror (1983): 2.76 / 5
+Andrew Davis - Code of Silence (1985): 3.04 / 5
+Andrew Davis - Stony Island (1978): 3.51 / 5
+Andrew Davis - Steal Big Steal Little (1995): 3.07 / 5
+Andrew Dominik - The Assassination of Jesse James by the Coward Robert Ford (2007): 4.03 / 5
+Andrew Dominik - Blonde (2022): 2.15 / 5
+Andrew Dominik - Killing Them Softly (2012): 3.29 / 5
+Andrew Dominik - Chopper (2000): 3.61 / 5
+Andrew Dominik - Nick Cave & The Bad Seeds: One More Time with Feeling (2016): 4.18 / 5
+Andrew Dominik - This Much I Know to Be True (2022): 3.94 / 5
+Andrew Dominik - Bono: Stories of Surrender (2025): 3.64 / 5
+Andrew Niccol - Gattaca (1997): 3.82 / 5
+Andrew Niccol - In Time (2011): 3.03 / 5
+Andrew Niccol - Lord of War (2005): 3.64 / 5
+Andrew Niccol - The Host (2013): 2.54 / 5
+Andrew Niccol - Anon (2018): 2.69 / 5
+Andrew Niccol - S1m0ne (2002): 2.85 / 5
+Andrew Niccol - Good Kill (2014): 3.08 / 5
+Andrew Stanton - WALL·E (2008): 4.25 / 5
+Andrew Stanton - Finding Nemo (2003): 4.02 / 5
+Andrew Stanton - Toy Story 5 (2026): 3.59 / 5
+Andrew Stanton - Finding Dory (2016): 3.28 / 5
+Andrew Stanton - John Carter (2012): 2.80 / 5
+Andrew Stanton - In the Blink of an Eye (2026): 2.58 / 5
+Andrew Stanton - A Story (1987): 3.10 / 5
+Andrew Stanton - Somewhere in the Arctic... (1986): 3.11 / 5
+Andrzej Żuławski - Possession (1981): 4.02 / 5
+Andrzej Żuławski - On the Silver Globe (1988): 4.03 / 5
+Andrzej Żuławski - The Devil (1972): 3.83 / 5
+Andrzej Żuławski - The Third Part of the Night (1971): 3.85 / 5
+Andrzej Żuławski - That Most Important Thing: Love (1975): 3.69 / 5
+Andrzej Żuławski - The Public Woman (1984): 3.66 / 5
+Andrzej Żuławski - Szamanka (1996): 3.52 / 5
+Andrzej Żuławski - Cosmos (2015): 3.38 / 5
+Andrzej Żuławski - Mad Love (1985): 3.53 / 5
+Andrzej Żuławski - My Nights Are More Beautiful Than Your Days (1989): 3.55 / 5
+Andrzej Żuławski - Fidelity (2000): 3.26 / 5
+Andrzej Żuławski - The Blue Note (1991): 3.61 / 5
+Andrzej Żuławski - Boris Godounov (1989): 3.69 / 5
+Andrzej Żuławski - The Song of Triumphant Love (1969): 3.37 / 5
+Andrzej Żuławski - Pavoncello (1967): 3.41 / 5
+Andrzej Żuławski - La Sorcière (1958): 3.14 / 5
+Andy Fickman - She's the Man (2006): 3.54 / 5
+Andy Fickman - The Game Plan (2007): 3.13 / 5
+Andy Fickman - You Again (2010): 2.95 / 5
+Andy Fickman - Paul Blart: Mall Cop 2 (2015): 2.06 / 5
+Andy Fickman - Heathers: The Musical (2022): 3.94 / 5
+Andy Fickman - Race to Witch Mountain (2009): 2.41 / 5
+Andy Fickman - Playing with Fire (2019): 2.31 / 5
+Andy Fickman - One True Loves (2023): 2.02 / 5
+Andy Fickman - Reefer Madness: The Movie Musical (2005): 3.62 / 5
+Andy Fickman - Parental Guidance (2012): 2.92 / 5
+Andy Fickman - Don't Turn Out the Lights (2023): 1.87 / 5
+Andy Fickman - Christmas ...Again?! (2021): 2.25 / 5
+Andy Fickman - Who's Your Daddy? (2004): 2.44 / 5
+Andy Fickman - Kevin James: Never Don't Give Up (2018): 2.98 / 5
+Andy Muschietti - It (2017): 3.49 / 5
+Andy Muschietti - It Chapter Two (2019): 2.97 / 5
+Andy Muschietti - The Flash (2023): 2.42 / 5
+Andy Muschietti - Mama (2013): 2.78 / 5
+Andy Muschietti - Mamá (2008): 3.07 / 5
+Andy Serkis - Venom: Let There Be Carnage (2021): 2.57 / 5
+Andy Serkis - Mowgli: Legend of the Jungle (2018): 2.76 / 5
+Andy Serkis - Breathe (2017): 3.49 / 5
+Andy Serkis - Animal Farm (2025): 1.67 / 5
+Andy Tennant - Hitch (2005): 3.18 / 5
+Andy Tennant - Sweet Home Alabama (2002): 2.84 / 5
+Andy Tennant - Ever After (1998): 3.73 / 5
+Andy Tennant - It Takes Two (1995): 3.43 / 5
+Andy Tennant - Fool's Gold (2008): 2.77 / 5
+Andy Tennant - The Bounty Hunter (2010): 2.52 / 5
+Andy Tennant - Fools Rush In (1997): 3.09 / 5
+Andy Tennant - Anna and the King (1999): 3.19 / 5
+Andy Tennant - The Secret: Dare to Dream (2020): 2.67 / 5
+Andy Tennant - Wild Oats (2016): 2.86 / 5
+Andy Tennant - The Amy Fisher Story (1993): 2.82 / 5
+Andy Tennant - Unit 234 (2024): 2.69 / 5
+Aneil Karia - The Long Goodbye (2020): 3.71 / 5
+Aneil Karia - Hamlet (2025): 3.27 / 5
+Aneil Karia - Surge (2020): 3.26 / 5
+Aneil Karia - Vote Gavin Lyle (2026): 3.61 / 5
+Aneil Karia - Beat (2013): 3.42 / 5
+Aneil Karia - Work (2017): 3.42 / 5
+Ang Lee - Brokeback Mountain (2005): 4.17 / 5
+Ang Lee - Life of Pi (2012): 3.77 / 5
+Ang Lee - Crouching Tiger, Hidden Dragon (2000): 4.07 / 5
+Ang Lee - Sense and Sensibility (1995): 3.88 / 5
+Ang Lee - Hulk (2003): 2.54 / 5
+Ang Lee - Gemini Man (2019): 2.41 / 5
+Ang Lee - Eat Drink Man Woman (1994): 4.15 / 5
+Ang Lee - The Ice Storm (1997): 3.76 / 5
+Ang Lee - Lust, Caution (2007): 3.99 / 5
+Ang Lee - The Wedding Banquet (1993): 3.80 / 5
+Ang Lee - Billy Lynn's Long Halftime Walk (2016): 3.03 / 5
+Ang Lee - Taking Woodstock (2009): 3.19 / 5
+Ang Lee - Ride with the Devil (1999): 3.36 / 5
+Ang Lee - Pushing Hands (1991): 3.54 / 5
+Ang Lee - Chosen (2001): 3.18 / 5
+Ángel Manuel Soto - Blue Beetle (2023): 2.86 / 5
+Ángel Manuel Soto - The Wrecking Crew (2026): 2.76 / 5
+Ángel Manuel Soto - Charm City Kings (2020): 3.52 / 5
+Ángel Manuel Soto - Menudo: Forever Young (2022): 3.55 / 5
+Anna Boden - Captain Marvel (2019): 2.63 / 5
+Anna Boden - It's Kind of a Funny Story (2010): 3.36 / 5
+Anna Boden - Freaky Tales (2024): 3.45 / 5
+Anna Boden - Masters of the Air (2024): 4.02 / 5
+Anna Boden - Mississippi Grind (2015): 3.31 / 5
+Anna Boden - Mrs. America (2020): 4.04 / 5
+Anna Boden - Sugar (2008): 3.64 / 5
+Anne Fletcher - 27 Dresses (2008): 3.50 / 5
+Anne Fletcher - The Proposal (2009): 3.40 / 5
+Anne Fletcher - Step Up (2006): 3.32 / 5
+Anne Fletcher - Hocus Pocus 2 (2022): 2.73 / 5
+Anne Fletcher - Dumplin' (2018): 3.11 / 5
+Anne Fletcher - Hot Pursuit (2015): 2.38 / 5
+Anne Fletcher - The Guilt Trip (2012): 2.67 / 5
+Annie Baker - Janet Planet (2023): 3.58 / 5
+Anthony Harvey - The Lion in Winter (1968): 4.06 / 5
+Anthony Harvey - They Might Be Giants (1971): 3.44 / 5
+Anthony Harvey - Dutchman (1966): 3.59 / 5
+Anthony Harvey - The Glass Menagerie (1973): 3.48 / 5
+Anthony Harvey - Grace Quigley (1984): 3.18 / 5
+Anthony Harvey - Eagle's Wing (1979): 3.22 / 5
+Anthony Harvey - Svengali (1983): 3.06 / 5
+Anthony Maras - Pressure (2026): 3.54 / 5
+Anthony Maras - Hotel Mumbai (2018): 3.73 / 5
+Anthony Minghella - The Talented Mr. Ripley (1999): 3.88 / 5
+Anthony Minghella - The English Patient (1996): 3.63 / 5
+Anthony Minghella - Cold Mountain (2003): 3.48 / 5
+Anthony Minghella - Truly Madly Deeply (1990): 3.75 / 5
+Anthony Minghella - Breaking and Entering (2006): 3.09 / 5
+Anthony Minghella - Mr. Wonderful (1993): 2.94 / 5
+Anthony Minghella - Play (2001): 3.50 / 5
+Antoine Fuqua - Michael (2026): 3.59 / 5
+Antoine Fuqua - Training Day (2001): 4.06 / 5
+Antoine Fuqua - The Guilty (2021): 2.98 / 5
+Antoine Fuqua - Southpaw (2015): 3.76 / 5
+Antoine Fuqua - The Equalizer (2014): 3.49 / 5
+Antoine Fuqua - The Equalizer 2 (2018): 3.17 / 5
+Antoine Fuqua - The Equalizer 3 (2023): 3.13 / 5
+Antoine Fuqua - The Magnificent Seven (2016): 3.22 / 5
+Antoine Fuqua - Olympus Has Fallen (2013): 2.89 / 5
+Antoine Fuqua - Shooter (2007): 3.25 / 5
+Antoine Fuqua - King Arthur (2004): 2.88 / 5
+Antoine Fuqua - Infinite (2021): 2.15 / 5
+Antoine Fuqua - Tears of the Sun (2003): 3.15 / 5
+Antoine Fuqua - Emancipation (2022): 3.16 / 5
+Antoine Fuqua - Brooklyn's Finest (2009): 3.18 / 5
+Antoine Fuqua - The Replacement Killers (1998): 2.98 / 5
+Antoine Fuqua - Bait (2000): 2.71 / 5
+Antoine Fuqua - What's My Name | Muhammad Ali (2019): 4.04 / 5
+Antoine Fuqua - The Day Sports Stood Still (2021): 3.18 / 5
+Antoine Fuqua - Legacy: The True Story of the LA Lakers (2022): 3.77 / 5
+Antoine Fuqua - American Dream/American Knightmare (2018): 3.24 / 5
+Antoine Fuqua - Lightning in a Bottle (2004): 3.54 / 5
+Anton Corbijn - Control (2007): 3.93 / 5
+Anton Corbijn - A Most Wanted Man (2014): 3.43 / 5
+Anton Corbijn - The American (2010): 3.16 / 5
+Anton Corbijn - A Talent for Murder (2026): 3.11 / 5
+Anton Corbijn - Life (2015): 3.04 / 5
+Anton Corbijn - Squaring the Circle (The Story of Hipgnosis) (2022): 3.79 / 5
+Anton Corbijn - Depeche Mode: Devotional (1993): 4.27 / 5
+Anton Corbijn - Spirits in the Forest (2019): 3.71 / 5
+Anton Corbijn - Don Van Vliet: Some YoYo Stuff (1994): 3.50 / 5
+Anton Corbijn - Depeche Mode: One Night in Paris (2002): 3.78 / 5
+Anton Corbijn - Depeche Mode: Strange (1988): 3.82 / 5
+Anton Corbijn - Depeche Mode: Strange Too (1990): 3.81 / 5
+Anurag Kashyap - Gangs of Wasseypur – Part 1 (2012): 4.05 / 5
+Anurag Kashyap - Gangs of Wasseypur – Part 2 (2012): 4.20 / 5
+Anurag Kashyap - Dev.D (2009): 3.73 / 5
+Anurag Kashyap - No Smoking (2007): 3.73 / 5
+Anurag Kashyap - Ugly (2013): 3.74 / 5
+Anurag Kashyap - Black Friday (2004): 3.94 / 5
+Anurag Kashyap - Raman Raghav 2.0 (2016): 3.56 / 5
+Anurag Kashyap - Gulaal (2009): 3.83 / 5
+Anurag Kashyap - Lust Stories (2018): 3.13 / 5
+Anurag Kashyap - Bandar (2025): 3.31 / 5
+Anurag Kashyap - Kennedy (2023): 3.11 / 5
+Anurag Kashyap - Manmarziyaan (2018): 3.36 / 5
+Anurag Kashyap - That Girl in Yellow Boots (2011): 3.38 / 5
+Anurag Kashyap - Bombay Talkies (2013): 3.24 / 5
+Anurag Kashyap - Mukkabaaz (2017): 3.73 / 5
+Anurag Kashyap - Nishaanchi (2025): 3.35 / 5
+Anurag Kashyap - Ghost Stories (2020): 2.66 / 5
+Anurag Kashyap - Bombay Velvet (2015): 2.83 / 5
+Anurag Kashyap - Nishaanchi 2 (2025): 3.52 / 5
+Anurag Kashyap - Dobaaraa (2022): 3.14 / 5
+Anurag Kashyap - Return Of Hanuman (2007): 3.68 / 5
+Anurag Kashyap - Choked: Paisa Bolta Hai (2020): 3.08 / 5
+Anurag Kashyap - Madly (2016): 3.23 / 5
+Anurag Kashyap - Paanch (2003): 3.52 / 5
+Anurag Kashyap - Almost Pyaar with DJ Mohabbat (2022): 2.95 / 5
+Anurag Kashyap - Last Train To Mahakali (2000): 3.44 / 5
+Anurag Kashyap - That Day After Everyday (2013): 3.42 / 5
+Anurag Kashyap - Kali-Katha: The Prologue to Ugly (2014): 3.58 / 5
+Apichatpong Weerasethakul - Uncle Boonmee Who Can Recall His Past Lives (2010): 3.92 / 5
+Apichatpong Weerasethakul - Memoria (2021): 3.77 / 5
+Apichatpong Weerasethakul - Tropical Malady (2004): 4.11 / 5
+Apichatpong Weerasethakul - Cemetery of Splendor (2015): 3.94 / 5
+Apichatpong Weerasethakul - Syndromes and a Century (2006): 4.04 / 5
+Apichatpong Weerasethakul - Venice 70: Future Reloaded (2013): 3.35 / 5
+Apichatpong Weerasethakul - Blissfully Yours (2002): 3.92 / 5
+Apichatpong Weerasethakul - Mysterious Object at Noon (2000): 3.68 / 5
+Apichatpong Weerasethakul - Blue (2018): 3.60 / 5
+Apichatpong Weerasethakul - Mekong Hotel (2012): 3.46 / 5
+Apichatpong Weerasethakul - Ashes (2012): 3.49 / 5
+Apichatpong Weerasethakul - The Year of the Everlasting Storm (2021): 3.19 / 5
+Apichatpong Weerasethakul - Stories on Human Rights (2008): 3.66 / 5
+Apichatpong Weerasethakul - 30/30 Vision: Three Decades of Strand Releasing (2019): 3.17 / 5
+Apichatpong Weerasethakul - A Letter to Uncle Boonmee (2009): 3.74 / 5
+Apichatpong Weerasethakul - The Adventure of Iron Pussy (2003): 3.31 / 5
+Apichatpong Weerasethakul - Phantoms of Nabua (2009): 3.76 / 5
+Apichatpong Weerasethakul - The Anthem (2006): 3.52 / 5
+Apichatpong Weerasethakul - The State of the World (2007): 3.31 / 5
+Apichatpong Weerasethakul - Short Plays (2014): 3.26 / 5
+Apichatpong Weerasethakul - Emerald (2007): 3.69 / 5
+Apichatpong Weerasethakul - 20 Little Films (2012): 3.27 / 5
+Apichatpong Weerasethakul - Vampire (2008): 3.46 / 5
+Apichatpong Weerasethakul - Worldly Desires (2005): 3.50 / 5
+Apichatpong Weerasethakul - async - first light (2017): 3.64 / 5
+Apichatpong Weerasethakul - Vapour (2015): 3.52 / 5
+Apichatpong Weerasethakul - Monsoon (2011): 3.34 / 5
+Apichatpong Weerasethakul - October Rumbles (2020): 3.35 / 5
+Apichatpong Weerasethakul - Ten Years Thailand (2018): 3.37 / 5
+Apichatpong Weerasethakul - Luminous People (2007): 3.46 / 5
+Apichatpong Weerasethakul - Haiku (2009): 3.10 / 5
+Apichatpong Weerasethakul - Cactus River (2012): 3.30 / 5
+Apichatpong Weerasethakul - Thirdworld (1999): 3.37 / 5
+Apichatpong Weerasethakul - Fan Dog (2016): 3.16 / 5
+Apichatpong Weerasethakul - Night Colonies (2021): 3.56 / 5
+Apichatpong Weerasethakul - One Water (2013): 3.18 / 5
+Apichatpong Weerasethakul - Meteorites (2007): 3.35 / 5
+Apichatpong Weerasethakul - Rolling (2015): 3.40 / 5
+Apichatpong Weerasethakul - Fireworks (Archives) (2014): 3.65 / 5
+Apichatpong Weerasethakul - Prosperity for 2008 (2008): 3.15 / 5
+Apichatpong Weerasethakul - M Hotel (2011): 3.30 / 5
+Apichatpong Weerasethakul - Sakda (Rousseau) (2012): 3.46 / 5
+Ari Aster - Midsommar (2019): 3.73 / 5
+Ari Aster - Hereditary (2018): 3.91 / 5
+Ari Aster - Beau Is Afraid (2023): 3.43 / 5
+Ari Aster - Eddington (2025): 3.37 / 5
+Ari Aster - The Strange Thing About the Johnsons (2011): 3.12 / 5
+Ari Aster - Munchausen (2013): 3.28 / 5
+Ari Aster - Beau (2011): 3.17 / 5
+Ari Aster - C'est la Vie (2016): 3.40 / 5
+Ari Aster - Basically (2014): 3.08 / 5
+Ari Aster - The Turtle's Head (2014): 3.05 / 5
+Ari Aster - Herman’s Cure-All Tonic (2008): 3.06 / 5
+Arie Esiri - Clarissa (2026): 3.60 / 5
+Arie Esiri - Eyimofe (This Is My Desire) (2020): 3.75 / 5
+Arie Esiri - Because Men in Silk Shirts on Lagos Nights (2019): 3.21 / 5
+Art Stevens - The Fox and the Hound (1981): 3.78 / 5
+Art Stevens - The Rescuers (1977): 3.48 / 5
+Arthur Penn - Bonnie and Clyde (1967): 3.89 / 5
+Arthur Penn - Night Moves (1975): 3.76 / 5
+Arthur Penn - Little Big Man (1970): 3.70 / 5
+Arthur Penn - The Miracle Worker (1962): 3.96 / 5
+Arthur Penn - The Chase (1966): 3.65 / 5
+Arthur Penn - Lumière & Company (1995): 3.50 / 5
+Arthur Penn - The Missouri Breaks (1976): 3.32 / 5
+Arthur Penn - Alice's Restaurant (1969): 3.22 / 5
+Arthur Penn - Dead of Winter (1987): 3.09 / 5
+Arthur Penn - Mickey One (1965): 3.32 / 5
+Arthur Penn - Visions of Eight (1973): 3.62 / 5
+Arthur Penn - The Left Handed Gun (1958): 3.29 / 5
+Arthur Penn - Target (1985): 2.91 / 5
+Arthur Penn - Four Friends (1981): 3.44 / 5
+Arthur Penn - Penn & Teller Get Killed (1989): 2.99 / 5
+Asghar Farhadi - A Separation (2011): 4.40 / 5
+Asghar Farhadi - The Salesman (2016): 3.93 / 5
+Asghar Farhadi - About Elly (2009): 4.14 / 5
+Asghar Farhadi - A Hero (2021): 3.89 / 5
+Asghar Farhadi - Everybody Knows (2018): 3.41 / 5
+Asghar Farhadi - The Past (2013): 3.86 / 5
+Asghar Farhadi - Parallel Tales (2026): 2.96 / 5
+Asghar Farhadi - Fireworks Wednesday (2006): 3.85 / 5
+Asghar Farhadi - Beautiful City (2004): 3.80 / 5
+Asghar Farhadi - Dancing in the Dust (2003): 3.28 / 5
+Atef El-Tayeb - The Bus Driver (1982): 3.96 / 5
+Atef El-Tayeb - The Innocent (1986): 4.00 / 5
+Atef El-Tayeb - Against the Government (1992): 3.86 / 5
+Atef El-Tayeb - The Escape (1991): 3.74 / 5
+Atef El-Tayeb - Love Above Pyramid's Plateau (1986): 3.81 / 5
+Atef El-Tayeb - A Hot Night (1995): 3.59 / 5
+Atef El-Tayeb - Revealing the Hidden (1994): 3.61 / 5
+Atef El-Tayeb - A File in Vice (1986): 3.61 / 5
+Atef El-Tayeb - The Execution Squad (1989): 3.50 / 5
+Atef El-Tayeb - Heart of the Night (1989): 3.49 / 5
+Atef El-Tayeb - Jail Cell (1984): 3.44 / 5
+Atef El-Tayeb - Sons and Killers (1987): 3.37 / 5
+Atef El-Tayeb - Nagi El-Ali (1992): 3.49 / 5
+Atef El-Tayeb - The World on a Dove's Wing (1989): 3.47 / 5
+Atef El-Tayeb - Blood on the Asphalt (1992): 3.51 / 5
+Ava DuVernay - When They See Us (2019): 4.58 / 5
+Ava DuVernay - 13th (2016): 4.31 / 5
+Ava DuVernay - Selma (2014): 3.79 / 5
+Ava DuVernay - A Wrinkle in Time (2018): 2.21 / 5
+Ava DuVernay - Origin (2023): 3.54 / 5
+Ava DuVernay - 14th (2026): 3.50 / 5
+Ava DuVernay - Colin in Black and White (2021): 3.70 / 5
+Ava DuVernay - Middle of Nowhere (2012): 3.48 / 5
+Ava DuVernay - I Will Follow (2010): 3.25 / 5
+Ava DuVernay - DMZ (2022): 2.93 / 5
+Ava DuVernay - This Is the Life (2008): 3.53 / 5
+Ava DuVernay - The Door (2013): 3.14 / 5
+Aziz Ansari - Good Fortune (2025): 3.11 / 5
+Aziz Ansari - Aziz Ansari: Nightclub Comedian (2022): 3.46 / 5
+Aziz Ansari - Aziz Ansari: Live at Madison Square Garden (2015): 3.46 / 5
