@@ -17068,7 +17068,7 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Captain America: Civil War",
+                        "nameOrTitle": "Sully",
                         "isWinner": false
                     },
                     {
@@ -17188,7 +17188,7 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Rogue One: A Star Wars Story",
+                        "nameOrTitle": "Sully",
                         "isWinner": false
                     },
                     {
@@ -17465,7 +17465,7 @@
                     {
                         "slotIndex": 3,
                         "nameOrTitle": "Doctor Strange",
-                        "isWinner": false
+                        "isWinner": true
                     },
                     {
                         "slotIndex": 4,
