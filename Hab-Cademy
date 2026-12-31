@@ -13965,23 +13965,27 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Robert De Niro (Everybody's Fine)",
-                        "isWinner": true
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Tobey Maguire (Brothers)"
+                        "nameOrTitle": "Tobey Maguire (Brothers)",
+                        "isWinner": true
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Nicolas Cage (Knowing)"
+                        "nameOrTitle": "Nicolas Cage (Knowing)",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Jeremy Renner (The Hurt Locker)"
+                        "nameOrTitle": "Jeremy Renner (The Hurt Locker)",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "George Clooney (Up in the Air)"
+                        "nameOrTitle": "George Clooney (Up in the Air)",
+                        "isWinner": false
                     }
                 ]
             },
@@ -14042,12 +14046,14 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
-                        "nameOrTitle": "Natalie Portman (Brothers)",
-                        "isWinner": true
+                        "nameOrTitle": "Carey Mulligan",
+                        "isWinner": true,
+                        "filmTitle": "Brothers"
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Emma Stone (Zombieland)"
+                        "nameOrTitle": "Lily Collins",
+                        "filmTitle": "The Blind Side"
                     },
                     {
                         "slotIndex": 2,
@@ -14096,6 +14102,21 @@
                         "slotIndex": 0,
                         "nameOrTitle": "A Matter of Loaf and Death",
                         "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Hulk vs. Wolverine",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Grandmother Cricket",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Prep & Landing",
+                        "isWinner": false
                     }
                 ]
             },
@@ -14106,6 +14127,477 @@
                         "slotIndex": 0,
                         "nameOrTitle": "Food, Inc.",
                         "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Kobe Doin’ Work",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Band That Wouldn’t Die",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Sonicsgate: Requiem for a Team",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Without Bias",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Screenplay": {
+                "categoryName": "Best Original Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Hurt Locker",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Hangover",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "A Prophet",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Adventureland",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Hurt Locker",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harry Potter and the Half-Blood Prince",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Star Trek",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Transformers: Revenge of the Fallen",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Zombieland",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Knowing",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Harry Potter and the Half-Blood Prince",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Star Trek",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Hurt Locker",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harry Potter and the Half-Blood Prince",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Transformers: Revenge of the Fallen",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Drag Me to Hell",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Hurt Locker",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Brothers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Up in the Air",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Knowing",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Transformers: Revenge of the Fallen",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harry Potter and the Half-Blood Prince",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "2012",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Star Trek",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Avatar",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Hurt Locker",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Knowing",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Brothers",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Up in the Air",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Hurt Locker",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Avatar",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Up",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Hurt Locker",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Black Dynamite",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Princess and the Frog",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Redline",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Fantastic Mr. Fox",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Coraline",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Up",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Zombieland",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Star Trek",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "X-Men Origins: Wolverine",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Saw VI",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Harry Potter and the Half-Blood Prince",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Brothers",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Up in the Air",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Everybody’s Fine",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Where the Wild Things Are",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Invictus",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Redline",
+                        "isWinner": true,
+                        "filmTitle": "Japan"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "A Prophet",
+                        "isWinner": false,
+                        "filmTitle": "France"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Mother",
+                        "isWinner": false,
+                        "filmTitle": "South Korea"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Secret in Their Eyes",
+                        "isWinner": false,
+                        "filmTitle": "Argentina"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Polytechnique",
+                        "isWinner": false,
+                        "filmTitle": "Canada"
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Night at the Museum: Battle of the Smithsonian",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Zombieland",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Sherlock Holmes",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Where the Wild Things Are",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Orphan",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Live Action Short": {
+                "categoryName": "Best Live Action Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Los Bandoleros",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Sacred Spaces",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Climb",
+                        "isWinner": true,
+                        "artistName": "Miley Cyrus",
+                        "filmTitle": "Hannah Montana: The Movie"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Down in New Orleans",
+                        "isWinner": false,
+                        "filmTitle": "The Princess and the Frog",
+                        "artistName": "Randy Newman"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "(I Want to) Come Home",
+                        "isWinner": false,
+                        "artistName": "Paul McCartney",
+                        "filmTitle": "Everybody's Fine"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "You'll Always Find Your Way Back Home",
+                        "isWinner": false,
+                        "artistName": "Miley Cyrus",
+                        "filmTitle": "Hannah Montana: The Movie"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Hoedown Throwdown",
+                        "isWinner": false,
+                        "artistName": "Miley Cyrus",
+                        "filmTitle": "Hannah Montana: The Movie"
                     }
                 ]
             }
