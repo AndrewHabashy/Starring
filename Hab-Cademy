@@ -15117,19 +15117,643 @@
                     {
                         "slotIndex": 0,
                         "nameOrTitle": "Grown Ups",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Inception",
                         "isWinner": true
                     },
                     {
-                        "slotIndex": 1
+                        "slotIndex": 2,
+                        "isWinner": false,
+                        "nameOrTitle": "Black Swan"
                     },
                     {
-                        "slotIndex": 2
+                        "slotIndex": 3,
+                        "isWinner": false,
+                        "nameOrTitle": "Certified Copy"
                     },
                     {
-                        "slotIndex": 3
+                        "slotIndex": 4,
+                        "isWinner": false,
+                        "nameOrTitle": "The King's Speech"
+                    }
+                ]
+            },
+            "Best Actress": {
+                "categoryName": "Best Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Elliot Page",
+                        "isWinner": false,
+                        "filmTitle": "Inception"
                     },
                     {
-                        "slotIndex": 4
+                        "slotIndex": 1,
+                        "nameOrTitle": "Natalie Portman",
+                        "isWinner": true,
+                        "filmTitle": "Black Swan"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Emma Stone",
+                        "isWinner": false,
+                        "filmTitle": "Easy A"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Anne Hathaway",
+                        "isWinner": false,
+                        "filmTitle": "Love & Other Drugs"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Juliette Binoche",
+                        "isWinner": false,
+                        "filmTitle": "Certified Copy"
+                    }
+                ]
+            },
+            "Best Supporting Actor": {
+                "categoryName": "Best Supporting Actor",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Joseph Gordon-Levitt",
+                        "isWinner": true,
+                        "filmTitle": "Inception"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Jackie Chan",
+                        "isWinner": false,
+                        "filmTitle": "The Karate Kid"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Andrew Garfield",
+                        "isWinner": false,
+                        "filmTitle": "The Social Network"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Jeremy Renner",
+                        "isWinner": false,
+                        "filmTitle": "The Town"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Mark Ruffalo",
+                        "isWinner": false,
+                        "filmTitle": "Shutter Island"
+                    }
+                ]
+            },
+            "Best Director": {
+                "categoryName": "Best Director",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Christopher Nolan",
+                        "isWinner": false,
+                        "filmTitle": "Inception"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Darren Aronofsky",
+                        "isWinner": false,
+                        "filmTitle": "Black Swan"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "David Fincher",
+                        "isWinner": true,
+                        "filmTitle": "The Social Network"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Denis Villeneuve",
+                        "isWinner": false,
+                        "filmTitle": "Incendies"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Rob Reiner",
+                        "isWinner": false,
+                        "filmTitle": "Flipped"
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Inception",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Social Network",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Harry Potter and the Deathly Hallows: Part 1",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "How to Train Your Dragon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The King's Speech",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Inception",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Social Network",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Incendies",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Harry Potter and the Deathly Hallows: Part 1",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Tron: Legacy",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Inception",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Harry Potter and the Deathly Hallows: Part 1",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Prince of Persia: The Sands of Time",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Iron Man 2",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Tron: Legacy",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Inception",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Black Swan",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Social Network",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Harry Potter and the Deathly Hallows: Part 1",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The King's Speech",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Inception",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Black Swan",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Social Network",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Shutter Island",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Scott Pilgrim vs. the World",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Inception",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Harry Potter and the Deathly Hallows: Part 1",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Tron: Legacy",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Prince of Persia: The Sands of Time",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Iron Man 2",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Inception",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Flipped",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Social Network",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Scott Pilgrim vs. the World",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Grown Ups",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Supporting Actress": {
+                "categoryName": "Best Supporting Actress",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Mila Kunis",
+                        "isWinner": true,
+                        "filmTitle": "Black Swan"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Scarlett Johansson",
+                        "isWinner": false,
+                        "filmTitle": "Iron Man 2"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Emma Watson",
+                        "isWinner": false,
+                        "filmTitle": "Harry Potter and the Deathly Hallows: Part 1"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Rose Byrne",
+                        "isWinner": false,
+                        "filmTitle": "Insidious"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Hailee Steinfeld",
+                        "isWinner": false,
+                        "filmTitle": "True Grit"
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Black Swan",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Kick-Ass",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Prince of Persia: The Sands of Time",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Iron Man 2",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Tron: Legacy",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Black Swan",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Harry Potter and the Deathly Hallows: Part 1",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Prince of Persia: The Sands of Time",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Wolfman",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Insidious",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Social Network",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Flipped",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Incendies",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Shutter Island",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Love & Other Drugs",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Incendies",
+                        "isWinner": true,
+                        "filmTitle": "Canada"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Certified Copy",
+                        "isWinner": false,
+                        "filmTitle": "France"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Who Killed Captain Alex?",
+                        "isWinner": false,
+                        "filmTitle": "Uganda"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "I Saw the Devil",
+                        "isWinner": false,
+                        "filmTitle": "South Korea"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Bittersweet",
+                        "isWinner": false,
+                        "filmTitle": "Egypt"
+                    }
+                ]
+            },
+            "Best Documentary Feature": {
+                "categoryName": "Best Documentary Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Once Brothers",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Winning Time: Reggie Miller vs. The New York Knicks",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Magic & Bird: A Courtship of Rivals",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Straight Outta L.A.",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Jackass 3D",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Tangled",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Toy Story 3",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "How to Train Your Dragon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Despicable Me",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Scooby-Doo! Camp Scare",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Animated Short": {
+                "categoryName": "Best Animated Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Please, Call Back Later",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Madagascar, a Journey Diary",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Electric Anomalies",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Documentary Short": {
+                "categoryName": "Best Documentary Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Reunion Island: An Overview",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Sun Come Up",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "The Most Basic Form of Mind Control Is Repetition",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "We Belong Together",
+                        "isWinner": false,
+                        "artistName": "Randy Newman",
+                        "filmTitle": "Toy Story 3"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Never Say Never",
+                        "isWinner": true,
+                        "artistName": "Justin Bieber",
+                        "filmTitle": "The Karate Kid"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "There’s a Place for Us",
+                        "isWinner": false,
+                        "artistName": "Carrie Underwood",
+                        "filmTitle": "The Chronicles of Narnia: The Voyage of the Dawn Treader"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Something That I Want",
+                        "isWinner": false,
+                        "artistName": "Grace Potter",
+                        "filmTitle": "Tangled"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "I Remain",
+                        "isWinner": false,
+                        "artistName": "Alanis Morissette",
+                        "filmTitle": "Prince of Persia: The Sands of Time"
                     }
                 ]
             }
