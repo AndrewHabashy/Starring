@@ -10400,7 +10400,7 @@
                     },
                     {
                         "slotIndex": 7,
-                        "nameOrTitle": "La Commune (Paris, 1971)"
+                        "nameOrTitle": "La Commune (Paris, 1871)"
                     },
                     {
                         "slotIndex": 8,
@@ -10422,7 +10422,8 @@
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Tom Hanks (Castaway)"
+                        "nameOrTitle": "Tom Hanks",
+                        "filmTitle": "Cast Away"
                     },
                     {
                         "slotIndex": 2,
@@ -10538,7 +10539,8 @@
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Peter Watkins (La Commune (Paris, 1971))"
+                        "nameOrTitle": "Peter Watkins",
+                        "filmTitle": "La Commune (Paris, 1871)"
                     }
                 ]
             },
@@ -10547,24 +10549,454 @@
                 "nominees": [
                     {
                         "slotIndex": 0,
+                        "nameOrTitle": "La Commune (Paris, 1871)",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Erin Brockovich",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dancer in the Dark",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Nine Queens",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Love & Basketball",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Cinematography": {
+                "categoryName": "Best Cinematography",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Perfect Storm",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "X-Men",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
                         "nameOrTitle": "Gladiator",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "O Brother, Where Art Thou?",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Animated Feature": {
+                "categoryName": "Best Animated Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "The Emperor’s New Groove",
                         "isWinner": true
                     },
                     {
                         "slotIndex": 1,
-                        "nameOrTitle": "Erin Brockovich"
+                        "nameOrTitle": "Grandma Got Run Over by a Reindeer",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 2,
-                        "nameOrTitle": "Almost Famous"
+                        "nameOrTitle": "Vampire Hunter D: Bloodlust",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 3,
-                        "nameOrTitle": "Nine Queens"
+                        "nameOrTitle": "An Extremely Goofy Movie",
+                        "isWinner": false
                     },
                     {
                         "slotIndex": 4,
-                        "nameOrTitle": "Love and Basketball"
+                        "nameOrTitle": "Princes and Princesses",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Adapted Screenplay": {
+                "categoryName": "Best Adapted Screenplay",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "American Psycho",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "X-Men",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "O Brother, Where Art Thou?",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Wonder Boys",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best International Feature": {
+                "categoryName": "Best International Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": true,
+                        "filmTitle": "Taiwan"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "In the Mood for Love",
+                        "isWinner": false,
+                        "filmTitle": "Hong Kong"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Yi Yi",
+                        "isWinner": false,
+                        "filmTitle": "Taiwan"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Nine Queens",
+                        "isWinner": false,
+                        "filmTitle": "Aregentina"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "La Commune (Paris, 1871)",
+                        "isWinner": false,
+                        "filmTitle": "France"
+                    }
+                ]
+            },
+            "Best Original Score": {
+                "categoryName": "Best Original Score",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "X-Men",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Gladiator",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "American Psycho",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Final Destination",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Production Design": {
+                "categoryName": "Best Production Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "X-Men",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Gladiator",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "The Perfect Storm",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Dr. Seuss' How the Grinch Stole Christmas",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Costume Design": {
+                "categoryName": "Best Costume Design",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Dr. Seuss' How the Grinch Stole Christmas",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Gladiator",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "102 Dalmatians",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Billy Elliot",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Film Editing": {
+                "categoryName": "Best Film Editing",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "American Psycho",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Nine Queens",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "La Commune (Paris, 1871)",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Gift",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Casting": {
+                "categoryName": "Best Casting",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Remember the Titans",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "X-Men",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Nine Queens",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "La Commune (Paris, 1871)",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Sound": {
+                "categoryName": "Best Sound",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "American Psycho",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "Gladiator",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Cast Away",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Space Cowboys",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "The Perfect Storm",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Makeup and Hairstyling": {
+                "categoryName": "Best Makeup and Hairstyling",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "American Psycho",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "X-Men",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Dr. Seuss' How the Grinch Stole Christmas",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Almost Famous",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Visual Effects": {
+                "categoryName": "Best Visual Effects",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "X-Men",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "The Perfect Storm",
+                        "isWinner": true
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "Space Cowboys",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "Crouching Tiger, Hidden Dragon",
+                        "isWinner": false
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "Gladiator",
+                        "isWinner": false
+                    }
+                ]
+            },
+            "Best Documentary Short": {
+                "categoryName": "Best Documentary Short",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Whatever Happened to Micheal Ray?",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Documentary Feature": {
+                "categoryName": "Best Documentary Feature",
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Dreaming on Desolation Island",
+                        "isWinner": true
+                    }
+                ]
+            },
+            "Best Original Song": {
+                "categoryName": "Best Original Song",
+                "maxSlots": 10,
+                "nominees": [
+                    {
+                        "slotIndex": 0,
+                        "nameOrTitle": "Things Have Changed",
+                        "isWinner": false,
+                        "artistName": "Bob Dylan",
+                        "filmTitle": "Wonder Boys"
+                    },
+                    {
+                        "slotIndex": 1,
+                        "nameOrTitle": "A Fool in Love",
+                        "isWinner": false,
+                        "artistName": "Randy Newman",
+                        "filmTitle": "Meet the Parents"
+                    },
+                    {
+                        "slotIndex": 2,
+                        "nameOrTitle": "I've Seen It All",
+                        "isWinner": false,
+                        "artistName": "Bjork",
+                        "filmTitle": "Dancer in the Dark"
+                    },
+                    {
+                        "slotIndex": 3,
+                        "nameOrTitle": "A Love Before Time",
+                        "isWinner": false,
+                        "filmTitle": "Crouching Tiger, Hidden Dragon",
+                        "artistName": "James Schamus"
+                    },
+                    {
+                        "slotIndex": 4,
+                        "nameOrTitle": "My Funny Friend and Me",
+                        "isWinner": true,
+                        "artistName": "Sting",
+                        "filmTitle": "The Emperor's New Groove"
                     }
                 ]
             }
